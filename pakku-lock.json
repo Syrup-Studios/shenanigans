@@ -17866,6 +17866,166 @@
             ]
         },
         {
+            "pakku_id": "yrf4WMOx4p1RaaZM",
+            "pakku_links": [
+                "LALvoSYcMV29p2WV"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "watermedia-binaries",
+                "modrinth": "watermedia-binaries"
+            },
+            "name": {
+                "curseforge": "WATERMeDIA: Binaries",
+                "modrinth": "WATERMEDIA: Binaries"
+            },
+            "id": {
+                "curseforge": "1029438",
+                "modrinth": "4997XcoK"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "watermedia_binaries-3.0.1.jar",
+                    "mc_versions": [
+                        "1.21.1",
+                        "1.21.11"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9457/438/watermedia_binaries-3.0.1.jar",
+                    "id": "9457438",
+                    "parent_id": "1029438",
+                    "hashes": {
+                        "sha1": "f9b55e50abeb36eea847a3cb448637d621cd9979",
+                        "md5": "d3b912a8372a9df24d01c53938961955"
+                    },
+                    "required_dependencies": [
+                        "869524"
+                    ],
+                    "size": 152313121,
+                    "date_published": "2026-11-05T18:49:32.393Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "watermedia_binaries-3.0.3.jar",
+                    "mc_versions": [
+                        "1.18.2",
+                        "1.19.2",
+                        "1.20.1",
+                        "1.21.1",
+                        "1.21.11",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/4997XcoK/versions/AnGvGsnj/watermedia_binaries-3.0.3.jar",
+                    "id": "AnGvGsnj",
+                    "parent_id": "4997XcoK",
+                    "hashes": {
+                        "sha512": "b19ead82d3fbd0dea0f3df2523c79821a9273c50d7bb2e729cb44a53312a42f32ff330d0398c32e3b07ab1f232019ebbf561fe244bcedfca5e7f7643bcc71a1f",
+                        "sha1": "89436ef4a8b633435c2f761303f2d1a49d26db88"
+                    },
+                    "required_dependencies": [
+                        "G922NeHS"
+                    ],
+                    "size": 152313035,
+                    "date_published": "2026-11-26T11:13:58.319729Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "LALvoSYcMV29p2WV",
+            "pakku_links": [
+                "yrf4WMOx4p1RaaZM"
+            ],
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "watermedia",
+                "modrinth": "watermedia"
+            },
+            "name": {
+                "curseforge": "WATERMeDIA: Multimedia API",
+                "modrinth": "WATERMeDIA: Multimedia API"
+            },
+            "id": {
+                "curseforge": "869524",
+                "modrinth": "G922NeHS"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "watermedia-3.0.3.jar",
+                    "mc_versions": [
+                        "1.21.1",
+                        "1.21.11"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9825/928/watermedia-3.0.3.jar",
+                    "id": "9825928",
+                    "parent_id": "869524",
+                    "hashes": {
+                        "sha1": "42c9c56024d7e30897e20336798a0f6f756df366",
+                        "md5": "154ab13d6f58bbd3ac38ab4ec18f7456"
+                    },
+                    "required_dependencies": [
+                        "1029438"
+                    ],
+                    "size": 3455157,
+                    "date_published": "2026-11-26T11:16:34.820Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "watermedia-3.0.3.jar",
+                    "mc_versions": [
+                        "1.18.2",
+                        "1.19.2",
+                        "1.20.1",
+                        "1.21.1",
+                        "1.21.11",
+                        "26.1.2",
+                        "26.2",
+                        "26.3"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "forge",
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/G922NeHS/versions/qvK4FaDU/watermedia-3.0.3.jar",
+                    "id": "qvK4FaDU",
+                    "parent_id": "G922NeHS",
+                    "hashes": {
+                        "sha512": "f800543401e428adda736e89095aab2748eb806f2b5e40a04a2ab7eeef24fb8a143e1eea827fbd65cbd202d89918583b3ba59797b8ab07073bc560da1472aebf",
+                        "sha1": "42c9c56024d7e30897e20336798a0f6f756df366"
+                    },
+                    "required_dependencies": [
+                        "4997XcoK"
+                    ],
+                    "size": 3455157,
+                    "date_published": "2026-11-26T11:16:42.985215Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "n6mVjmLsPPlzzIb5",
             "type": "MOD",
             "side": "BOTH",

@@ -126,6 +126,12 @@
         },
         "spyglass-improvements": {
             "side": "BOTH"
+        },
+        "watermedia": {
+            "side": "CLIENT"
+        },
+        "watermedia-binaries": {
+            "side": "CLIENT"
         }
     },
     "publish": {

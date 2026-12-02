@@ -59,9 +59,10 @@ menu_background {
 menu_background {
   instance_identifier = b5b683f4-960a-4b6a-b2e2-ef31b113bf78-1789679925409
   background_type = video
-  show_background = false
-  loop = false
-  volume = 1.0
+  show_background = true
+  source = /config/fancymenu/assets/menu-background.mp4
+  loop = true
+  volume = 0.0
   sound_source = master
   parallax = false
   parallax_intensity_x = 0.02
@@ -394,71 +395,7 @@ element {
   base_opacity = 1.0
 }
 
-element {
-  shape = rectangle
-  color = #0D1018CC
-  element_type = shape
-  instance_identifier = d2-top-left-card-bg-1796239400001
-  appearance_delay = no_delay
-  disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
-  auto_sizing = false
-  sticky_anchor = false
-  anchor_point = top-left
-  x = 12
-  y = 12
-  width = 136
-  height = 54
-  stay_on_screen = false
-  element_loading_requirement_container_identifier = d2-req-top-left-card-bg-1796239400001
-  [loading_requirement_container_meta:d2-req-top-left-card-bg-1796239400001] = [groups:][instances:d2-main-gate-d2-top-left--1796244000001;]
-  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:d2-main-gate-d2-top-left--1796244000001] = d2_menu_state:main
-  enable_parallax = false
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  layer_hidden_in_editor = false
-  should_be_affected_by_decoration_overlays = false
-  in_editor_color = #FFC800FF
-  stretch_x = false
-  stretch_y = false
-  base_opacity = 1.0
-}
 
-element {
-  shape = rectangle
-  color = #F5B82EFF
-  element_type = shape
-  instance_identifier = d2-top-left-card-accent-1796239400002
-  appearance_delay = no_delay
-  disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
-  auto_sizing = false
-  sticky_anchor = false
-  anchor_point = top-left
-  x = 12
-  y = 12
-  width = 136
-  height = 2
-  stay_on_screen = false
-  element_loading_requirement_container_identifier = d2-req-top-left-card-accent-1796239400002
-  [loading_requirement_container_meta:d2-req-top-left-card-accent-1796239400002] = [groups:][instances:d2-main-gate-d2-top-left--1796244000001;]
-  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:d2-main-gate-d2-top-left--1796244000001] = d2_menu_state:main
-  enable_parallax = false
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  layer_hidden_in_editor = false
-  should_be_affected_by_decoration_overlays = false
-  in_editor_color = #FFC800FF
-  stretch_x = false
-  stretch_y = false
-  base_opacity = 1.0
-}
 
 element {
   shape = rectangle
@@ -467,7 +404,7 @@ element {
   instance_identifier = d2-bottom-left-spine-v-1796239400003
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   sticky_anchor = false
@@ -490,6 +427,7 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 4.5
   base_opacity = 1.0
 }
 
@@ -500,7 +438,7 @@ element {
   instance_identifier = d2-bottom-left-spine-h-1796239400004
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   sticky_anchor = false
@@ -523,84 +461,11 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 4.5
   base_opacity = 1.0
 }
 
-element {
-  shape = rectangle
-  color = #0D1018AA
-  element_type = shape
-  instance_identifier = d2-top-right-badge-bg-1796239400005
-  appearance_delay = no_delay
-  disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
-  auto_sizing = false
-  sticky_anchor = false
-  anchor_point = top-right
-  x = -148
-  y = 12
-  width = 136
-  height = 20
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = d2-req-top-right-badge-bg-1796239400005
-  [loading_requirement_container_meta:d2-req-top-right-badge-bg-1796239400005] = [groups:][instances:d2-main-gate-d2-top-right-1796244000001;]
-  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:d2-main-gate-d2-top-right-1796244000001] = d2_menu_state:main
-  enable_parallax = false
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  layer_hidden_in_editor = false
-  should_be_affected_by_decoration_overlays = false
-  in_editor_color = #FFC800FF
-  stretch_x = false
-  stretch_y = false
-  base_opacity = 1.0
-}
 
-element {
-  interactable = false
-  source = {"placeholder":"playername"}
-  source_mode = direct
-  shadow = true
-  enable_scrolling = false
-  auto_line_wrapping = false
-  remove_html_breaks = true
-  parse_markdown = false
-  element_type = text_v2
-  instance_identifier = d2-top-right-player-name-1796239400006
-  appearance_delay = no_delay
-  disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
-  auto_sizing = false
-  sticky_anchor = false
-  anchor_point = top-right
-  x = -142
-  y = 16
-  width = 124
-  height = 12
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = d2-req-top-right-player-name-1796239400006
-  [loading_requirement_container_meta:d2-req-top-right-player-name-1796239400006] = [groups:][instances:d2-main-gate-d2-top-right-1796244000001;]
-  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:d2-main-gate-d2-top-right-1796244000001] = d2_menu_state:main
-  enable_parallax = false
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  layer_hidden_in_editor = false
-  should_be_affected_by_decoration_overlays = false
-  in_editor_color = #FFC800FF
-  stretch_x = false
-  stretch_y = false
-  base_opacity = 1.0
-  base_color = #8CC4FFFF
-  scale = 0.9
-  text_border = 2
-  line_spacing = 2
-}
 
 element {
   button_element_executable_block_identifier = d2-skins-exec-block-1796241200001
@@ -629,9 +494,9 @@ element {
   nine_slice_slider_handle = false
   element_type = custom_button
   instance_identifier = d2-skins-button-1796241200001
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   sticky_anchor = false
@@ -656,7 +521,7 @@ element {
   stretch_y = false
   appearance_delay_seconds = 0.20
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   label_scale = 1.25
@@ -696,7 +561,7 @@ element {
   instance_identifier = 360359db-db9a-420d-943b-f79052407c3a-1789681334901
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 2562
@@ -705,9 +570,9 @@ element {
   auto_sizing_base_gui_width = 854
   auto_sizing_base_gui_height = 480
   sticky_anchor = false
-  anchor_point = top-left
+  anchor_point = bottom-left
   x = 20
-  y = 44
+  y = -238
   width = 120
   height = 14
   stay_on_screen = false
@@ -733,7 +598,7 @@ element {
   stretch_y = false
   appearance_delay_seconds = 1.0
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -745,7 +610,7 @@ element {
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
   base_color = #D4A94EFF
-  scale = 0.9
+  scale = 0.95
   text_border = 2
   line_spacing = 2
   quote_indent = 8
@@ -785,7 +650,7 @@ element {
   instance_identifier = e240cf0e-6e93-4159-a459-fc3618eb08a0-1789681334901
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 2562
@@ -794,11 +659,11 @@ element {
   auto_sizing_base_gui_width = 854
   auto_sizing_base_gui_height = 480
   sticky_anchor = false
-  anchor_point = top-left
-  x = 20
-  y = 22
-  width = 120
-  height = 20
+  anchor_point = bottom-left
+  x = 18
+  y = -266
+  width = 210
+  height = 34
   stay_on_screen = false
   element_loading_requirement_container_identifier = a2295ff1-006e-4d8f-911e-5e34d0cf8db1-1789681334901
   [loading_requirement_container_meta:a2295ff1-006e-4d8f-911e-5e34d0cf8db1-1789681334901] = [groups:][instances:d2-main-gate-e240cf0e-6e9-1796244000001;]
@@ -822,7 +687,7 @@ element {
   stretch_y = false
   appearance_delay_seconds = 1.0
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -834,7 +699,7 @@ element {
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
   base_color = #FFFFFFFF
-  scale = 1.35
+  scale = 2.6
   text_border = 2
   line_spacing = 2
   quote_indent = 8
@@ -867,9 +732,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = 628388
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 2562
@@ -906,7 +771,7 @@ vanilla_button {
   stretch_y = false
   appearance_delay_seconds = 0.95
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1196,9 +1061,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_multiplayer_button
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 2562
@@ -1235,7 +1100,7 @@ vanilla_button {
   stretch_y = false
   appearance_delay_seconds = 0.12
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1359,9 +1224,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = 376388
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 0
@@ -1398,7 +1263,7 @@ vanilla_button {
   stretch_y = false
   appearance_delay_seconds = 0.95
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1441,9 +1306,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = 376282
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 2563
@@ -1454,7 +1319,7 @@ vanilla_button {
   sticky_anchor = false
   anchor_point = top-left
   x = 12
-  y = 70
+  y = 12
   width = 136
   height = 18
   stay_on_screen = false
@@ -1480,7 +1345,7 @@ vanilla_button {
   stretch_y = false
   appearance_delay_seconds = 0.28
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1687,9 +1552,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = 604388
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 2562
@@ -1726,7 +1591,7 @@ vanilla_button {
   stretch_y = false
   appearance_delay_seconds = 0.95
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1771,9 +1636,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_singleplayer_button
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 2562
@@ -1810,7 +1675,7 @@ vanilla_button {
   stretch_y = false
   appearance_delay_seconds = 0.05
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -1855,9 +1720,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = mc_titlescreen_options_button
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 0
@@ -1894,7 +1759,7 @@ vanilla_button {
   stretch_y = false
   appearance_delay_seconds = 0.35
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -2018,9 +1883,9 @@ vanilla_button {
   nine_slice_slider_handle = false
   element_type = vanilla_button
   instance_identifier = 376306
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 2562
@@ -2057,7 +1922,7 @@ vanilla_button {
   stretch_y = false
   appearance_delay_seconds = 0.95
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   parallax_intensity_x = 0.5
@@ -2267,9 +2132,9 @@ element {
   nine_slice_slider_handle = false
   element_type = custom_button
   instance_identifier = d2-mods-button-1796241200001
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   sticky_anchor = false
@@ -2294,7 +2159,7 @@ element {
   stretch_y = false
   appearance_delay_seconds = 0.28
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   label_scale = 1.25
@@ -2345,7 +2210,7 @@ element {
 }
 
 element {
-  target_element_ids = ["mc_titlescreen_singleplayer_button","mc_titlescreen_multiplayer_button","d2-skins-button-1796241200001","d2-mods-button-1796241200001","d2-quit-button-1796243200001","mc_titlescreen_options_button","376388","604388","376306","628388","d2-bottom-left-spine-v-1796239400003","d2-bottom-left-spine-h-1796239400004","d2-top-left-card-bg-1796239400001","d2-top-left-card-accent-1796239400002","e240cf0e-6e93-4159-a459-fc3618eb08a0-1789681334901","360359db-db9a-420d-943b-f79052407c3a-1789681334901","376282"]
+  target_element_ids = ["mc_titlescreen_singleplayer_button","mc_titlescreen_multiplayer_button","d2-skins-button-1796241200001","d2-mods-button-1796241200001","d2-quit-button-1796243200001","mc_titlescreen_options_button","376388","604388","376306","628388","d2-bottom-left-spine-v-1796239400003","d2-bottom-left-spine-h-1796239400004","e240cf0e-6e93-4159-a459-fc3618eb08a0-1789681334901","360359db-db9a-420d-943b-f79052407c3a-1789681334901","376282"]
   keyframes = [{"timestamp":0,"posOffsetX":0,"posOffsetY":0,"baseWidth":50,"baseHeight":50,"anchorPoint":{"name":"bottom-left"},"stickyAnchor":true,"uniqueIdentifier":"d2-slide-kf-0-1796241200001"},{"timestamp":180,"posOffsetX":-220,"posOffsetY":0,"baseWidth":50,"baseHeight":50,"anchorPoint":{"name":"bottom-left"},"stickyAnchor":true,"uniqueIdentifier":"d2-slide-kf-1-1796241200001"},{"timestamp":500,"posOffsetX":-220,"posOffsetY":0,"baseWidth":50,"baseHeight":50,"anchorPoint":{"name":"bottom-left"},"stickyAnchor":true,"uniqueIdentifier":"d2-slide-kf-2-1796241200001"}]
   loop = false
   offset_mode = true
@@ -2409,9 +2274,9 @@ element {
   nine_slice_slider_handle = false
   element_type = custom_button
   instance_identifier = d2-quit-button-1796243200001
-  appearance_delay = first_time
+  appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   sticky_anchor = false
@@ -2436,7 +2301,7 @@ element {
   stretch_y = false
   appearance_delay_seconds = 0.36
   disappearance_delay_seconds = 1.0
-  fade_in_speed = 5.5
+  fade_in_speed = 4.5
   fade_out_speed = 1.0
   base_opacity = 1.0
   label_scale = 1.25
@@ -2597,14 +2462,273 @@ element {
 }
 
 element {
+  copy_client_player = true
+  playername = Steve
+  auto_skin = true
+  auto_cape = true
+  slim = false
+  scale = 48
+  parrot = false
+  parrot_left_shoulder = false
+  is_baby = false
+  crouching = false
+  showname = false
+  head_follows_mouse = true
+  body_follows_mouse = false
+  headrotationx = 0.0
+  headrotationy = 0.0
+  head_z_rot = 0.0
+  bodyrotationx = 0.0
+  bodyrotationy = -14.0
+  bodyrotationz = 0.0
+  body_x_rot_advanced_mode = false
+  element_type = fancymenu_customization_player_entity
+  instance_identifier = d2-hero-entity-1796246000001
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = every_time
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-right
+  x = -126
+  y = -18
+  width = 72
+  height = 108
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = d2-hero-entity-req-1796246000001
+  [loading_requirement_container_meta:d2-hero-entity-req-1796246000001] = [groups:][instances:d2-hero-entity-r1-1796246000001;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:d2-hero-entity-r1-1796246000001] = d2_menu_state:main
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  should_be_affected_by_decoration_overlays = false
+  in_editor_color = #FFC800FF
+  stretch_x = false
+  stretch_y = false
+  fade_in_speed = 4.0
+  base_opacity = 1.0
+}
+
+element {
+  shape = rectangle
+  color = #D4A94E99
+  element_type = shape
+  instance_identifier = d2-hero-plate-border-1796246000001
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = every_time
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-right
+  x = -140
+  y = -46
+  width = 100
+  height = 18
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = d2-hero-pb-req-1796246000001
+  [loading_requirement_container_meta:d2-hero-pb-req-1796246000001] = [groups:][instances:d2-hero-pb-r1-1796246000001;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:d2-hero-pb-r1-1796246000001] = d2_menu_state:main
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  should_be_affected_by_decoration_overlays = false
+  in_editor_color = #FFC800FF
+  stretch_x = false
+  stretch_y = false
+  fade_in_speed = 4.0
+  base_opacity = 1.0
+}
+
+element {
+  shape = rectangle
+  color = #0D1018E0
+  element_type = shape
+  instance_identifier = d2-hero-plate-bg-1796246000001
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = every_time
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-right
+  x = -139
+  y = -45
+  width = 98
+  height = 16
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = d2-hero-pbg-req-1796246000001
+  [loading_requirement_container_meta:d2-hero-pbg-req-1796246000001] = [groups:][instances:d2-hero-pbg-r1-1796246000001;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:d2-hero-pbg-r1-1796246000001] = d2_menu_state:main
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  should_be_affected_by_decoration_overlays = false
+  in_editor_color = #FFC800FF
+  stretch_x = false
+  stretch_y = false
+  fade_in_speed = 4.0
+  base_opacity = 1.0
+}
+
+element {
+  shape = rectangle
+  color = #F5B82EFF
+  element_type = shape
+  instance_identifier = d2-hero-plate-icon-1796246000001
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = every_time
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-right
+  x = -134
+  y = -40
+  width = 6
+  height = 6
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = d2-hero-pi-req-1796246000001
+  [loading_requirement_container_meta:d2-hero-pi-req-1796246000001] = [groups:][instances:d2-hero-pi-r1-1796246000001;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:d2-hero-pi-r1-1796246000001] = d2_menu_state:main
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  should_be_affected_by_decoration_overlays = false
+  in_editor_color = #FFC800FF
+  stretch_x = false
+  stretch_y = false
+  fade_in_speed = 4.0
+  base_opacity = 1.0
+}
+
+element {
+  interactable = false
+  source = {"placeholder":"playername"}
+  source_mode = direct
+  shadow = true
+  enable_scrolling = false
+  auto_line_wrapping = false
+  remove_html_breaks = true
+  parse_markdown = false
+  element_type = text_v2
+  instance_identifier = d2-hero-plate-name-1796246000001
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = every_time
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-right
+  x = -125
+  y = -41
+  width = 82
+  height = 12
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = d2-hero-pn-req-1796246000001
+  [loading_requirement_container_meta:d2-hero-pn-req-1796246000001] = [groups:][instances:d2-hero-pn-r1-1796246000001;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:d2-hero-pn-r1-1796246000001] = d2_menu_state:main
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  should_be_affected_by_decoration_overlays = false
+  in_editor_color = #FFC800FF
+  stretch_x = false
+  stretch_y = false
+  fade_in_speed = 4.0
+  base_opacity = 1.0
+  base_color = #F5D576FF
+  scale = 0.85
+  text_border = 2
+  line_spacing = 2
+}
+
+element {
+  button_element_executable_block_identifier = d2-hero-click-exec-1796246000001
+  [executable_action_instance:d2-hero-set-var-1796246000001][action_type:set_variable] = d2_open_skins:true
+  [executable_action_instance:d2-hero-reset-anim-1796246000001][action_type:reset_element_animator] = d2-skins-slide-out-1796241200001
+  [executable_action_instance:d2-hero-enable-anim-1796246000001][action_type:enable_element_animator] = d2-skins-slide-out-1796241200001
+  [executable_block:d2-hero-click-exec-1796246000001][type:generic] = [executables:d2-hero-set-var-1796246000001;d2-hero-reset-anim-1796246000001;d2-hero-enable-anim-1796246000001;]
+  label = 
+  hoverlabel = 
+  underline_label_on_hover = false
+  transparent_background = true
+  restartbackgroundanimations = false
+  nine_slice_custom_background = false
+  navigatable = false
+  widget_active_state_requirement_container_identifier = d2-hero-click-active-1796246000001
+  [loading_requirement_container_meta:d2-hero-click-active-1796246000001] = [groups:][instances:]
+  is_template = false
+  template_apply_width = false
+  template_apply_height = false
+  template_apply_posx = false
+  template_apply_posy = false
+  template_apply_opacity = false
+  template_apply_visibility = false
+  template_apply_label = false
+  template_share_with = buttons
+  nine_slice_slider_handle = false
+  element_type = custom_button
+  instance_identifier = d2-hero-click-btn-1796246000001
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  auto_sizing = false
+  sticky_anchor = false
+  anchor_point = mid-right
+  x = -126
+  y = -18
+  width = 72
+  height = 108
+  stay_on_screen = true
+  element_loading_requirement_container_identifier = d2-hero-click-req-1796246000001
+  [loading_requirement_container_meta:d2-hero-click-req-1796246000001] = [groups:][instances:d2-hero-click-r1-1796246000001;]
+  [loading_requirement:fancymenu_visibility_requirement_is_variable_value][requirement_mode:if][req_id:d2-hero-click-r1-1796246000001] = d2_menu_state:main
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  should_be_affected_by_decoration_overlays = false
+  in_editor_color = #FFC800FF
+  stretch_x = false
+  stretch_y = false
+  base_opacity = 1.0
+  label_scale = 1.0
+  label_shadow = false
+  nine_slice_border_x = 5
+  nine_slice_border_y = 5
+  nine_slice_slider_handle_border_x = 5
+  nine_slice_slider_handle_border_y = 5
+}
+
+element {
   shape = rectangle
   color = #00000099
   element_type = shape
   instance_identifier = d2-quit-modal-dim-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = top-left
@@ -2626,6 +2750,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = true
   stretch_y = true
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -2636,8 +2762,8 @@ element {
   instance_identifier = d2-quit-modal-frame-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -2659,6 +2785,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -2669,8 +2797,8 @@ element {
   instance_identifier = d2-quit-modal-bg-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -2692,6 +2820,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -2702,8 +2832,8 @@ element {
   instance_identifier = d2-quit-modal-tray-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -2725,6 +2855,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -2735,8 +2867,8 @@ element {
   instance_identifier = d2-quit-modal-line-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -2758,6 +2890,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -2768,8 +2902,8 @@ element {
   instance_identifier = d2-quit-modal-emblem-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -2791,6 +2925,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -2801,8 +2937,8 @@ element {
   instance_identifier = d2-quit-modal-emblem-in-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -2824,6 +2960,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -2834,8 +2972,8 @@ element {
   instance_identifier = d2-quit-modal-bline-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -2857,6 +2995,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -2873,8 +3013,8 @@ element {
   instance_identifier = d2-quit-modal-title-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -2896,6 +3036,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
   base_color = #FFFFFFFF
   scale = 1.35
@@ -2916,8 +3058,8 @@ element {
   instance_identifier = d2-quit-modal-sub-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -2939,6 +3081,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
   base_color = #D0D5DDFF
   scale = 0.95
@@ -2953,8 +3097,8 @@ element {
   instance_identifier = d2-quit-cancel-bg-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -2976,6 +3120,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -2986,8 +3132,8 @@ element {
   instance_identifier = d2-quit-cancel-hl-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -3009,6 +3155,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -3039,8 +3187,8 @@ element {
   instance_identifier = d2-quit-cancel-btn-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -3062,6 +3210,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
   label_scale = 1.0
   label_shadow = true
@@ -3078,8 +3228,8 @@ element {
   instance_identifier = d2-quit-confirm-bg-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -3101,6 +3251,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -3111,8 +3263,8 @@ element {
   instance_identifier = d2-quit-confirm-hl-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -3134,6 +3286,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
 }
 
@@ -3164,8 +3318,8 @@ element {
   instance_identifier = d2-quit-confirm-btn-1796243200001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
+  fade_in_v2 = every_time
+  fade_out = every_time
   auto_sizing = false
   sticky_anchor = false
   anchor_point = mid-centered
@@ -3187,6 +3341,8 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
+  fade_in_speed = 6.0
+  fade_out_speed = 6.0
   base_opacity = 1.0
   label_scale = 1.0
   label_shadow = true
@@ -3254,7 +3410,7 @@ element {
   instance_identifier = d2-splash-prompt-1796244000001
   appearance_delay = no_delay
   disappearance_delay = no_delay
-  fade_in_v2 = first_time
+  fade_in_v2 = every_time
   fade_out = no_fading
   auto_sizing = false
   sticky_anchor = false
@@ -3422,7 +3578,7 @@ element {
 
 element {
   interactable = false
-  source = §lWELCOME  {"placeholder":"playername"}
+  source = §lWELCOME,  §f§l{"placeholder":"playername"}
   source_mode = direct
   shadow = true
   enable_scrolling = false
@@ -3456,7 +3612,7 @@ element {
   in_editor_color = #FFC800FF
   stretch_x = false
   stretch_y = false
-  fade_in_speed = 4.0
+  fade_in_speed = 5.0
   base_opacity = 1.0
   base_color = #FFFFFFFF
   scale = 1.15
