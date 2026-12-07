@@ -13820,49 +13820,49 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "reeses-sodium-options-neoforge-2.2.7-beta.1+mc1.21.1.jar",
+                    "file_name": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/x1qZNOsZ/reeses-sodium-options-neoforge-2.2.7-beta.1+mc1.21.1.jar",
-                    "id": "x1qZNOsZ",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/nRS0RBpc/reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
+                    "id": "nRS0RBpc",
                     "parent_id": "Bh37bMuy",
                     "hashes": {
-                        "sha512": "837ba3a68528195e6442431e38b692f1c2151b3fb97009af1854773d947c9aee0579b989bcd5171e43e1a8ad742b5c4c6ce9ba1dbf12710929a98ddb7bd0e9d4",
-                        "sha1": "09b54af7dfb6d55b0565243aedd9bed7e800fd25"
+                        "sha512": "1b01b52e26739a0584c805c9cbcbdb12b6fe26f5925c76564ec8319ca9985651d766881a1e1eb8de12ab8cfed54d83d1a751877e6aece0beec67003713c3402c",
+                        "sha1": "2222aa3ad9aa9688b63f7640a6015467c06691c1"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 266747,
-                    "date_published": "2026-11-25T03:22:29.528079Z"
+                    "size": 266738,
+                    "date_published": "2026-11-21T20:41:56.012533Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "reeses-sodium-options-neoforge-2.2.7-beta.1-mc1.21.1.jar",
+                    "file_name": "reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9804/580/reeses-sodium-options-neoforge-2.2.7-beta.1-mc1.21.1.jar",
-                    "id": "9804580",
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9739/754/reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar",
+                    "id": "9739754",
                     "parent_id": "511319",
                     "hashes": {
-                        "sha1": "09b54af7dfb6d55b0565243aedd9bed7e800fd25",
-                        "md5": "c01409fae8e5b058bb8b06cc0a3127d1"
+                        "sha1": "2222aa3ad9aa9688b63f7640a6015467c06691c1",
+                        "md5": "d4729a79f41a700889d09b56694cc47f"
                     },
                     "required_dependencies": [
                         "394468"
                     ],
-                    "size": 266747,
-                    "date_published": "2026-11-25T03:22:25.867Z"
+                    "size": 266738,
+                    "date_published": "2026-11-21T20:41:52.247Z"
                 }
             ]
         },
@@ -15782,46 +15782,46 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "sodium-neoforge-0.8.14-beta.2-mc1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9804/257/sodium-neoforge-0.8.14-beta.2-mc1.21.1.jar",
-                    "id": "9804257",
-                    "parent_id": "394468",
-                    "hashes": {
-                        "sha1": "b2533787ed4f43d2dda616b3770c616690f6f626",
-                        "md5": "78cbf6231171a494d5a9863d9b60f223"
-                    },
-                    "required_dependencies": [],
-                    "size": 1297912,
-                    "date_published": "2026-11-25T02:40:48.857Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "sodium-neoforge-0.8.14-beta.2+mc1.21.1.jar",
+                    "file_name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/bTgVRS6I/sodium-neoforge-0.8.14-beta.2+mc1.21.1.jar",
-                    "id": "bTgVRS6I",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13+mc1.21.1.jar",
+                    "id": "uMOpc5uV",
                     "parent_id": "AANobbMI",
                     "hashes": {
-                        "sha512": "68bf26a4ca25d935591addca6bbac804df1b9d2f022a1a1cba5093b303819b45615235b0acbf0100aabbaf7a74099da2f8266f5ab604b36ffc80be198604a04a",
-                        "sha1": "b2533787ed4f43d2dda616b3770c616690f6f626"
+                        "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
+                        "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693"
                     },
                     "required_dependencies": [],
-                    "size": 1297912,
-                    "date_published": "2026-11-25T02:40:53.062293Z"
+                    "size": 1292934,
+                    "date_published": "2026-08-28T20:55:02.593669Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8756/580/sodium-neoforge-0.8.13+mc1.21.1.jar",
+                    "id": "8756580",
+                    "parent_id": "394468",
+                    "hashes": {
+                        "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+                        "md5": "c2bc7287841c29e25ce553baae1700a0"
+                    },
+                    "required_dependencies": [],
+                    "size": 1292934,
+                    "date_published": "2026-08-28T20:54:55.687Z"
                 }
             ]
         },
@@ -15846,50 +15846,50 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "sodium-extra-neoforge-0.9.6-beta.1-mc1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9804/503/sodium-extra-neoforge-0.9.6-beta.1-mc1.21.1.jar",
-                    "id": "9804503",
-                    "parent_id": "447673",
-                    "hashes": {
-                        "sha1": "d9897a4e2d387ebffd97c36c7ba9d10a5fd14b5c",
-                        "md5": "a0efa2678d3a72e242a30370a1e4acc2"
-                    },
-                    "required_dependencies": [
-                        "394468"
-                    ],
-                    "size": 483381,
-                    "date_published": "2026-11-25T03:14:11.037Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "sodium-extra-neoforge-0.9.6-beta.1+mc1.21.1.jar",
+                    "file_name": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/lNarSEh0/sodium-extra-neoforge-0.9.6-beta.1+mc1.21.1.jar",
-                    "id": "lNarSEh0",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/T819dLGI/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+                    "id": "T819dLGI",
                     "parent_id": "PtjYWJkn",
                     "hashes": {
-                        "sha512": "9c7eecb3e812ce723275522566c639c84c2b484adcd4ef22be969bceb753a4e5a2007e225b572e6b4ca0465d7b1d868e6355599502594e5ab627a80a13703474",
-                        "sha1": "d9897a4e2d387ebffd97c36c7ba9d10a5fd14b5c"
+                        "sha512": "1f213565e110e39a3e70ce5327f31448b301d2365f7ea281e06535169fd088f7d635370db7417adc927b1278eaefd75c77def7519395408ed0f86f6be240c076",
+                        "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 483381,
-                    "date_published": "2026-11-25T03:14:16.919404Z"
+                    "size": 483373,
+                    "date_published": "2026-10-25T16:34:13.657975Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9324/102/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+                    "id": "9324102",
+                    "parent_id": "447673",
+                    "hashes": {
+                        "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068",
+                        "md5": "234f34e7c863e4e95ef802910ae0d055"
+                    },
+                    "required_dependencies": [
+                        "394468"
+                    ],
+                    "size": 483373,
+                    "date_published": "2026-10-25T16:34:07.593Z"
                 }
             ]
         },
