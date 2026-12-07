@@ -1,7 +1,7 @@
 ## Changelog 0.3.0-alpha
 
 
-### Changed:
+### Changed
 - Changed Mastercutter Datapack to Mod version cause f*ck CF (many of these cases)
 - made whool be crafted into 2 strings and buffed string output from create recipes
 - made afk camera take 2.5 minutes instead of 30 seconds
@@ -9,12 +9,12 @@
 - removed the ability to cook food in normal furnaces, smoker needed now
 - added the ability to allow for different languages on tooltips
 
-### Updated:
+### Updated
 - [Create: Steam n Rails](https://modrinth.com/mod/create-steam-n-rails)
 - [Joy of Painting](https://modrinth.com/mod/joy-of-painting)
 - [Particle Rain](https://modrinth.com/mod/particle-rain)
 
-### Added: 
+### Added
 - [Boids](https://modrinth.com/mod/boids)
 - [Dungeon Now Loading](https://modrinth.com/mod/dungeon-now-loading)
 - [Naturalist](https://modrinth.com/mod/naturalist)
@@ -44,5 +44,5 @@
 - [Only Hammers And Excavators](https://modrinth.com/mod/only-hammers-and-excavators)
 - [Colorwheel Patcher](https://modrinth.com/mod/colorwheel-patcher)
 
-### Removed:
+### Removed
 - [Excavators and Hammers](https://modrinth.com/mod/excavatorsandhammers)

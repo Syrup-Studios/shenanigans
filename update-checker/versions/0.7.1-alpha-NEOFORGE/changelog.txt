@@ -1,4 +1,5 @@
 ## Changelog 0.7.1-alpha-NEOFORGE
 
-- Added copper tools and armor.
-- Added copper equipment recycling recipes.
+### Added
+- Copper tools and armor
+- Copper equipment recycling recipes
