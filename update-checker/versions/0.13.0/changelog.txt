@@ -16,7 +16,7 @@
 - Redesigned the FancyMenu title screen layout with a background video, custom menu state controls, and a Skins button
 - Disabled the NCL Skins title screen preview, Dungeon Configs title screen button, and Supplementaries configs button to match the new title screen
 - Removed Blocks&Stuff from the default enabled resource packs
-- Fixed double resource loading on first launch by clearing the hardcoded resource packs list in default options
+- Fixed double resource loading on first launch by setting default resource packs in options.txt and clearing defaultResourcePacks in defaultoptions-common.toml
 - Added a Streams Reflowing configuration override for stream generation, banks, vegetation, currents, and water behavior
 
 ### Updated
