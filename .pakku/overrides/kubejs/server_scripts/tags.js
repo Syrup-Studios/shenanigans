@@ -75,6 +75,17 @@ const regionsUnexploredAstikorBlocks = [
 ];
 
 ServerEvents.tags('item', event => {
+    event.remove('minecraft:shovels', 'minecraft:copper_shovel');
+    event.remove('minecraft:pickaxes', 'minecraft:copper_pickaxe');
+    event.remove('minecraft:cluster_max_harvestables', 'minecraft:copper_pickaxe');
+    event.remove('minecraft:axes', 'minecraft:copper_axe');
+    event.remove('minecraft:hoes', 'minecraft:copper_hoe');
+    event.remove('minecraft:swords', 'minecraft:copper_sword');
+    event.remove('minecraft:head_armor', 'minecraft:copper_helmet');
+    event.remove('minecraft:chest_armor', 'minecraft:copper_chestplate');
+    event.remove('minecraft:leg_armor', 'minecraft:copper_leggings');
+    event.remove('minecraft:foot_armor', 'minecraft:copper_boots');
+
     event.remove('c:flour', [
         'bountifulfares:flour',
         'farm_and_charm:flour'
