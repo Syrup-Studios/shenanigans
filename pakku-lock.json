@@ -269,6 +269,42 @@
             ]
         },
         {
+            "pakku_id": "MpUX5QVXgTKm3z4x",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "alltheleaks"
+            },
+            "name": {
+                "curseforge": "AllTheLeaks (Memory Leak Fix)"
+            },
+            "id": {
+                "curseforge": "1091339"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "alltheleaks-1.1.16-1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9498/307/alltheleaks-1.1.16-1.21.1-neoforge.jar",
+                    "id": "9498307",
+                    "parent_id": "1091339",
+                    "hashes": {
+                        "sha1": "216772b6278e0d99208517a9207721318903f1e5",
+                        "md5": "cca11f0a0cdf1bc25f92148a39b8d4db"
+                    },
+                    "required_dependencies": [],
+                    "size": 573753,
+                    "date_published": "2026-11-07T19:18:36.620Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "3QCx8P8PVXVGJ41N",
             "type": "MOD",
             "side": "BOTH",
@@ -947,6 +983,69 @@
                     "required_dependencies": [],
                     "size": 576717,
                     "date_published": "2026-08-06T21:02:12.390Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "2PRoqJ6wK6NDrpji",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "asyncparticles",
+                "modrinth": "asyncparticles"
+            },
+            "name": {
+                "curseforge": "AsyncParticles",
+                "modrinth": "AsyncParticles"
+            },
+            "id": {
+                "curseforge": "1215753",
+                "modrinth": "c3onkd5k"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "AsyncParticles-21.1.4.14-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/9771/465/AsyncParticles-21.1.4.14-1.21.1.jar",
+                    "id": "9771465",
+                    "parent_id": "1215753",
+                    "hashes": {
+                        "sha1": "6000df535465f3fbf3242c84229ab16968164d03",
+                        "md5": "c279c5059023dbb74b4559f081cc31ce"
+                    },
+                    "required_dependencies": [],
+                    "size": 1335239,
+                    "date_published": "2026-11-23T11:18:11.783Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "AsyncParticles-21.1.4.14+1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/c3onkd5k/versions/3Svh1w9H/AsyncParticles-21.1.4.14+1.21.1.jar",
+                    "id": "3Svh1w9H",
+                    "parent_id": "c3onkd5k",
+                    "hashes": {
+                        "sha512": "274ea3f28c88babba2819df99581c8980d3409f1abdbb8fa1d64c23172c54dfb8b390fe941e84d0d399ccd782aa440e0a36998eb48427cfeee2cba208187b89b",
+                        "sha1": "6000df535465f3fbf3242c84229ab16968164d03"
+                    },
+                    "required_dependencies": [],
+                    "size": 1335239,
+                    "date_published": "2026-11-23T11:16:32.191514Z"
                 }
             ]
         },
@@ -6927,6 +7026,74 @@
                     ],
                     "size": 1396,
                     "date_published": "2025-04-26T04:37:55.178597Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "uJhJLbMd0JTTLIIe",
+            "pakku_links": [
+                "9OqTWe2jXDuaZ1Iw"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "fastsuite",
+                "modrinth": "fastsuite"
+            },
+            "name": {
+                "curseforge": "FastSuite",
+                "modrinth": "FastSuite"
+            },
+            "id": {
+                "curseforge": "475117",
+                "modrinth": "roccmqou"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "FastSuite-1.21.1-6.0.7.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/7527/945/FastSuite-1.21.1-6.0.7.jar",
+                    "id": "7527945",
+                    "parent_id": "475117",
+                    "hashes": {
+                        "sha1": "664e62684311f727f1fac18f0de28e5317874b7e",
+                        "md5": "010a9646123e843de2468805068f0c34"
+                    },
+                    "required_dependencies": [
+                        "283644"
+                    ],
+                    "size": 28193,
+                    "date_published": "2026-01-26T00:38:35Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "FastSuite-1.21.1-6.0.7.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/roccmqou/versions/OQZRQcDM/FastSuite-1.21.1-6.0.7.jar",
+                    "id": "OQZRQcDM",
+                    "parent_id": "roccmqou",
+                    "hashes": {
+                        "sha512": "16356d513a7569d3b6815c4697b916098e0fdfbe2f2d0189c19099e95569a363d1442607b32666c7028a2c702040bdaf18b4224bcc5a39fe32dc38b00947534f",
+                        "sha1": "9dd867fe29642d9e3f2f9059f1abf372936fbabc"
+                    },
+                    "required_dependencies": [
+                        "tCkE8p2N"
+                    ],
+                    "size": 28192,
+                    "date_published": "2026-06-19T01:19:32.689889Z"
                 }
             ]
         },
@@ -13217,6 +13384,67 @@
             ]
         },
         {
+            "pakku_id": "9OqTWe2jXDuaZ1Iw",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "placebo",
+                "modrinth": "placebo"
+            },
+            "name": {
+                "curseforge": "Placebo",
+                "modrinth": "Placebo"
+            },
+            "id": {
+                "curseforge": "283644",
+                "modrinth": "tCkE8p2N"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "Placebo-1.21.1-9.9.4.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9153/39/Placebo-1.21.1-9.9.4.jar",
+                    "id": "9153039",
+                    "parent_id": "283644",
+                    "hashes": {
+                        "sha1": "007d52a42020a331d5272495f6d676e0ad1a2c13",
+                        "md5": "aa28b32050534747dab7fa167e443c1a"
+                    },
+                    "required_dependencies": [],
+                    "size": 326063,
+                    "date_published": "2026-10-13T02:09:51.347Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "Placebo-1.21.1-9.9.4.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/B5zbSVlT/Placebo-1.21.1-9.9.4.jar",
+                    "id": "B5zbSVlT",
+                    "parent_id": "tCkE8p2N",
+                    "hashes": {
+                        "sha512": "4f3a9c5974132f3638c262c56b0c2886df2bc58027c961aa11d06d0ae2e608b63f24f949b2f8c240989e2a1bfe303fd237c5f2d49269453ad6c2ff1f85f2c648",
+                        "sha1": "007d52a42020a331d5272495f6d676e0ad1a2c13"
+                    },
+                    "required_dependencies": [],
+                    "size": 326063,
+                    "date_published": "2026-10-13T02:09:52.058831Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "tVHhK8IIFFA1FTSJ",
             "type": "MOD",
             "side": "BOTH",
@@ -16498,6 +16726,74 @@
             ]
         },
         {
+            "pakku_id": "jo83tdZ9VCE5bjsq",
+            "pakku_links": [
+                "40pkftCW8dp12uvJ"
+            ],
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "curseforge": "structure-layout-optimizer",
+                "modrinth": "structure-layout-optimizer"
+            },
+            "name": {
+                "curseforge": "Structure Layout Optimizer",
+                "modrinth": "Structure Layout Optimizer"
+            },
+            "id": {
+                "curseforge": "1087831",
+                "modrinth": "ayPU0OHc"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "structure_layout_optimizer-neoforge-1.0.13.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9619/387/structure_layout_optimizer-neoforge-1.0.13.jar",
+                    "id": "9619387",
+                    "parent_id": "1087831",
+                    "hashes": {
+                        "sha1": "f6c9a3393e9b833ca4671c093c38fccabcdaea0d",
+                        "md5": "d7400118c6ecbc612e3ebfa37cb1299e"
+                    },
+                    "required_dependencies": [
+                        "714059"
+                    ],
+                    "size": 95065,
+                    "date_published": "2026-11-14T22:03:22.600Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "structure_layout_optimizer-neoforge-1.0.13.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/ayPU0OHc/versions/cn0D1llp/structure_layout_optimizer-neoforge-1.0.13.jar",
+                    "id": "cn0D1llp",
+                    "parent_id": "ayPU0OHc",
+                    "hashes": {
+                        "sha512": "61629e94f05bb9baadfd4ef480ec2158b0633a0c72c4e688660b40e549e1f7b3621058de0743f31f5014370158bc6ea223bdc5929a8183fbe041d50653211703",
+                        "sha1": "f6c9a3393e9b833ca4671c093c38fccabcdaea0d"
+                    },
+                    "required_dependencies": [
+                        "M1953qlQ"
+                    ],
+                    "size": 95065,
+                    "date_published": "2026-11-14T22:03:22.678954Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "tzBJGFNFY6LyPSiE",
             "type": "MOD",
             "slug": {
@@ -19339,6 +19635,67 @@
                     "required_dependencies": [],
                     "size": 1223197,
                     "date_published": "2026-10-16T21:35:07.230Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "YfUxNEAEQysImr3A",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "curseforge": "quick-pack",
+                "modrinth": "quick-pack"
+            },
+            "name": {
+                "curseforge": "quick pack",
+                "modrinth": "quick pack"
+            },
+            "id": {
+                "curseforge": "1380888",
+                "modrinth": "pSISfJ4O"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "quick-pack-neoforge-1.5.2-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9718/813/quick-pack-neoforge-1.5.2-1.21.1.jar",
+                    "id": "9718813",
+                    "parent_id": "1380888",
+                    "hashes": {
+                        "sha1": "f833d01c80bf8774e84026fb101792b4c382b3d3",
+                        "md5": "26c2c6079387bc81728daa29b4ffb8c6"
+                    },
+                    "required_dependencies": [],
+                    "size": 21473,
+                    "date_published": "2026-11-20T16:54:14.490Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "quick-pack-neoforge-1.5.2+1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/pSISfJ4O/versions/39DAGpRf/quick-pack-neoforge-1.5.2+1.21.1.jar",
+                    "id": "39DAGpRf",
+                    "parent_id": "pSISfJ4O",
+                    "hashes": {
+                        "sha512": "a0aadfcfadbb7f5c8298dd47be56217bc61470ebcd2bd75a600a8f5a6b2659af54a80c3387df3283552d0822d37e1e798cc77f974203d86d731c4c0aedc3f3fd",
+                        "sha1": "f833d01c80bf8774e84026fb101792b4c382b3d3"
+                    },
+                    "required_dependencies": [],
+                    "size": 21473,
+                    "date_published": "2026-11-20T16:54:13.958160Z"
                 }
             ]
         },

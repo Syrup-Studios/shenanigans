@@ -135,6 +135,15 @@
         },
         "watermedia-binaries": {
             "side": "CLIENT"
+        },
+        "quick-pack": {
+            "side": "CLIENT"
+        },
+        "structure-layout-optimizer": {
+            "side": "BOTH"
+        },
+        "alltheleaks": {
+            "side": "BOTH"
         }
     },
     "publish": {
