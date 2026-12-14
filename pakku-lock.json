@@ -15060,7 +15060,7 @@
         {
             "pakku_id": "q70nOMsl4siRBZXx",
             "type": "MOD",
-            "side": "SERVER",
+            "side": "BOTH",
             "slug": {
                 "curseforge": "servercore",
                 "modrinth": "servercore"

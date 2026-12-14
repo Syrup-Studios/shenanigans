@@ -1,0 +1,5 @@
+{
+  "retainDetailOnLowFps": false,
+  "animationLODDistance": 14,
+  "modelUpdateFrequency": "Slow"
+}

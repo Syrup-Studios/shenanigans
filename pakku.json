@@ -84,6 +84,9 @@
         "melody": {
             "side": "CLIENT"
         },
+        "servercore": {
+            "side": "BOTH"
+        },
         "signtweaks": {
             "side": "CLIENT"
         },
