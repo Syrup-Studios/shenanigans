@@ -86,6 +86,14 @@ ServerEvents.tags('item', event => {
     event.remove('minecraft:leg_armor', 'minecraft:copper_leggings');
     event.remove('minecraft:foot_armor', 'minecraft:copper_boots');
 
+    event.remove('c:chests', 'minecraft:chest');
+    event.remove('c:chests/wooden', 'minecraft:chest');
+    event.remove('handcrafted:chests', 'minecraft:chest');
+    event.remove('c:barrels', 'minecraft:barrel');
+    event.remove('c:barrels/wooden', 'minecraft:barrel');
+    event.remove('chipped:barrel', 'minecraft:barrel');
+    event.add('c:chests/wooden', 'sophisticatedstorage:chest');
+
     event.remove('c:flour', [
         'bountifulfares:flour',
         'farm_and_charm:flour'
@@ -176,6 +184,13 @@ ServerEvents.tags('item', event => {
 
 
 ServerEvents.tags('block', event => {
+    event.remove('c:chests', 'minecraft:chest');
+    event.remove('c:chests/wooden', 'minecraft:chest');
+    event.remove('c:barrels', 'minecraft:barrel');
+    event.remove('c:barrels/wooden', 'minecraft:barrel');
+    event.remove('chipped:barrel', 'minecraft:barrel');
+    event.add('c:chests/wooden', 'sophisticatedstorage:chest');
+
     event.add('create:wrench_pickup', [
         '#c:chests',
         '#c:barrels',
