@@ -147,6 +147,18 @@
         },
         "pack-analytics": {
             "side": "BOTH"
+        },
+        "sodium": {
+            "update_strategy": "NONE"
+        },
+        "sodium-extra": {
+            "update_strategy": "NONE"
+        },
+        "reeses-sodium-options": {
+            "update_strategy": "NONE"
+        },
+        "veil": {
+            "update_strategy": "NONE"
         }
     },
     "publish": {

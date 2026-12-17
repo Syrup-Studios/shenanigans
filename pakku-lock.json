@@ -7617,7 +7617,7 @@
                 "modrinth": "fragmentum"
             },
             "name": {
-                "curseforge": "Fragmentum 🧩 NeoForge",
+                "curseforge": "Fragmentum \ud83e\udde9 NeoForge",
                 "modrinth": "Fragmentum"
             },
             "id": {
@@ -9326,8 +9326,8 @@
                 "modrinth": "jade"
             },
             "name": {
-                "curseforge": "Jade 🔍",
-                "modrinth": "Jade 🔍"
+                "curseforge": "Jade \ud83d\udd0d",
+                "modrinth": "Jade \ud83d\udd0d"
             },
             "id": {
                 "curseforge": "324717",
@@ -9589,8 +9589,8 @@
                 "modrinth": "kiwi"
             },
             "name": {
-                "curseforge": "Kiwi 🥝 (Neo/Forge)",
-                "modrinth": "Kiwi 🥝"
+                "curseforge": "Kiwi \ud83e\udd5d (Neo/Forge)",
+                "modrinth": "Kiwi \ud83e\udd5d"
             },
             "id": {
                 "curseforge": "303657",
@@ -12758,7 +12758,7 @@
                 "modrinth": "oceans-delight"
             },
             "name": {
-                "curseforge": "Ocean's Delight",
+                "curseforge": "Ocean's\u00a0Delight",
                 "modrinth": "Ocean's Delight"
             },
             "id": {
@@ -13476,8 +13476,8 @@
                 "modrinth": "particular-reforged"
             },
             "name": {
-                "curseforge": "Particular ✨ Reforged",
-                "modrinth": "Particular ✨ Reforged"
+                "curseforge": "Particular \u2728 Reforged",
+                "modrinth": "Particular \u2728 Reforged"
             },
             "id": {
                 "curseforge": "1219053",
@@ -14319,7 +14319,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
+                    "file_name": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -14327,22 +14327,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/j25gmOs5/reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
-                    "id": "j25gmOs5",
+                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/nRS0RBpc/reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
+                    "id": "nRS0RBpc",
                     "parent_id": "Bh37bMuy",
                     "hashes": {
-                        "sha512": "e0010f560e6afd4a6fe0ffcf82e3f7d853c4569e03dc7f6e1f78da9131b6c8f9066de3f980394b05f2bd5400f8ae8547641e0f357bd41d6fbbada4f99072c4b4",
-                        "sha1": "baa73ea3ddfce10072d1a5f6aea91b23aa207e90"
+                        "sha512": "1b01b52e26739a0584c805c9cbcbdb12b6fe26f5925c76564ec8319ca9985651d766881a1e1eb8de12ab8cfed54d83d1a751877e6aece0beec67003713c3402c",
+                        "sha1": "2222aa3ad9aa9688b63f7640a6015467c06691c1"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 266884,
-                    "date_published": "2026-12-09T08:59:53.144783Z"
+                    "size": 266738,
+                    "date_published": "2026-11-21T20:41:56.012533Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "reeses-sodium-options-neoforge-2.2.9-mc1.21.1.jar",
+                    "file_name": "reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -14350,18 +14350,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10158/855/reeses-sodium-options-neoforge-2.2.9-mc1.21.1.jar",
-                    "id": "10158855",
+                    "url": "https://edge.forgecdn.net/files/9739/754/reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar",
+                    "id": "9739754",
                     "parent_id": "511319",
                     "hashes": {
-                        "sha1": "baa73ea3ddfce10072d1a5f6aea91b23aa207e90",
-                        "md5": "07ddd4ed8d0547cacf407fbf7bb46552"
+                        "sha1": "2222aa3ad9aa9688b63f7640a6015467c06691c1",
+                        "md5": "d4729a79f41a700889d09b56694cc47f"
                     },
                     "required_dependencies": [
                         "394468"
                     ],
-                    "size": 266884,
-                    "date_published": "2026-12-09T08:59:49.550Z"
+                    "size": 266738,
+                    "date_published": "2026-11-21T20:41:52.247Z"
                 }
             ]
         },
@@ -16318,7 +16318,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-neoforge-0.8.15+mc1.21.1.jar",
+                    "file_name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16326,20 +16326,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15+mc1.21.1.jar",
-                    "id": "npJ9iftz",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13+mc1.21.1.jar",
+                    "id": "uMOpc5uV",
                     "parent_id": "AANobbMI",
                     "hashes": {
-                        "sha512": "6908e26136de93527135ac8985e2db6908a44f4d6177caae384a435a9cc1ca5f8f9bea8caa074ccee683284c5ee3512d30129011ae990eebacdab7a5ef8715a4",
-                        "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
+                        "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
+                        "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693"
                     },
                     "required_dependencies": [],
-                    "size": 1298426,
-                    "date_published": "2026-12-08T16:07:21.200167Z"
+                    "size": 1292934,
+                    "date_published": "2026-08-28T20:55:02.593669Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sodium-neoforge-0.8.15-mc1.21.1.jar",
+                    "file_name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16347,16 +16347,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10139/633/sodium-neoforge-0.8.15-mc1.21.1.jar",
-                    "id": "10139633",
+                    "url": "https://edge.forgecdn.net/files/8756/580/sodium-neoforge-0.8.13+mc1.21.1.jar",
+                    "id": "8756580",
                     "parent_id": "394468",
                     "hashes": {
-                        "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
-                        "md5": "9015f18e87c91e2e963d16e7890394ea"
+                        "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+                        "md5": "c2bc7287841c29e25ce553baae1700a0"
                     },
                     "required_dependencies": [],
-                    "size": 1298426,
-                    "date_published": "2026-12-08T16:07:15.407Z"
+                    "size": 1292934,
+                    "date_published": "2026-08-28T20:54:55.687Z"
                 }
             ]
         },
@@ -16382,7 +16382,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
+                    "file_name": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16390,22 +16390,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/EFEzBx1v/sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
-                    "id": "EFEzBx1v",
+                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/T819dLGI/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+                    "id": "T819dLGI",
                     "parent_id": "PtjYWJkn",
                     "hashes": {
-                        "sha512": "45234810328b42b9feb5aa4d86c40247d9e8ab1aeaee7aa5c541e0e0a77ca0731034649b7e2b6cd96f076220fb95f5f2d64e87c2e390edfa623570e0a342f6b6",
-                        "sha1": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71"
+                        "sha512": "1f213565e110e39a3e70ce5327f31448b301d2365f7ea281e06535169fd088f7d635370db7417adc927b1278eaefd75c77def7519395408ed0f86f6be240c076",
+                        "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 483383,
-                    "date_published": "2026-12-08T17:21:55.191691Z"
+                    "size": 483373,
+                    "date_published": "2026-10-25T16:34:13.657975Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sodium-extra-neoforge-0.9.7-mc1.21.1.jar",
+                    "file_name": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16413,18 +16413,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10140/836/sodium-extra-neoforge-0.9.7-mc1.21.1.jar",
-                    "id": "10140836",
+                    "url": "https://edge.forgecdn.net/files/9324/102/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+                    "id": "9324102",
                     "parent_id": "447673",
                     "hashes": {
-                        "sha1": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71",
-                        "md5": "0d0ca7fb65893700bc3f83c97558a346"
+                        "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068",
+                        "md5": "234f34e7c863e4e95ef802910ae0d055"
                     },
                     "required_dependencies": [
                         "394468"
                     ],
-                    "size": 483383,
-                    "date_published": "2026-12-08T17:21:50.830Z"
+                    "size": 483373,
+                    "date_published": "2026-10-25T16:34:07.593Z"
                 }
             ]
         },
@@ -18415,7 +18415,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "veil-neoforge-1.21.1-4.5.3.jar",
+                    "file_name": "veil-neoforge-1.21.1-4.5.2.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -18423,20 +18423,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/3KUWeVhG/versions/YxSMQDbe/veil-neoforge-1.21.1-4.5.3.jar",
-                    "id": "YxSMQDbe",
+                    "url": "https://cdn.modrinth.com/data/3KUWeVhG/versions/IpGnlNgK/veil-neoforge-1.21.1-4.5.2.jar",
+                    "id": "IpGnlNgK",
                     "parent_id": "3KUWeVhG",
                     "hashes": {
-                        "sha512": "9d0ccfd89bf74c13d27025d493208cd8fb8cce41d3c1382f7638572101c0117f4d9e571692c63e5033222703ed5e98ad9ae85638f9d57db75db9455f025f177a",
-                        "sha1": "5f760460b32f11dab4821a10a83cf8b71c8f6341"
+                        "sha512": "046de1b45b94431c4faba4dd16b559491a433644a1ea1aa7e1edf2a5c37bde85d192bbf362297d4a4a04b8ab24ba9b6f9ec72a84f8de3affdb87bc72d52aa8c1",
+                        "sha1": "b9994fd16bac1f78633e17b69ea04b76c0f2654f"
                     },
                     "required_dependencies": [],
-                    "size": 3404708,
-                    "date_published": "2026-12-16T20:33:43.500712Z"
+                    "size": 3402614,
+                    "date_published": "2026-10-10T16:43:15.516110Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "veil-neoforge-1.21.1-4.5.3.jar",
+                    "file_name": "veil-neoforge-1.21.1-4.5.2.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -18444,16 +18444,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10363/848/veil-neoforge-1.21.1-4.5.3.jar",
-                    "id": "10363848",
+                    "url": "https://edge.forgecdn.net/files/9119/940/veil-neoforge-1.21.1-4.5.2.jar",
+                    "id": "9119940",
                     "parent_id": "1517006",
                     "hashes": {
-                        "sha1": "5f760460b32f11dab4821a10a83cf8b71c8f6341",
-                        "md5": "24196393c46bec9317f69791da37bbe2"
+                        "sha1": "b9994fd16bac1f78633e17b69ea04b76c0f2654f",
+                        "md5": "e73a020857df3dc916a2ad43c2a99ed8"
                     },
                     "required_dependencies": [],
-                    "size": 3404708,
-                    "date_published": "2026-12-16T20:33:43.310Z"
+                    "size": 3402614,
+                    "date_published": "2026-10-10T16:43:12.813Z"
                 }
             ]
         },
@@ -19825,7 +19825,7 @@
                 "modrinth": "lets-do-wildernature"
             },
             "name": {
-                "curseforge": "[Let's Do] WilderNature",
+                "curseforge": "[Let's Do]\u00a0WilderNature",
                 "modrinth": "[Let's Do] WilderNature"
             },
             "id": {
@@ -19892,8 +19892,8 @@
                 "modrinth": "owo-lib"
             },
             "name": {
-                "curseforge": "oωo (owo-lib)",
-                "modrinth": "oωo (owo-lib)"
+                "curseforge": "o\u03c9o (owo-lib)",
+                "modrinth": "o\u03c9o (owo-lib)"
             },
             "id": {
                 "curseforge": "532610",
