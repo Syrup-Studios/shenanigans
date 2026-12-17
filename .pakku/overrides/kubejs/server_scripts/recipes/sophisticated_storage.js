@@ -33,4 +33,18 @@ ServerEvents.recipes(event => {
     if (name !== 'chest') key.S = { tag: 'minecraft:wooden_slabs' }
     add(id, `sophisticatedstorage:${name}`, 'sophisticatedstorage:generic_wood_storage', pattern, key, name === 'chest' ? 'oak' : 'spruce')
   })
+
+  event.remove({ id: 'sophisticatedbackpacks:backpack' })
+  event.custom({
+    'neoforge:conditions': [{ type: 'sophisticatedcore:item_enabled', itemRegistryName: 'sophisticatedbackpacks:backpack' }],
+    type: 'minecraft:crafting_shaped',
+    category: 'misc',
+    pattern: ['SLS', 'SCS', 'LLL'],
+    key: {
+      C: { tag: 'c:chests/wooden' },
+      L: { tag: 'c:leathers' },
+      S: { tag: 'c:strings' }
+    },
+    result: { count: 1, id: 'sophisticatedbackpacks:backpack' }
+  }).id('sophisticatedbackpacks:backpack')
 })
