@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import argparse
 import json
 import os
 from pathlib import Path
@@ -284,12 +285,31 @@ def modrinth_preflight(token, project, version, user_agent):
     return project_id, bool(matches)
 
 
+def parse_args(argv):
+    parser = argparse.ArgumentParser(
+        prog="./publish",
+        description="Export and publish the modpack to Modrinth and/or CurseForge.",
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Export and validate without uploading.",
+    )
+    parser.add_argument(
+        "--modrinth",
+        action="store_true",
+        help="Publish to Modrinth only (can be combined with --curseforge).",
+    )
+    parser.add_argument(
+        "--curseforge",
+        action="store_true",
+        help="Publish to CurseForge only (can be combined with --modrinth).",
+    )
+    return parser.parse_args(argv)
+
+
 def main():
-    if sys.argv[1:] == ["--help"]:
-        print("Usage: ./publish [--dry-run]")
-        return
-    if sys.argv[1:] not in ([], ["--dry-run"]):
-        fail("usage: ./publish [--dry-run]")
+    args = parse_args(sys.argv[1:])
 
     pack = read_json(ROOT / "pakku.json")
     lock = read_json(ROOT / "pakku-lock.json")
@@ -316,7 +336,19 @@ def main():
         release_type = config["release_type"]
         if release_type not in ("release", "beta", "alpha"):
             raise ValueError("publish.release_type must be release, beta, or alpha")
-        platforms = ("modrinth", "curseforge") if target == "multiplatform" else (target,)
+        available_platforms = ("modrinth", "curseforge") if target == "multiplatform" else (target,)
+        requested_platforms = tuple(
+            platform for platform, enabled in (("modrinth", args.modrinth), ("curseforge", args.curseforge)) if enabled
+        )
+        if requested_platforms:
+            unsupported = [platform for platform in requested_platforms if platform not in available_platforms]
+            if unsupported:
+                raise ValueError(
+                    f"requested platform(s) {', '.join(unsupported)} not enabled by pakku-lock.json target: {target}"
+                )
+            platforms = requested_platforms
+        else:
+            platforms = available_platforms
         project_ids = {platform: config[platform] for platform in platforms}
         if any(not isinstance(project_ids[p], (str, int)) or not str(project_ids[p]) for p in platforms):
             raise ValueError("publish must contain the project ID for each target platform")
@@ -342,7 +374,7 @@ def main():
         fail(f"missing or empty changelog: {changelog_path}")
 
     tokens = publish_tokens(global_config)
-    dry_run = sys.argv[1:] == ["--dry-run"] or any(not tokens[p] for p in platforms)
+    dry_run = args.dry_run or any(not tokens[p] for p in platforms)
 
     try:
         subprocess.run(["pakku-mc", "export"], cwd=ROOT, check=True)
