@@ -145,6 +145,70 @@ def artifact(kind, suffix, required_member, name, version, optional=False):
     return path
 
 
+def curseforge_project_id_for_slug(lock, slug, default_id):
+    for project in lock.get("projects", []):
+        if not isinstance(project, dict):
+            continue
+        slugs = project.get("slug", {})
+        if isinstance(slugs, dict) and slug in (slugs.get("curseforge"), slugs.get("modrinth")):
+            cf_id = project.get("id", {}).get("curseforge")
+            if cf_id is not None:
+                try:
+                    return int(cf_id)
+                except (TypeError, ValueError):
+                    pass
+    return default_id
+
+
+def strip_no_chat_reports_from_curseforge(path, lock):
+    cf_project_id = curseforge_project_id_for_slug(lock, "no-chat-reports", 634062)
+    override_prefixes = (
+        "overrides/config/defaultoptions/extra/config/NoChatReports/",
+        "overrides/config/NoChatReports/",
+    )
+    tmp_path = path.with_suffix(f"{path.suffix}.tmp")
+    removed_manifest = 0
+    removed_overrides = 0
+    try:
+        with zipfile.ZipFile(path, "r") as zin, zipfile.ZipFile(tmp_path, "w") as zout:
+            for item in zin.infolist():
+                member_name = item.filename
+                if member_name.startswith(override_prefixes):
+                    removed_overrides += 1
+                    continue
+                data = zin.read(member_name)
+                if member_name == "manifest.json":
+                    manifest = json.loads(data.decode("utf-8"))
+                    files = manifest.get("files", [])
+                    filtered = [entry for entry in files if entry.get("projectID") != cf_project_id]
+                    removed_manifest = len(files) - len(filtered)
+                    if removed_manifest:
+                        manifest["files"] = filtered
+                        data = (json.dumps(manifest, indent=2) + "\n").encode("utf-8")
+                elif member_name == "modlist.html":
+                    text = data.decode("utf-8")
+                    updated = re.sub(
+                        r'<li><a href="[^"]*no-chat-reports[^"]*">[^<]*</a></li>\n?',
+                        "",
+                        text,
+                        flags=re.IGNORECASE,
+                    )
+                    if updated != text:
+                        data = updated.encode("utf-8")
+                zout.writestr(item, data)
+        if removed_manifest or removed_overrides:
+            os.replace(tmp_path, path)
+            print(
+                f"Removed No Chat Reports from {path.relative_to(ROOT)} "
+                f"({removed_manifest} manifest entry, {removed_overrides} override entries)."
+            )
+        else:
+            tmp_path.unlink(missing_ok=True)
+    except (OSError, zipfile.BadZipFile, json.JSONDecodeError) as error:
+        tmp_path.unlink(missing_ok=True)
+        fail(f"failed to remove No Chat Reports from {path.relative_to(ROOT)}: {error}")
+
+
 def curseforge_game_version_ids(token, mc_versions, loaders):
     headers = {"X-Api-Token": token}
     try:
@@ -289,6 +353,8 @@ def main():
     if "modrinth" in platforms:
         outputs["modrinth"] = artifact("modrinth", ".mrpack", "modrinth.index.json", name, version)
     if "curseforge" in platforms:
+        outputs["curseforge"] = artifact("curseforge", ".zip", "manifest.json", name, version)
+        strip_no_chat_reports_from_curseforge(outputs["curseforge"], lock)
         outputs["curseforge"] = artifact("curseforge", ".zip", "manifest.json", name, version)
     serverpack = artifact("serverpack", ".zip", "", name, version, optional=True)
 
