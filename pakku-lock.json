@@ -56,7 +56,7 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/1017/2942/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+                    "url": "https://edge.forgecdn.net/files/10172/942/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
                     "id": "10172942",
                     "parent_id": "521480",
                     "hashes": {
@@ -6402,7 +6402,7 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/1014/4400/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+                    "url": "https://edge.forgecdn.net/files/10144/400/entityculling-neoforge-1.12.3-mc1.21.1.jar",
                     "id": "10144400",
                     "parent_id": "448233",
                     "hashes": {
@@ -7617,7 +7617,7 @@
                 "modrinth": "fragmentum"
             },
             "name": {
-                "curseforge": "Fragmentum \ud83e\udde9 NeoForge",
+                "curseforge": "Fragmentum 🧩 NeoForge",
                 "modrinth": "Fragmentum"
             },
             "id": {
@@ -8292,7 +8292,7 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/1006/9179/hapi-neoforge-1.21.1-1.2.1.jar",
+                    "url": "https://edge.forgecdn.net/files/10069/179/hapi-neoforge-1.21.1-1.2.1.jar",
                     "id": "10069179",
                     "parent_id": "883374",
                     "hashes": {
@@ -9326,8 +9326,8 @@
                 "modrinth": "jade"
             },
             "name": {
-                "curseforge": "Jade \ud83d\udd0d",
-                "modrinth": "Jade \ud83d\udd0d"
+                "curseforge": "Jade 🔍",
+                "modrinth": "Jade 🔍"
             },
             "id": {
                 "curseforge": "324717",
@@ -9589,8 +9589,8 @@
                 "modrinth": "kiwi"
             },
             "name": {
-                "curseforge": "Kiwi \ud83e\udd5d (Neo/Forge)",
-                "modrinth": "Kiwi \ud83e\udd5d"
+                "curseforge": "Kiwi 🥝 (Neo/Forge)",
+                "modrinth": "Kiwi 🥝"
             },
             "id": {
                 "curseforge": "303657",
@@ -11612,7 +11612,7 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/1035/5777/MossyLib-2.1.1-1.21.1-neoforge.jar",
+                    "url": "https://edge.forgecdn.net/files/10355/777/MossyLib-2.1.1-1.21.1-neoforge.jar",
                     "id": "10355777",
                     "parent_id": "1399257",
                     "hashes": {
@@ -12464,7 +12464,7 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/1015/8121/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+                    "url": "https://edge.forgecdn.net/files/10158/121/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
                     "id": "10158121",
                     "parent_id": "433760",
                     "hashes": {
@@ -12758,7 +12758,7 @@
                 "modrinth": "oceans-delight"
             },
             "name": {
-                "curseforge": "Ocean's\u00a0Delight",
+                "curseforge": "Ocean's Delight",
                 "modrinth": "Ocean's Delight"
             },
             "id": {
@@ -13145,22 +13145,45 @@
             ]
         },
         {
-            "pakku_id": "lFPCAEtrDcGIUd5F",
-            "pakku_links": [
-                "X53pH4teDt5MPBsz"
-            ],
+            "pakku_id": "7zHtJK8KibVaGYdM",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
+                "curseforge": "pack-analytics",
                 "modrinth": "pack-analytics"
             },
             "name": {
+                "curseforge": "Pack Analytics",
                 "modrinth": "Pack Analytics"
             },
             "id": {
+                "curseforge": "1129768",
                 "modrinth": "4ZsHhmN9"
             },
             "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "packanalytics-2.0.1-1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10355/65/packanalytics-2.0.1-1.21.1-neoforge.jar",
+                    "id": "10355065",
+                    "parent_id": "1129768",
+                    "hashes": {
+                        "sha1": "7fdee8b002b2d5fd43657e3ceeab499e079cfa79",
+                        "md5": "81ee653d80155f09b9b98f24403c5f7c"
+                    },
+                    "required_dependencies": [
+                        "1104882"
+                    ],
+                    "size": 21758,
+                    "date_published": "2026-12-16T13:07:49.053Z"
+                },
                 {
                     "type": "modrinth",
                     "file_name": "packanalytics-2.0.1+1.21.1-neoforge.jar",
@@ -13476,8 +13499,8 @@
                 "modrinth": "particular-reforged"
             },
             "name": {
-                "curseforge": "Particular \u2728 Reforged",
-                "modrinth": "Particular \u2728 Reforged"
+                "curseforge": "Particular ✨ Reforged",
+                "modrinth": "Particular ✨ Reforged"
             },
             "id": {
                 "curseforge": "1219053",
@@ -14316,6 +14339,7 @@
                 "curseforge": "511319",
                 "modrinth": "Bh37bMuy"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "modrinth",
@@ -16315,6 +16339,7 @@
                 "curseforge": "394468",
                 "modrinth": "AANobbMI"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "modrinth",
@@ -16379,6 +16404,7 @@
                 "curseforge": "447673",
                 "modrinth": "PtjYWJkn"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "modrinth",
@@ -18412,6 +18438,7 @@
                 "modrinth": "3KUWeVhG",
                 "curseforge": "1517006"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "modrinth",
@@ -19825,7 +19852,7 @@
                 "modrinth": "lets-do-wildernature"
             },
             "name": {
-                "curseforge": "[Let's Do]\u00a0WilderNature",
+                "curseforge": "[Let's Do] WilderNature",
                 "modrinth": "[Let's Do] WilderNature"
             },
             "id": {
@@ -19892,8 +19919,8 @@
                 "modrinth": "owo-lib"
             },
             "name": {
-                "curseforge": "o\u03c9o (owo-lib)",
-                "modrinth": "o\u03c9o (owo-lib)"
+                "curseforge": "oωo (owo-lib)",
+                "modrinth": "oωo (owo-lib)"
             },
             "id": {
                 "curseforge": "532610",
