@@ -1,0 +1,151 @@
+## Changelog 0.13.0
+
+### Added
+- [Let's Do] Foundation
+- AllTheLeaks (Memory Leak Fix)
+- Animaniax
+- Asphodel API
+- AsyncParticles
+- Bathymetry
+- Better Respawn
+- Configurable
+- FastSuite
+- Fish 'N' Ships
+- Grounded
+- Hybrid API [HAPI]
+- MezzConfig
+- Mob AI Tweaks
+- MossyLib
+- Neruina - Ticking Entity Fixer
+- Overgeared
+- Pack Analytics
+- Particle Effects
+- Placebo
+- quick pack
+- SculkProtect
+- Structure Layout Optimizer
+- TrimsEffects
+- Veil
+- WATERMEDIA: Binaries
+- WATERMeDIA: Multimedia API
+
+### Changed
+- Redesigned the FancyMenu title screen layout with a background video, custom menu state controls, and a Skins button
+- Disabled the NCL Skins title screen preview, Dungeon Configs title screen button, and Supplementaries configs button to match the new title screen
+- Removed Blocks&Stuff from the default enabled resource packs
+- Fixed double resource loading on first launch by setting default resource packs in options.txt and clearing defaultResourcePacks in defaultoptions-common.toml
+- Lowered the default render distance from 12 to 10 in options.txt
+- Added a Streams Reflowing configuration override for stream generation, banks, vegetation, currents, and water behavior
+- Replaced vanilla copper tools and armor with Overgeared variants, removed vanilla copper gear from item tags and recipes, and updated copper nugget smelting and blasting recipes
+- Added client configuration overrides for Entity Model Features, Entity Texture Features, JEI tooltip search prefix, Particle Rain density, and Sodium fog occlusion
+- Enabled ServerCore breeding caps and prevented players from moving into unloaded chunks
+- ServerCore now runs on both the client and server
+- Added a Pack Analytics configuration override for the Shenanigans pack ID and analytics endpoint
+
+### Updated
+- NeoForge from 21.1.264 to 21.1.268
+- 3D Skin Layers from 1.11.4 to 1.12.0
+- [Let's Do] Bakery - Farm&Charm Compat from 2.1.11 to 2.1.12
+- [Let's Do] Beachparty from 2.1.5 to 2.1.7
+- [Let's Do] Brewery - Farm&Charm Compat from 2.1.13 to 2.1.15
+- [Let's Do] Candlelight - Farm&Charm compat from 2.1.15 to 2.1.17
+- [Let's Do] Farm & Charm from 1.1.29 to 1.1.31
+- [Let's Do] Meadow from 1.4.10 to 1.4.12
+- [Let's Do] WilderNature from 1.1.8 to 1.1.9
+- Almanac from 1.26.10.3 to 1.26.11.1
+- Amendments from 2.2.5 to 2.3.6
+- Architectury API from 13.0.11 to 13.0.12
+- BadOptimizations from 2.4.1 to 3.0.1
+- Balm from 21.0.66 to 21.0.68
+- Beltborne Lanterns from 1.2.5 to 1.2.7
+- Bountiful Fares from 3.0.13 to 3.1.2
+- Cerulean from 1.0.0 to 2.0.0
+- Cirrus from 1.4.1 to 1.4.3
+- Cloth Config API from 15.0.140 to 15.0.166
+- Collective from 8.71 to 9.1
+- Colorful Armor Bar from 1.1.1 to 2.0.0
+- Colorwheel from 1.3.0 to 1.3.3
+- Construction Sticks from 1.5.0 to 1.5.1
+- Create Aeronautics from 1.3.2 to 1.3.3
+- Create: Copycats+ from 3.0.9 to 3.0.11
+- Critters and Companions from 2.7.0 to 2.7.1
+- Curios API from 9.5.1 to 9.6.1
+- Ecologics from 2.3.8 to 2.3.12
+- Elytra Trims from 3.10.0 to 3.10.1
+- EMI Loot from 0.7.9 to 0.7.10
+- Emojiful from 5.2.4 to 5.2.5
+- Entity Culling from 1.11.3 to 1.12.3
+- Entity Model Features from 3.3.12 to 3.3.16
+- Entity Texture Features from 7.2.6 to 7.2.10
+- Envelope from 0.8.1 to 0.8.2
+- Extreme sound muffler from 3.57 to 4.07
+- Fancy World Animations from 1.2.31 to 1.3.15-patch.2
+- FancyMenu from 3.9.14 to 3.11.2
+- Fast IP Ping from 1.0.12 to 1.0.13
+- Fetzi's Displays from 1.1.1 to 1.2.0
+- Field Guide from 1.23.0 to 1.27.3
+- Fragmentum from 5.4.0 to 5.6.0
+- Geckolib from 4.9.3 to 4.9.6
+- Ghosts from 1.3.4 to 1.4.0
+- Heartstone from 1.4.1 to 1.4.2
+- Iceberg from 1.3.2 to 1.3.3
+- Immersive Armors from 1.7.6 to 1.7.7
+- Immersive Furniture from 0.3.4 to 0.5.0
+- Immersive Gateways from 0.0.7 to 0.0.8
+- Immersive Melodies from 0.8.2 to 0.8.6
+- Immersive Optimization from 0.2.0 to 0.3.0 on Modrinth (CurseForge remains on 0.2.0)
+- Immersive Overlays from 1.8.6 to 1.8.9 on Modrinth and 1.8.7 on CurseForge
+- Inventory Totem from 3.6 to 3.7
+- Jade from 15.10.6 to 15.11.0
+- Just Enough Items from 19.70.0.468 on Modrinth and 19.70.0.464 on CurseForge to 19.76.1.484
+- Kiwi from 15.8.7 to 15.8.9
+- Kotlin for Forge from 5.12.0 to 5.13.0
+- KubeJS from build 377 to build 381
+- LambDynamicLights from 4.8.11 to 4.8.12
+- Let Me Despawn from 1.26.10.2 to 1.26.11.1
+- LOD Server Support from 0.20.0 to 0.24.1-beta.1 on Modrinth and 0.24.0 on CurseForge
+- MidnightLib from 1.10.0 to 1.10.1
+- ModernFix from 5.27.27 to 5.28.0
+- Moonlight Lib from 3.7.2 to 3.9.6
+- More Culling from 1.0.10 to 1.0.11
+- Nature's Spirit from 2.3.2 to 2.4.2 on Modrinth (CurseForge remains on 2.3.2)
+- NCL Skins from 1.3.0 to 1.3.4
+- NexusLib from 1.2.0 to 1.2.2
+- Not Enough Animations from 1.12.6 to 1.12.8
+- Not Enough Recipe Book from 0.4.3 to 0.6.2.1
+- OctoLib (ShatterLib) from 0.6.2 to 0.6.3.3
+- Oh The Biomes We've Gone from 2.6.3 to 2.6.4
+- Oh The Trees You'll Grow from 5.3.5 to 5.3.6
+- Particle Rain from 4.0.2 to 4.0.5
+- Particular Reforged from 1.5.7 to 1.6.2
+- Plushie Friends from 1.0.3 to 1.1.0
+- Realistic Bees from 4.4 to 5.1
+- Reconnectible Chains from 2.4.4 to 2.7.0
+- Reese's Sodium Options from 2.2.4 to 2.2.9
+- Reliable Advancements from 6.3.3 to 6.4.0
+- RightClickHarvest from 4.6.1 to 4.7.2
+- Roxy from 0.4.1 to 0.4.2.1
+- Sawmill from 1.8.1 to 1.9.3
+- Scholar from 1.2.10 to 1.2.11
+- Simple Voice Chat from 2.6.27 to 2.6.28
+- Simply Tents from 5.0 to 6.0
+- Sodium from 0.8.13 to 0.8.15
+- Sodium Extra from 0.9.5 to 0.9.7
+- Sophisticated Backpacks from 3.26.18.2235 to 3.26.27.2292
+- Sophisticated Core from 1.5.21.2439 to 1.5.49.2524
+- Sophisticated Storage from 1.6.11.2211 to 1.6.28.2278
+- Spelunkery from 0.4.4 to 0.4.5
+- Streams Reflowing from 2.16.2 to 2.17.5
+- Subtle Effects from 1.15.1 to 1.15.3
+- SuperMartijn642's Core Lib from 1.1.26 to 1.1.28
+- Supplementaries from 4.0.2 to 4.1.6
+- SWAY API from 2.4.5 to 2.5.0
+- Syrup Essentials from 0.4.2 to 0.7.2
+- Syrup Library from 0.5.1 to 0.8.0
+- TxniLib from 1.0.24 to 2.1.0
+
+### Removed
+- AddonsLib
+- Macaw's Oh The Biomes You'll Go / We've Gone
+- Nature's Delight
+- The Roads More Travelled [TRMT]

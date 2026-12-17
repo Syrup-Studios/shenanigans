@@ -1,0 +1,22 @@
+{
+  "menuPreview": {
+    // Choose where to show the clickable NCL Skins player preview on the title screen: right, left, or off.
+    "titleScreen": "off",
+
+    // Choose where to show the clickable NCL Skins player preview in the pause menu: right, left, or off.
+    "pauseMenu": "right"
+  },
+
+  "compatibility": {
+    // Hide catalog skin variants that conflict with an active skin extension. Compatible variants of the same skin remain available.
+    "hideIncompatibleCatalogSkins": false,
+
+    // Hide inactive gallery looks that conflict with an active skin extension. Your current look always remains visible.
+    "hideIncompatibleGalleryLooks": false
+  },
+
+  "storage": {
+    // Open the system folder picker in the currently selected NCL Skins data directory. Reset this option to use the operating system default. Changing this value requires a game restart. Existing data is not moved or deleted.
+    "dataDirectory": ""
+  }
+}

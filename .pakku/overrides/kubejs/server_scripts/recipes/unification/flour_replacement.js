@@ -30,10 +30,17 @@ ServerEvents.recipes(event => {
                 ingredient: {
                     item: 'bountifulfares:maize'
                 },
-                result: {
-                    id: 'create:wheat_flour'
+                primary: {
+                    id: 'create:wheat_flour',
+                    count: 2
                 },
-                result_count: 2
+                primary_category: 'materials',
+                primary_group: 'flour',
+                secondary: {
+                    id: 'bountifulfares:plant_meal',
+                    count: 1
+                },
+                secondary_group: 'plant_meal'
             }
         },
         {
@@ -43,10 +50,17 @@ ServerEvents.recipes(event => {
                 ingredient: {
                     item: 'minecraft:wheat'
                 },
-                result: {
-                    id: 'create:wheat_flour'
+                primary: {
+                    id: 'create:wheat_flour',
+                    count: 2
                 },
-                result_count: 2
+                primary_category: 'materials',
+                primary_group: 'flour',
+                secondary: {
+                    id: 'bountifulfares:plant_meal',
+                    count: 1
+                },
+                secondary_group: 'plant_meal'
             }
         },
         {

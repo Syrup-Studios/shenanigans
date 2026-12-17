@@ -1,3 +1,4 @@
 ## Changelog 0.7.5
 
-- Added Client Sort for inventory sorting.
+### Added
+- Client Sort for inventory sorting

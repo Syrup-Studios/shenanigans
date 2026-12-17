@@ -1,5 +1,5 @@
 ## Changelog 0.10.3
 
-### Changed
-- Updated Custom Loading Screen to 0.2.0.
-- Updated Roxy to 0.4.0.
+### Updated
+- Custom Loading Screen from 0.1.0 to 0.2.0
+- Roxy from 0.3.3 to 0.4.0

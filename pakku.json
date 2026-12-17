@@ -1,6 +1,6 @@
 {
     "name": "Shenanigans",
-    "version": "0.12.0",
+    "version": "0.13.0",
     "author": "Syrup Studios",
     "projects": {
         "alternate-current": {
@@ -84,6 +84,9 @@
         "melody": {
             "side": "CLIENT"
         },
+        "servercore": {
+            "side": "BOTH"
+        },
         "signtweaks": {
             "side": "CLIENT"
         },
@@ -126,6 +129,36 @@
         },
         "spyglass-improvements": {
             "side": "BOTH"
+        },
+        "watermedia": {
+            "side": "CLIENT"
+        },
+        "watermedia-binaries": {
+            "side": "CLIENT"
+        },
+        "quick-pack": {
+            "side": "CLIENT"
+        },
+        "structure-layout-optimizer": {
+            "side": "BOTH"
+        },
+        "alltheleaks": {
+            "side": "BOTH"
+        },
+        "pack-analytics": {
+            "side": "BOTH"
+        },
+        "sodium": {
+            "update_strategy": "NONE"
+        },
+        "sodium-extra": {
+            "update_strategy": "NONE"
+        },
+        "reeses-sodium-options": {
+            "update_strategy": "NONE"
+        },
+        "veil": {
+            "update_strategy": "NONE"
         }
     },
     "publish": {

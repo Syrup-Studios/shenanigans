@@ -1,11 +1,11 @@
 ## Changelog 0.4.0-alpha
 its missing a bunch of things, i *might* do it later or ill just use the generated one from pakku if im too lazy
 
-### Changed:
+### Changed
 - Default Keybinds and removed the Aether Accessories keybind because it interfered with Toms storage search bar
 - Made the puddles mod be client side only for now, because of crashes when on server (already talked to the dev about it)
 
-### Updated:
+### Updated
 - Field Guide
 - Subtle Effects
 - Trashslot
@@ -13,7 +13,6 @@ its missing a bunch of things, i *might* do it later or ill just use the generat
 - Create: Steam n Rails
 - Colorwheel
 - Jamlib
-- 
 
-### Removed:
+### Removed
 - Inventory Particles and Mossylib
