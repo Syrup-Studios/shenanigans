@@ -27,7 +27,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+                    "file_name": "skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -35,20 +35,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/GJTnQGfe/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
-                    "id": "GJTnQGfe",
+                    "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/OoBtZ9io/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+                    "id": "OoBtZ9io",
                     "parent_id": "zV5r3pPn",
                     "hashes": {
-                        "sha512": "541d39edf2781676d9777e3c4a18f179f0b0c04f3ea10d279154996b165e02ae5431100f74f95125ba6df2d7f78aacb9353a02e0c2a436b878e7393788cb0a6b",
-                        "sha1": "d4864fac231ff3d360e08a82f06553c3f76de8a6"
+                        "sha512": "b214afd0fefb5253b1324e9f6668793fa296e5b44e35bf52645c1eb6db8f852fecc625e55780cd76e5b6cf998c848bce603b2c8dabb5c455d02a3fab81c2ddd9",
+                        "sha1": "622a10b253360e032aacfc8fef2cab161547b737"
                     },
                     "required_dependencies": [],
-                    "size": 1905514,
-                    "date_published": "2026-10-18T17:14:50.228403Z"
+                    "size": 1905793,
+                    "date_published": "2026-12-09T20:44:31.382380Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
+                    "file_name": "skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -56,16 +56,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9243/656/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar",
-                    "id": "9243656",
+                    "url": "https://edge.forgecdn.net/files/1017/2942/skinlayers3d-neoforge-1.12.0-mc1.21.1.jar",
+                    "id": "10172942",
                     "parent_id": "521480",
                     "hashes": {
-                        "sha1": "d4864fac231ff3d360e08a82f06553c3f76de8a6",
-                        "md5": "76f99ddc2ea92e8c67f6338ee922d6a0"
+                        "sha1": "622a10b253360e032aacfc8fef2cab161547b737",
+                        "md5": "3fe01fd2da3dd5aabc94bbc3fcc5ce54"
                     },
                     "required_dependencies": [],
-                    "size": 1905514,
-                    "date_published": "2026-10-18T17:14:48.940Z"
+                    "size": 1905793,
+                    "date_published": "2026-12-09T20:44:30.210Z"
                 }
             ]
         },
@@ -391,7 +391,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "amendments-1.21-2.3.5-neoforge.jar",
+                    "file_name": "amendments-1.21-2.3.6-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -399,22 +399,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/X7o83aAg/amendments-1.21-2.3.5-neoforge.jar",
-                    "id": "X7o83aAg",
+                    "url": "https://cdn.modrinth.com/data/6iTJugQR/versions/DrinyXMY/amendments-1.21-2.3.6-neoforge.jar",
+                    "id": "DrinyXMY",
                     "parent_id": "6iTJugQR",
                     "hashes": {
-                        "sha512": "5184cc1b958223444f9aa9950c57a42ccbdb435d4bfb1bc1e98edfc882b56766f9463ebfbe68cbd98c643469ac376576b7b6532a03759719ee8f97979af8121b",
-                        "sha1": "977395998184616a90789bbdf2e5b5ab8c2e0b51"
+                        "sha512": "483b35d05e978ebcad16d9e524fea6cde221665e2c260af690003159fed3802e4b6a8ada564a2ca0c8ce33b2a9beb9ec3878766f83ffcfe4f63523fd32e4d1c1",
+                        "sha1": "c48dd5fccabf4089ac43767b5efc0575456c35d5"
                     },
                     "required_dependencies": [
                         "twkfQtEc"
                     ],
-                    "size": 1252682,
-                    "date_published": "2026-12-05T00:33:50.827449Z"
+                    "size": 1252869,
+                    "date_published": "2026-12-09T19:56:03.718258Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "amendments-1.21-2.3.5-neoforge.jar",
+                    "file_name": "amendments-1.21-2.3.6-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -422,18 +422,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10047/749/amendments-1.21-2.3.5-neoforge.jar",
-                    "id": "10047749",
+                    "url": "https://edge.forgecdn.net/files/10172/43/amendments-1.21-2.3.6-neoforge.jar",
+                    "id": "10172043",
                     "parent_id": "896746",
                     "hashes": {
-                        "sha1": "977395998184616a90789bbdf2e5b5ab8c2e0b51",
-                        "md5": "380390b80985d74665627097acd07258"
+                        "sha1": "c48dd5fccabf4089ac43767b5efc0575456c35d5",
+                        "md5": "04550108cc0d49515aae574f3cc18263"
                     },
                     "required_dependencies": [
                         "499980"
                     ],
-                    "size": 1252682,
-                    "date_published": "2026-12-05T00:33:42.247Z"
+                    "size": 1252869,
+                    "date_published": "2026-12-09T19:55:55.360Z"
                 }
             ]
         },
@@ -815,31 +815,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "asphodel_api-1.4.2-1.21.1-neoforge.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10026/427/asphodel_api-1.4.2-1.21.1-neoforge.jar",
-                    "id": "10026427",
-                    "parent_id": "1797432",
-                    "hashes": {
-                        "sha1": "a5ca106c7097acd833832a3bf5b6d6a97dfb6a9a",
-                        "md5": "de260e84dd80c6090fcb990f42b7d813"
-                    },
-                    "required_dependencies": [
-                        "667299"
-                    ],
-                    "size": 438407,
-                    "date_published": "2026-12-04T02:56:34.787Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "asphodel_api-1.4.2+1.21.1-neoforge.jar",
+                    "file_name": "asphodel_api-1.4.4+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -847,18 +824,41 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/Y0SQknC2/asphodel_api-1.4.2+1.21.1-neoforge.jar",
-                    "id": "Y0SQknC2",
+                    "url": "https://cdn.modrinth.com/data/ZLBHdIxU/versions/bdJTCpig/asphodel_api-1.4.4+1.21.1-neoforge.jar",
+                    "id": "bdJTCpig",
                     "parent_id": "ZLBHdIxU",
                     "hashes": {
-                        "sha512": "f9e3a54d6d4ab88f7b20b44954642ebdc80fd40088526204fb0aa9d3934d4f65483a49376ff1220b1a19cc70717ba7b5badad5b25cab71a3d87087349300aff9",
-                        "sha1": "a5ca106c7097acd833832a3bf5b6d6a97dfb6a9a"
+                        "sha512": "3ba71c34a03c08c3fa6352e96b5693b7a6dc0f603e47f198faa3a02395028c0c69010e825a8db25b95d1351a73b42b682c3cf9ce6abb79fc0ebb9cb0c21435ae",
+                        "sha1": "26c931247542f585a6f51f89e0c503e53a757b88"
                     },
                     "required_dependencies": [
                         "1eAoo2KR"
                     ],
-                    "size": 438407,
-                    "date_published": "2026-12-04T02:56:14.865638Z"
+                    "size": 439072,
+                    "date_published": "2026-12-14T21:11:39.906080Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "asphodel_api-1.4.4-1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10312/706/asphodel_api-1.4.4-1.21.1-neoforge.jar",
+                    "id": "10312706",
+                    "parent_id": "1797432",
+                    "hashes": {
+                        "sha1": "26c931247542f585a6f51f89e0c503e53a757b88",
+                        "md5": "b372b6479abeaf696d641ae623f74ed4"
+                    },
+                    "required_dependencies": [
+                        "667299"
+                    ],
+                    "size": 439072,
+                    "date_published": "2026-12-14T21:11:58.943Z"
                 }
             ]
         },
@@ -944,30 +944,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "AsyncParticles-21.1.4.14-1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "fabric",
-                        "neoforge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9771/465/AsyncParticles-21.1.4.14-1.21.1.jar",
-                    "id": "9771465",
-                    "parent_id": "1215753",
-                    "hashes": {
-                        "sha1": "6000df535465f3fbf3242c84229ab16968164d03",
-                        "md5": "c279c5059023dbb74b4559f081cc31ce"
-                    },
-                    "required_dependencies": [],
-                    "size": 1335239,
-                    "date_published": "2026-11-23T11:18:11.783Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "AsyncParticles-21.1.4.14+1.21.1.jar",
+                    "file_name": "AsyncParticles-21.1.5.1-alpha.2+1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -975,17 +953,39 @@
                         "fabric",
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/c3onkd5k/versions/3Svh1w9H/AsyncParticles-21.1.4.14+1.21.1.jar",
-                    "id": "3Svh1w9H",
+                    "release_type": "alpha",
+                    "url": "https://cdn.modrinth.com/data/c3onkd5k/versions/gseHnK4v/AsyncParticles-21.1.5.1-alpha.2+1.21.1.jar",
+                    "id": "gseHnK4v",
                     "parent_id": "c3onkd5k",
                     "hashes": {
-                        "sha512": "274ea3f28c88babba2819df99581c8980d3409f1abdbb8fa1d64c23172c54dfb8b390fe941e84d0d399ccd782aa440e0a36998eb48427cfeee2cba208187b89b",
-                        "sha1": "6000df535465f3fbf3242c84229ab16968164d03"
+                        "sha512": "c406375bccb16d44f2607d5dfa50ee5d34a9a0eded68966dd24109acea85d16e97ab9d28759d6f11a9acb531936ad3596c8b97b6671e2134cf88f793837cdc36",
+                        "sha1": "6f210802264a6aae4590eca8f69269d435c6d26a"
                     },
                     "required_dependencies": [],
-                    "size": 1335239,
-                    "date_published": "2026-11-23T11:16:32.191514Z"
+                    "size": 2030274,
+                    "date_published": "2026-12-16T13:09:04.348993Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "AsyncParticles-21.1.5.1-alpha.2-1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "fabric",
+                        "neoforge"
+                    ],
+                    "release_type": "alpha",
+                    "url": "https://edge.forgecdn.net/files/10355/679/AsyncParticles-21.1.5.1-alpha.2-1.21.1.jar",
+                    "id": "10355679",
+                    "parent_id": "1215753",
+                    "hashes": {
+                        "sha1": "6f210802264a6aae4590eca8f69269d435c6d26a",
+                        "md5": "416b9c25343725894929f24f57484d2e"
+                    },
+                    "required_dependencies": [],
+                    "size": 2030274,
+                    "date_published": "2026-12-16T13:46:46.467Z"
                 }
             ]
         },
@@ -1903,7 +1903,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "bountifulfares-neoforge-1.21.1-3.0.13.jar",
+                    "file_name": "bountifulfares-neoforge-1.21.1-3.1.2.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -1911,22 +1911,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/YgrSDjlb/versions/w8uM2PS4/bountifulfares-neoforge-1.21.1-3.0.13.jar",
-                    "id": "w8uM2PS4",
+                    "url": "https://cdn.modrinth.com/data/YgrSDjlb/versions/S8WJQLG4/bountifulfares-neoforge-1.21.1-3.1.2.jar",
+                    "id": "S8WJQLG4",
                     "parent_id": "YgrSDjlb",
                     "hashes": {
-                        "sha512": "3ac45025ced7a0636e2baf598d725d02efef3946497f72c3f78c12ad09295a42f18ee9fa0f7deeb7f000917348d93b826e8ef12b7aec2db6cf804eedbff761b4",
-                        "sha1": "56cb8a97cb067cd7ef9c47c3f00b652a9281b0a9"
+                        "sha512": "250708aa253c076b950e0f832550e384dbfe7a9723b2b5ce348ade5b9e7cf540f853bd1936fa4c5b812c2ff596d5f1e487f7a3cf3e56eecca07ae8752db950bf",
+                        "sha1": "7885e6d901e55a1b78987f4cd39500a88854dcd3"
                     },
                     "required_dependencies": [
                         "bgDhVmqz"
                     ],
-                    "size": 4322580,
-                    "date_published": "2026-09-18T23:38:07.845645Z"
+                    "size": 8320345,
+                    "date_published": "2026-12-11T04:11:15.301639Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "bountifulfares-neoforge-1.21.1-3.0.13.jar",
+                    "file_name": "bountifulfares-neoforge-1.21.1-3.1.2.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -1934,18 +1934,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8916/141/bountifulfares-neoforge-1.21.1-3.0.13.jar",
-                    "id": "8916141",
+                    "url": "https://edge.forgecdn.net/files/10209/731/bountifulfares-neoforge-1.21.1-3.1.2.jar",
+                    "id": "10209731",
                     "parent_id": "972289",
                     "hashes": {
-                        "sha1": "56cb8a97cb067cd7ef9c47c3f00b652a9281b0a9",
-                        "md5": "769e2918795eee68c38505ec060346a5"
+                        "sha1": "7885e6d901e55a1b78987f4cd39500a88854dcd3",
+                        "md5": "09c4c905d9d3584062e3dea0731d7936"
                     },
                     "required_dependencies": [
                         "1279113"
                     ],
-                    "size": 4322580,
-                    "date_published": "2026-09-18T23:53:29.343Z"
+                    "size": 8320345,
+                    "date_published": "2026-12-11T04:14:12.587Z"
                 }
             ]
         },
@@ -2369,7 +2369,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "cerulean-neoforge-1.0.0-1.21.1.jar",
+                    "file_name": "cerulean-2.0.0+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2377,22 +2377,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/dv57xmf9/versions/i5PXO3P7/cerulean-neoforge-1.0.0-1.21.1.jar",
-                    "id": "i5PXO3P7",
+                    "url": "https://cdn.modrinth.com/data/dv57xmf9/versions/Ovz073HV/cerulean-2.0.0+1.21.1-neoforge.jar",
+                    "id": "Ovz073HV",
                     "parent_id": "dv57xmf9",
                     "hashes": {
-                        "sha512": "f9808b360746f691765d422b1df512c7d627ef58a1c03ad75bd12f8d847c1f506e164390090fe9fd8d5eaa14f85bb274510db63d1ce27baca4624a1dc2aa3ba7",
-                        "sha1": "f810a8ab7efd707500da4f153a5a64843edf4aac"
+                        "sha512": "d5a34321e23d7ac7628a54c7a7886d2b0cee65b95ee85b423e37eaf49ac037ceed3c9e638452bd82c7c890704e044707656161e0bdc4a3a0b774209359740755",
+                        "sha1": "18ceec916881240033b2d07094f3bbdca66d4059"
                     },
-                    "required_dependencies": [
-                        "vBbPDuOs"
-                    ],
-                    "size": 340526,
-                    "date_published": "2025-05-03T02:24:36.562210Z"
+                    "required_dependencies": [],
+                    "size": 54454,
+                    "date_published": "2026-12-08T22:48:25.972370Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "cerulean-neoforge-1.0.0-1.21.1.jar",
+                    "file_name": "cerulean-2.0.0-1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2400,18 +2398,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/6489/711/cerulean-neoforge-1.0.0-1.21.1.jar",
-                    "id": "6489711",
+                    "url": "https://edge.forgecdn.net/files/10148/795/cerulean-2.0.0-1.21.1-neoforge.jar",
+                    "id": "10148795",
                     "parent_id": "1204890",
                     "hashes": {
-                        "sha1": "f810a8ab7efd707500da4f153a5a64843edf4aac",
-                        "md5": "7d1753c8c8661b0cf2108f45c3fb7f1e"
+                        "sha1": "18ceec916881240033b2d07094f3bbdca66d4059",
+                        "md5": "e0aef61f50633f2200526d0cab4a0c97"
                     },
-                    "required_dependencies": [
-                        "1104882"
-                    ],
-                    "size": 340526,
-                    "date_published": "2025-05-03T02:24:36.230Z"
+                    "required_dependencies": [],
+                    "size": 54454,
+                    "date_published": "2026-12-08T22:45:11.657Z"
                 }
             ]
         },
@@ -2635,7 +2631,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "cirrus-neoforge-1.21.1-1.4.2.jar",
+                    "file_name": "cirrus-neoforge-1.21.1-1.4.3.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2643,23 +2639,23 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/SJDzFJH7/versions/VHN0gvNp/cirrus-neoforge-1.21.1-1.4.2.jar",
-                    "id": "VHN0gvNp",
+                    "url": "https://cdn.modrinth.com/data/SJDzFJH7/versions/l9RtrPVC/cirrus-neoforge-1.21.1-1.4.3.jar",
+                    "id": "l9RtrPVC",
                     "parent_id": "SJDzFJH7",
                     "hashes": {
-                        "sha512": "36915180cd74e94f2279959dc711d5ef61d89286539adac06c8b5fabf83bc0e468f3ef4a51bbdd8393366763fb9ad69faed5a217e656b4ce035bc07b087c72bd",
-                        "sha1": "508e123146c7d953739334def6e8200d2c10a2e8"
+                        "sha512": "cf5c683f0a1ad08ce5986d13a8d37520947f8224ce536626deebccdf734e22553bf40ba97e08989ffcbe179c55a5c336df97633bffa9d38e1d7275daffc42c2a",
+                        "sha1": "8e9f4b31b8380f47808dcce7817bc3e2aa0031e4"
                     },
                     "required_dependencies": [
-                        "lhGA9TYQ",
-                        "1eAoo2KR"
+                        "1eAoo2KR",
+                        "lhGA9TYQ"
                     ],
-                    "size": 6486468,
-                    "date_published": "2026-11-01T17:14:21.380407Z"
+                    "size": 6506080,
+                    "date_published": "2026-12-09T01:33:21.513563Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "cirrus-neoforge-1.21.1-1.4.2.jar",
+                    "file_name": "cirrus-neoforge-1.21.1-1.4.3.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2667,20 +2663,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9396/939/cirrus-neoforge-1.21.1-1.4.2.jar",
-                    "id": "9396939",
+                    "url": "https://edge.forgecdn.net/files/10153/573/cirrus-neoforge-1.21.1-1.4.3.jar",
+                    "id": "10153573",
                     "parent_id": "1572354",
                     "hashes": {
-                        "sha1": "508e123146c7d953739334def6e8200d2c10a2e8",
-                        "md5": "a1147e32c54c86bdff09a288d1d4961e"
+                        "sha1": "8e9f4b31b8380f47808dcce7817bc3e2aa0031e4",
+                        "md5": "7b62e1e4c3cfd36e62c080941ba10f4d"
                     },
                     "required_dependencies": [
-                        "667299",
                         "306612",
-                        "419699"
+                        "419699",
+                        "667299"
                     ],
-                    "size": 6486468,
-                    "date_published": "2026-11-01T17:17:27.623Z"
+                    "size": 6506080,
+                    "date_published": "2026-12-09T01:31:47.133Z"
                 }
             ]
         },
@@ -2770,30 +2766,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "cloth-config-15.0.140-neoforge.jar",
-                    "mc_versions": [
-                        "1.21",
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/5729/127/cloth-config-15.0.140-neoforge.jar",
-                    "id": "5729127",
-                    "parent_id": "348521",
-                    "hashes": {
-                        "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
-                        "md5": "4c3757160403fcccb8ad468c2ea22862"
-                    },
-                    "required_dependencies": [],
-                    "size": 1163890,
-                    "date_published": "2024-09-16T17:18:01.157Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "cloth-config-15.0.140-neoforge.jar",
+                    "file_name": "cloth-config-15.0.166-neoforge.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -2802,16 +2776,38 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/izKINKFg/cloth-config-15.0.140-neoforge.jar",
-                    "id": "izKINKFg",
+                    "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/hKRoaPL6/cloth-config-15.0.166-neoforge.jar",
+                    "id": "hKRoaPL6",
                     "parent_id": "9s6osm5g",
                     "hashes": {
-                        "sha512": "aaf9b010955b8cd294e5a92f069985b18729fd5e2cf22d351f1dff9680f15488688803ec41e77e941cbde130ceb535014ca4c868047d80ab69c2d508e216654d",
-                        "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2"
+                        "sha512": "4060291c22073df88e5f79e5f458dc9f3b98ac70d4ea4f13f18bf774a8b18edba7e4c2cb7d9a6ecde28e688164fac9d4e61296f1fc1df28ac80576337392e1ac",
+                        "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28"
                     },
                     "required_dependencies": [],
-                    "size": 1163890,
-                    "date_published": "2024-09-16T17:18:02.926305Z"
+                    "size": 1164704,
+                    "date_published": "2026-12-13T10:27:19.304456Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "cloth-config-15.0.166-neoforge.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10271/212/cloth-config-15.0.166-neoforge.jar",
+                    "id": "10271212",
+                    "parent_id": "348521",
+                    "hashes": {
+                        "sha1": "f884a24fd4ff2f6ad94bc6524e5a03611f4eeb28",
+                        "md5": "14b95acdb8f309e2862e060633c8cd07"
+                    },
+                    "required_dependencies": [],
+                    "size": 1164704,
+                    "date_published": "2026-12-13T10:27:17.607Z"
                 }
             ]
         },
@@ -2957,7 +2953,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "collective-1.21.1-8.88.jar",
+                    "file_name": "collective-1.21.1-9.1.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -2969,20 +2965,20 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/MOZ0Ulou/collective-1.21.1-8.88.jar",
-                    "id": "MOZ0Ulou",
+                    "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/RHotM3CH/collective-1.21.1-9.1.jar",
+                    "id": "RHotM3CH",
                     "parent_id": "e0M1UDsY",
                     "hashes": {
-                        "sha512": "8be9df9717972973dbb1e70701b747067ca028094050f756c749d86f6da2f4befbb0dbdd8d3cfc6699d7f4a35f4018fcc03e9f7b571cb9e6196baf4d6f88fefa",
-                        "sha1": "5cd4ac6351641a06f70190af91c3d55a0f946c2a"
+                        "sha512": "c96777e838b84b8d0cbe28a8b2baba72d968f9922aeec83da6f4c822cf3ebe97d3119bf5e016498e6ef5dd9cc9b205cb0b609c3b4643d380ce6f940dacefcc5f",
+                        "sha1": "c23f5286653b78d124a575b7c90299e04e3f27ba"
                     },
                     "required_dependencies": [],
-                    "size": 1634642,
-                    "date_published": "2026-11-22T16:48:08.761154Z"
+                    "size": 1785115,
+                    "date_published": "2026-12-16T12:08:11.425695Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "collective-1.21.1-8.88.jar",
+                    "file_name": "collective-1.21.1-9.1.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -2994,16 +2990,16 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9754/866/collective-1.21.1-8.88.jar",
-                    "id": "9754866",
+                    "url": "https://edge.forgecdn.net/files/10354/101/collective-1.21.1-9.1.jar",
+                    "id": "10354101",
                     "parent_id": "342584",
                     "hashes": {
-                        "sha1": "5cd4ac6351641a06f70190af91c3d55a0f946c2a",
-                        "md5": "f1cd39f0bae96125a2904555ae22e4dd"
+                        "sha1": "c23f5286653b78d124a575b7c90299e04e3f27ba",
+                        "md5": "7224802c932a64a9d43e1b7fbfdf6af6"
                     },
                     "required_dependencies": [],
-                    "size": 1634642,
-                    "date_published": "2026-11-22T16:48:02.587Z"
+                    "size": 1785115,
+                    "date_published": "2026-12-16T12:08:05.013Z"
                 }
             ]
         },
@@ -3026,49 +3022,88 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "colorful_armor_bar-1.1.3+1.21.1-neoforge.jar",
+                    "file_name": "colorful_armor_bar-2.0.0.jar",
                     "mc_versions": [
-                        "1.21.1"
+                        "1.20",
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4",
+                        "1.20.5",
+                        "1.20.6",
+                        "1.21",
+                        "1.21.1",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5",
+                        "1.21.6",
+                        "1.21.7",
+                        "1.21.8",
+                        "1.21.9",
+                        "1.21.10",
+                        "1.21.11",
+                        "26.1",
+                        "26.1.1",
+                        "26.1.2",
+                        "26.2",
+                        "26.3",
+                        "26.4"
                     ],
                     "loaders": [
+                        "fabric",
+                        "forge",
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/kQZ7uiYu/versions/IMeQIYJL/colorful_armor_bar-1.1.3+1.21.1-neoforge.jar",
-                    "id": "IMeQIYJL",
+                    "url": "https://cdn.modrinth.com/data/kQZ7uiYu/versions/DYo0uwMK/colorful_armor_bar-2.0.0.jar",
+                    "id": "DYo0uwMK",
                     "parent_id": "kQZ7uiYu",
                     "hashes": {
-                        "sha512": "7b6ad200f35cfd3f65bafc736ae8f23e453afe778bcbddc8eeba8247a71c8e5d36fa6014c1361371c948d7e5c317cb3d6d8893302e5d3a50a475e08c4a001e10",
-                        "sha1": "a5dcbe1c9ea7274534783487e71eff24006a07ec"
+                        "sha512": "2cccd2e76cd1df902321c46f1d40423ce853a009b87b5612fceca65129a60990606d308064221d11afb15201bfb53c9c5a9364d101f0064bd9e0aeafda7e8f65",
+                        "sha1": "3900d765b45089737f7b6149c7f26d036517eef1"
                     },
                     "required_dependencies": [
                         "9tBNzmjo"
                     ],
-                    "size": 349352,
-                    "date_published": "2026-11-26T19:45:44.973300Z"
+                    "size": 349360,
+                    "date_published": "2026-12-11T21:44:14.181229Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "colorful_armor_bar-1.1.3-1.21.1-neoforge.jar",
+                    "file_name": "colorful_armor_bar-2.0.0.jar",
                     "mc_versions": [
-                        "1.21.1"
+                        "1.21",
+                        "1.21.8",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.1",
+                        "1.21.6",
+                        "1.21.3",
+                        "1.21.7",
+                        "1.21.2",
+                        "1.21.9",
+                        "1.21.10",
+                        "1.21.11"
                     ],
                     "loaders": [
+                        "fabric",
+                        "forge",
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9832/955/colorful_armor_bar-1.1.3-1.21.1-neoforge.jar",
-                    "id": "9832955",
+                    "url": "https://edge.forgecdn.net/files/10226/791/colorful_armor_bar-2.0.0.jar",
+                    "id": "10226791",
                     "parent_id": "1587811",
                     "hashes": {
-                        "sha1": "a5dcbe1c9ea7274534783487e71eff24006a07ec",
-                        "md5": "fb3c1f0939f9ce10494f060568391626"
+                        "sha1": "3900d765b45089737f7b6149c7f26d036517eef1",
+                        "md5": "23b6e78bf4845be1950f12a28bb55459"
                     },
                     "required_dependencies": [
                         "1647641"
                     ],
-                    "size": 349352,
-                    "date_published": "2026-11-26T19:45:46.007Z"
+                    "size": 349360,
+                    "date_published": "2026-12-11T21:44:13.173Z"
                 }
             ]
         },
@@ -4403,7 +4438,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
+                    "file_name": "crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -4411,24 +4446,24 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/aeDUpTJS/crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
-                    "id": "aeDUpTJS",
+                    "url": "https://cdn.modrinth.com/data/Yd4wb5wZ/versions/zEJAY7PW/crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+                    "id": "zEJAY7PW",
                     "parent_id": "Yd4wb5wZ",
                     "hashes": {
-                        "sha512": "f93bb48b07122d1c93cd931169752814c46f2ed964da987ab5ce654e8f70242c57265c3853bbb357f5fd95c412e775bf7b9a2abeb2a2a0858eae95c8d8ba451d",
-                        "sha1": "957286bd79fd0b735c2e9619a249dde77292ca06"
+                        "sha512": "2b1d0ef25172f06d17fcd960da555496253b0086f539cfe40e1560b4932ba918fb9a3da2a017f63a93033f9290cef064801def85359aa4ed7b5277dff76fd3e3",
+                        "sha1": "ee830e3e94e401d4d2e4ac8d9e65f2f838e7fbb9"
                     },
                     "required_dependencies": [
-                        "1eAoo2KR",
+                        "lhGA9TYQ",
                         "8BmcQJ2H",
-                        "lhGA9TYQ"
+                        "1eAoo2KR"
                     ],
-                    "size": 2098079,
-                    "date_published": "2026-08-14T12:47:28.628646Z"
+                    "size": 2100021,
+                    "date_published": "2026-12-09T17:47:29.974003Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
+                    "file_name": "crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -4436,20 +4471,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8646/976/crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
-                    "id": "8646976",
+                    "url": "https://edge.forgecdn.net/files/10169/585/crittersandcompanions-neoforge-1.21.1-2.7.1.jar",
+                    "id": "10169585",
                     "parent_id": "574913",
                     "hashes": {
-                        "sha1": "957286bd79fd0b735c2e9619a249dde77292ca06",
-                        "md5": "ede12f7d45ce384f3f6e1443c83619e6"
+                        "sha1": "ee830e3e94e401d4d2e4ac8d9e65f2f838e7fbb9",
+                        "md5": "82be206a3126c68008dbaa2dfda194b9"
                     },
                     "required_dependencies": [
                         "419699",
                         "667299",
                         "388172"
                     ],
-                    "size": 2098079,
-                    "date_published": "2026-08-14T12:47:26.887Z"
+                    "size": 2100021,
+                    "date_published": "2026-12-09T17:47:29.107Z"
                 }
             ]
         },
@@ -6338,7 +6373,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+                    "file_name": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6346,20 +6381,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/8uamSG2K/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-                    "id": "8uamSG2K",
+                    "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/pp9lpd91/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+                    "id": "pp9lpd91",
                     "parent_id": "NNAgCjsB",
                     "hashes": {
-                        "sha512": "03d7a4484f4d05ac8ec6dafdadac1de1b7be79580e3ccb5fadc7d04ca3285355826e5f5f9e5635543ad65197e4914d0c5f3702d4b8bdb6e0f43a752c9a8b43fa",
-                        "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b"
+                        "sha512": "4cf3d3ff4ff604d40ad8695dbcda02c1bf1663a0674747f34182c2d7a06f3bcafd47719a9a434b0166f9035163037d7bac27ba5ab99003c84e5cb911d08e5e2f",
+                        "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604"
                     },
                     "required_dependencies": [],
-                    "size": 1524256,
-                    "date_published": "2026-11-22T14:39:57.714814Z"
+                    "size": 1526850,
+                    "date_published": "2026-12-08T19:50:07.099046Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+                    "file_name": "entityculling-neoforge-1.12.3-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6367,16 +6402,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9752/280/entityculling-neoforge-1.12.2-mc1.21.1.jar",
-                    "id": "9752280",
+                    "url": "https://edge.forgecdn.net/files/1014/4400/entityculling-neoforge-1.12.3-mc1.21.1.jar",
+                    "id": "10144400",
                     "parent_id": "448233",
                     "hashes": {
-                        "sha1": "c99da414f58cf75b97a9e6f0f688a12e3b6ae01b",
-                        "md5": "41fbbaeaff69d6a870abda23041cdef2"
+                        "sha1": "70b0e98f8f44c7b2d00d9249a2c88b07ae2cf604",
+                        "md5": "823b3b86e43688f8627fa8c090f7a0e5"
                     },
                     "required_dependencies": [],
-                    "size": 1524256,
-                    "date_published": "2026-11-22T14:39:55.847Z"
+                    "size": 1526850,
+                    "date_published": "2026-12-08T19:50:05.707Z"
                 }
             ]
         },
@@ -6521,7 +6556,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "ExtremeSoundMuffler-3.57_NeoForge-1.21.jar",
+                    "file_name": "ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6529,20 +6564,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5IIKsxiL/versions/nUCCmquN/ExtremeSoundMuffler-3.57_NeoForge-1.21.jar",
-                    "id": "nUCCmquN",
+                    "url": "https://cdn.modrinth.com/data/5IIKsxiL/versions/KM1ZKFXI/ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+                    "id": "KM1ZKFXI",
                     "parent_id": "5IIKsxiL",
                     "hashes": {
-                        "sha512": "b4fea77c1218b248b20a1a75a5e626f963e48bafc56f3c2f5e833ab2592f8ee745844f9e67a75c786f27b632601e9b543583d65c8dd43696401fd2164fc438d3",
-                        "sha1": "c9f51a7a057230ae06ca1e830cad2752dcbfd08b"
+                        "sha512": "3f88a8f19e52bfb5a2be4a05209836ec796443354b939d45c3b5ba2d6659a514a633923d9e678fea5b43aae37f9ff1e437caf4e331b56d21f0c88504887407cd",
+                        "sha1": "0d2e6049fd1e4c3ae298754cd9cd63a35682e9f2"
                     },
                     "required_dependencies": [],
-                    "size": 270493,
-                    "date_published": "2026-10-02T17:08:23.142860Z"
+                    "size": 223299,
+                    "date_published": "2026-12-10T13:02:47.476552Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "ExtremeSoundMuffler-3.57_NeoForge-1.21.jar",
+                    "file_name": "ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6550,16 +6585,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9039/351/ExtremeSoundMuffler-3.57_NeoForge-1.21.jar",
-                    "id": "9039351",
+                    "url": "https://edge.forgecdn.net/files/10188/149/ExtremeSoundMuffler-4.07_NeoForge-1.21.1.jar",
+                    "id": "10188149",
                     "parent_id": "363363",
                     "hashes": {
-                        "sha1": "c9f51a7a057230ae06ca1e830cad2752dcbfd08b",
-                        "md5": "359dc91779e852cafa7f72438f5aae64"
+                        "sha1": "0d2e6049fd1e4c3ae298754cd9cd63a35682e9f2",
+                        "md5": "cb10ae9431d93da77e6e071e1f2a4695"
                     },
                     "required_dependencies": [],
-                    "size": 270493,
-                    "date_published": "2026-10-02T17:08:21.090Z"
+                    "size": 223299,
+                    "date_published": "2026-12-10T13:02:46.060Z"
                 }
             ]
         },
@@ -6645,7 +6680,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fwa+1.21.1-neoforge-1.3.10.jar",
+                    "file_name": "fwa+1.21.1-neoforge-1.3.15-patch.2.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6653,20 +6688,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/hLXAMrG5/fwa+1.21.1-neoforge-1.3.10.jar",
-                    "id": "hLXAMrG5",
+                    "url": "https://cdn.modrinth.com/data/IAzUFvS6/versions/DEYtaIrc/fwa+1.21.1-neoforge-1.3.15-patch.2.jar",
+                    "id": "DEYtaIrc",
                     "parent_id": "IAzUFvS6",
                     "hashes": {
-                        "sha512": "a4d4cbb6fead5586f536ab54a4ae2c8a7d8c55d9144dbf2fd19224b9abb010af1fe93e1150ceb45c8a9f34e58743a6b46650bae12d7cd917f51203c7283f3260",
-                        "sha1": "cce4dcc01733228ca300aa0a4243caee8e1ee15a"
+                        "sha512": "6af16cc54f68c9921cab21e317eb7c806b86c88489d3c13bc28e37f1ad07221d79f65a480764b526a0d7393f021867df9af9d74edf1f6e8e80575c9062a5bd7a",
+                        "sha1": "1734701b74daae17e6f7ee0a9431236d29388495"
                     },
                     "required_dependencies": [],
-                    "size": 410968,
-                    "date_published": "2026-11-23T18:17:35.046622Z"
+                    "size": 417824,
+                    "date_published": "2026-12-15T15:52:37.158642Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "fwa-1.21.1-neoforge-1.3.10.jar",
+                    "file_name": "fwa-1.21.1-neoforge-1.3.15-patch.2.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6674,18 +6709,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9777/751/fwa-1.21.1-neoforge-1.3.10.jar",
-                    "id": "9777751",
+                    "url": "https://edge.forgecdn.net/files/10331/99/fwa-1.21.1-neoforge-1.3.15-patch.2.jar",
+                    "id": "10331099",
                     "parent_id": "1452982",
                     "hashes": {
-                        "sha1": "cce4dcc01733228ca300aa0a4243caee8e1ee15a",
-                        "md5": "df61fbcbe17ed804efb60f133b0049c0"
+                        "sha1": "1734701b74daae17e6f7ee0a9431236d29388495",
+                        "md5": "c2697d100b87f4d57927c06b7be91e59"
                     },
                     "required_dependencies": [
                         "306612"
                     ],
-                    "size": 410968,
-                    "date_published": "2026-11-23T18:17:35.403Z"
+                    "size": 417824,
+                    "date_published": "2026-12-15T15:52:38.080Z"
                 }
             ]
         },
@@ -6712,7 +6747,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fancymenu_neoforge_3.11.1_MC_1.21.1.jar",
+                    "file_name": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6720,23 +6755,23 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/HzuQBENi/fancymenu_neoforge_3.11.1_MC_1.21.1.jar",
-                    "id": "HzuQBENi",
+                    "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/5tFSgsvL/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+                    "id": "5tFSgsvL",
                     "parent_id": "Wq5SjeWM",
                     "hashes": {
-                        "sha512": "f0dad494665f0d3afd0ba8776a6fab77cf687d7bb088a1749cc38032568aaa1bdcc1fcb3fa000a8b01fbefaa27ab8af3be41dbf1a91be2b5e65aa543913416f8",
-                        "sha1": "bc9936a63332b56ee35917559eb32568a3097ce0"
+                        "sha512": "f4ad974bbe681c64af221e8f59e8390ba509315af4cb2d6b558cc6d1452879f8214baa9e9b8d3e8d33a31da19d1777c07bd77d5b0c273c9b68554999c0671c72",
+                        "sha1": "9433f75ff1e4f78d92167c449e814a3435aa11eb"
                     },
                     "required_dependencies": [
                         "CVT4pFB2",
                         "J81TRJWm"
                     ],
-                    "size": 37826919,
-                    "date_published": "2026-12-06T15:47:07.343337Z"
+                    "size": 37876692,
+                    "date_published": "2026-12-10T21:58:42.138970Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "fancymenu_neoforge_3.11.1_MC_1.21.1.jar",
+                    "file_name": "fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -6744,19 +6779,19 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10089/242/fancymenu_neoforge_3.11.1_MC_1.21.1.jar",
-                    "id": "10089242",
+                    "url": "https://edge.forgecdn.net/files/10203/525/fancymenu_neoforge_3.11.2_MC_1.21.1.jar",
+                    "id": "10203525",
                     "parent_id": "367706",
                     "hashes": {
-                        "sha1": "bc9936a63332b56ee35917559eb32568a3097ce0",
-                        "md5": "681448870103a8ab22a8c756f9e61b31"
+                        "sha1": "9433f75ff1e4f78d92167c449e814a3435aa11eb",
+                        "md5": "394229ea97667c3cd647a0febfacdd4b"
                     },
                     "required_dependencies": [
-                        "410295",
-                        "938643"
+                        "938643",
+                        "410295"
                     ],
-                    "size": 37826919,
-                    "date_published": "2026-12-06T15:47:17.710Z"
+                    "size": 37876692,
+                    "date_published": "2026-12-10T21:58:55.287Z"
                 }
             ]
         },
@@ -6908,29 +6943,29 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
+                    "file_name": "fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar",
                     "mc_versions": [
-                        "1.21",
-                        "1.21.1"
+                        "1.21.1",
+                        "1.21"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/SNWnJAqf/fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
-                    "id": "SNWnJAqf",
+                    "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/vf74cTxe/fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar",
+                    "id": "vf74cTxe",
                     "parent_id": "9mtu0sUO",
                     "hashes": {
-                        "sha512": "aeb3a94cfd8076c9ab22e36b72178ea1baeb28aae23f820687acc8a3c341e0115b08fe51933c873d4c89894c86cdd485aa95649c4aa5f8b1fb1e26797f16eead",
-                        "sha1": "4dc232213f88173d360d892faae11a8d6dcda10d"
+                        "sha512": "1dec7b3d5d6cb424c57c42cd6bf050efcc230c5181949c5535ba36e34a6031421d71c2d44606036a9437d1ade588a7a1ae5011f7f82bb78f39e47f199219810a",
+                        "sha1": "28c2356b5b95e3e1829234efc12f2b6b31581d4e"
                     },
                     "required_dependencies": [],
-                    "size": 10414,
-                    "date_published": "2026-09-17T17:26:54.283380Z"
+                    "size": 10412,
+                    "date_published": "2026-12-11T17:54:07.262119Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
+                    "file_name": "fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -6939,16 +6974,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8905/303/fast-ip-ping-v1.0.12-mc1.21.1-neoforge.jar",
-                    "id": "8905303",
+                    "url": "https://edge.forgecdn.net/files/10221/522/fast-ip-ping-v1.0.13-mc1.21.1-neoforge.jar",
+                    "id": "10221522",
                     "parent_id": "904356",
                     "hashes": {
-                        "sha1": "4dc232213f88173d360d892faae11a8d6dcda10d",
-                        "md5": "0d0ee9e26a7cf9ee2122780f772cd197"
+                        "sha1": "28c2356b5b95e3e1829234efc12f2b6b31581d4e",
+                        "md5": "8f7752b269be20473803863e0f30fb42"
                     },
                     "required_dependencies": [],
-                    "size": 10414,
-                    "date_published": "2026-09-17T17:26:52.770Z"
+                    "size": 10412,
+                    "date_published": "2026-12-11T17:54:06.520Z"
                 }
             ]
         },
@@ -7387,7 +7422,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "fieldguide-1.27.2+1.21.1-neoforge.jar",
+                    "file_name": "fieldguide-1.27.3+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1",
                         "1.21"
@@ -7396,23 +7431,23 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/72RRCWM6/versions/QLTl0B0f/fieldguide-1.27.2+1.21.1-neoforge.jar",
-                    "id": "QLTl0B0f",
+                    "url": "https://cdn.modrinth.com/data/72RRCWM6/versions/8nFjK5V7/fieldguide-1.27.3+1.21.1-neoforge.jar",
+                    "id": "8nFjK5V7",
                     "parent_id": "72RRCWM6",
                     "hashes": {
-                        "sha512": "589da940d6cd6ddfab875d9c2407cd9932a2d0a80207208cb76b33dd9a4d8cc4b8c0cc0c8d4e1504855195ea39910703e69ed98a6f03ea35748ada5475de17a9",
-                        "sha1": "8d768ee77d2954d3231de040f66df63f08e69b70"
+                        "sha512": "b783f28b01715198b24587b2f1856f8f37efc8ed4dc3325a33dba1463001092296b64f54e560a5ceb55d92d9c4478be7bd358b8773cb8be84407826c557ab9f8",
+                        "sha1": "1728c1bf9436b9f2c6ba5d8789fc530475798849"
                     },
                     "required_dependencies": [
-                        "PKoLkD98",
-                        "UaizcMKP"
+                        "UaizcMKP",
+                        "PKoLkD98"
                     ],
-                    "size": 1343943,
-                    "date_published": "2026-12-07T00:27:17.035691Z"
+                    "size": 1344295,
+                    "date_published": "2026-12-13T21:25:45.823702Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "fieldguide-1.27.2-1.21.1-neoforge.jar",
+                    "file_name": "fieldguide-1.27.3-1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -7421,80 +7456,19 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10103/504/fieldguide-1.27.2-1.21.1-neoforge.jar",
-                    "id": "10103504",
+                    "url": "https://edge.forgecdn.net/files/10288/24/fieldguide-1.27.3-1.21.1-neoforge.jar",
+                    "id": "10288024",
                     "parent_id": "1470590",
                     "hashes": {
-                        "sha1": "8d768ee77d2954d3231de040f66df63f08e69b70",
-                        "md5": "6bc10d966b5dda9c885476cdb2248506"
+                        "sha1": "1728c1bf9436b9f2c6ba5d8789fc530475798849",
+                        "md5": "3fcb67de6c2f2e4e011df6ada2677156"
                     },
                     "required_dependencies": [
-                        "1245453",
-                        "1101501"
+                        "1101501",
+                        "1245453"
                     ],
-                    "size": 1343943,
-                    "date_published": "2026-12-07T00:27:15.833Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "KPDl0oAzJYyIoYU2",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "fih",
-                "curseforge": "fihs"
-            },
-            "name": {
-                "modrinth": "Fih",
-                "curseforge": "Fihs"
-            },
-            "id": {
-                "modrinth": "QM06cOR6",
-                "curseforge": "1790757"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "fih-0.0.2+1.21.1-neoforge.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/QM06cOR6/versions/eHtkfz6k/fih-0.0.2+1.21.1-neoforge.jar",
-                    "id": "eHtkfz6k",
-                    "parent_id": "QM06cOR6",
-                    "hashes": {
-                        "sha512": "bd15c894d1c1a9949af7111bda54ecfcd5bbc2315fc29f4f9a3e2e1281652725c4f9ac803586ae8f1dc660ac59fd7dd854ed9cd874d2db5a8e9e60873e09fc8f",
-                        "sha1": "589653ef3f7fabcff52b64199a2619f4b2e11f1f"
-                    },
-                    "required_dependencies": [],
-                    "size": 73849,
-                    "date_published": "2026-11-10T17:02:37.690597Z"
-                },
-                {
-                    "type": "curseforge",
-                    "file_name": "fih-0.0.2-1.21.1-neoforge.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9544/525/fih-0.0.2-1.21.1-neoforge.jar",
-                    "id": "9544525",
-                    "parent_id": "1790757",
-                    "hashes": {
-                        "sha1": "589653ef3f7fabcff52b64199a2619f4b2e11f1f",
-                        "md5": "2303db6237a5b3627018013464dd5f5c"
-                    },
-                    "required_dependencies": [],
-                    "size": 73849,
-                    "date_published": "2026-11-10T17:02:38.847Z"
+                    "size": 1344295,
+                    "date_published": "2026-12-13T21:25:54.890Z"
                 }
             ]
         },
@@ -8352,29 +8326,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "Iceberg-1.21.1-neoforge-1.3.2.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/6423/863/Iceberg-1.21.1-neoforge-1.3.2.jar",
-                    "id": "6423863",
-                    "parent_id": "520110",
-                    "hashes": {
-                        "sha1": "f6014d198be9503573cd9cb41cc789d282768ad8",
-                        "md5": "68473a4ca9a827669c13d3855c8dc0e2"
-                    },
-                    "required_dependencies": [],
-                    "size": 213853,
-                    "date_published": "2025-04-14T22:14:11.070Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "Iceberg-1.21.1-neoforge-1.3.2.jar",
+                    "file_name": "Iceberg-1.21.1-neoforge-1.3.3.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -8382,16 +8335,37 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/IMssx9du/Iceberg-1.21.1-neoforge-1.3.2.jar",
-                    "id": "IMssx9du",
+                    "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/fp4uVyPx/Iceberg-1.21.1-neoforge-1.3.3.jar",
+                    "id": "fp4uVyPx",
                     "parent_id": "5faXoLqX",
                     "hashes": {
-                        "sha512": "19d33195cfee0a640f40fb64d82346df7ac970ddb43ed68ba2dacb4793b18d577fd57dd43a4c2e94f731487c024b8d7ebcc52721764ec9d8a87bd68fc7df5c96",
-                        "sha1": "f6014d198be9503573cd9cb41cc789d282768ad8"
+                        "sha512": "3cbdec94307ad66c496be5293a6b0ad1edc7a0eaa5e65a5cbdb584d2bb202bf88b603dae765110ead0e90a1d42fedaf08828787c03d5e703f780e08aaf2fc9bb",
+                        "sha1": "684ec83e3b13191d0b759d62135ade3e4deea99b"
                     },
                     "required_dependencies": [],
-                    "size": 213853,
-                    "date_published": "2025-04-14T22:15:45.515971Z"
+                    "size": 212936,
+                    "date_published": "2026-12-09T19:01:12.537991Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "Iceberg-1.21.1-neoforge-1.3.3.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10170/717/Iceberg-1.21.1-neoforge-1.3.3.jar",
+                    "id": "10170717",
+                    "parent_id": "520110",
+                    "hashes": {
+                        "sha1": "684ec83e3b13191d0b759d62135ade3e4deea99b",
+                        "md5": "4589430a3704907dc619b67d8063fce4"
+                    },
+                    "required_dependencies": [],
+                    "size": 212936,
+                    "date_published": "2026-12-09T18:58:25.707Z"
                 }
             ]
         },
@@ -8957,7 +8931,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "inventorytotem-1.21.1-3.6.jar",
+                    "file_name": "inventorytotem-1.21.1-3.7.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -8969,22 +8943,22 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/yQj7xqEM/versions/lgjs8TXC/inventorytotem-1.21.1-3.6.jar",
-                    "id": "lgjs8TXC",
+                    "url": "https://cdn.modrinth.com/data/yQj7xqEM/versions/73TDIZ5U/inventorytotem-1.21.1-3.7.jar",
+                    "id": "73TDIZ5U",
                     "parent_id": "yQj7xqEM",
                     "hashes": {
-                        "sha512": "2f20d70d68b684b5edc1c2244ee757ba21909727776d94aa057929b81a3aa594bdbb195c5b60c513376929e9db46aaf3ac7ad9ef9dba0ccf9ab7dc43b80a8962",
-                        "sha1": "23cee130791d2238dc32a2a96243a046a39fcf37"
+                        "sha512": "37da76fcbf29c1e37fa4e90571ae927a1fe03723accbab1d65078113e6252463894f7a1703ea5db260ff9ca44bdba5297d86cc336ff9e0e0d6a9779ce8fdcbd9",
+                        "sha1": "be5942979762726b3c376cf4cc599500e42e8d8a"
                     },
                     "required_dependencies": [
                         "e0M1UDsY"
                     ],
-                    "size": 29690,
-                    "date_published": "2026-10-21T17:42:43.984039Z"
+                    "size": 35400,
+                    "date_published": "2026-12-09T21:34:25.974049Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "inventorytotem-1.21.1-3.6.jar",
+                    "file_name": "inventorytotem-1.21.1-3.7.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -8996,18 +8970,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9279/619/inventorytotem-1.21.1-3.6.jar",
-                    "id": "9279619",
+                    "url": "https://edge.forgecdn.net/files/10173/848/inventorytotem-1.21.1-3.7.jar",
+                    "id": "10173848",
                     "parent_id": "349071",
                     "hashes": {
-                        "sha1": "23cee130791d2238dc32a2a96243a046a39fcf37",
-                        "md5": "0b4196faae5bd71f3a8298f35f1f1825"
+                        "sha1": "be5942979762726b3c376cf4cc599500e42e8d8a",
+                        "md5": "7ef371d46e17f6b7bf2ad024cd7139bb"
                     },
                     "required_dependencies": [
                         "342584"
                     ],
-                    "size": 29690,
-                    "date_published": "2026-10-21T17:42:27.777Z"
+                    "size": 35400,
+                    "date_published": "2026-12-09T21:34:19.050Z"
                 }
             ]
         },
@@ -9362,45 +9336,45 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "Jade-1.21.1-NeoForge-15.10.6.jar",
+                    "file_name": "Jade-1.21.1-NeoForge-15.11.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
-                    "id": "eYz2YBGT",
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/j3kLnyzH/Jade-1.21.1-NeoForge-15.11.0.jar",
+                    "id": "j3kLnyzH",
                     "parent_id": "nvQzSEkH",
                     "hashes": {
-                        "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2",
-                        "sha1": "88ee316e68900080b017f60c12162e2731924cf8"
+                        "sha512": "c26cc015e2282eaad9e8810e78bbb418cdfeb4393734ef7bcfeafa8217769fdf297b03e11613457a34f06350f8ef6984c118dfb7324f8dd22a95cbc65db4ddf4",
+                        "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf"
                     },
                     "required_dependencies": [],
-                    "size": 726853,
-                    "date_published": "2026-08-06T23:11:55.577664Z"
+                    "size": 738061,
+                    "date_published": "2026-12-08T00:01:01.217570Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "Jade-1.21.1-NeoForge-15.10.6.jar",
+                    "file_name": "Jade-1.21.1-NeoForge-15.11.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8591/319/Jade-1.21.1-NeoForge-15.10.6.jar",
-                    "id": "8591319",
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/10124/526/Jade-1.21.1-NeoForge-15.11.0.jar",
+                    "id": "10124526",
                     "parent_id": "324717",
                     "hashes": {
-                        "sha1": "88ee316e68900080b017f60c12162e2731924cf8",
-                        "md5": "67b89f182472859d1e478477716c9462"
+                        "sha1": "10a85359f85e38b8e6fcbff4717c5c2a7c9494bf",
+                        "md5": "e9da572ba763d3f46f660dc5a867a4ff"
                     },
                     "required_dependencies": [],
-                    "size": 726853,
-                    "date_published": "2026-08-06T23:11:53.513Z"
+                    "size": 738061,
+                    "date_published": "2026-12-08T00:01:00.550Z"
                 }
             ]
         },
@@ -9901,24 +9875,24 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "lod-server-support-neoforge-0.24.0+1.21.1.jar",
+                    "file_name": "lod-server-support-neoforge-0.24.1-beta.1+1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/lKiXKLvv/versions/bUpJmh6Q/lod-server-support-neoforge-0.24.0+1.21.1.jar",
-                    "id": "bUpJmh6Q",
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/lKiXKLvv/versions/Edueb1RP/lod-server-support-neoforge-0.24.1-beta.1+1.21.1.jar",
+                    "id": "Edueb1RP",
                     "parent_id": "lKiXKLvv",
                     "hashes": {
-                        "sha512": "6872f63a1ce0f725b7be55df6d84b238d016dcc255891fe1c2c3e636454a23f8f215bfae3ced020659298d3a9129c38ed73edda40c9e472cb24b8834d0ee999a",
-                        "sha1": "309b137396a4fea5db17a0ef50c984897a8e466f"
+                        "sha512": "ac0f1301399970647ae87edfe4002a4879bcd514138b081e4e1e34f414cb6d04390651a6714f4da3129decaddd27ec70cc3bca58d81c6c06130e26072c7b1730",
+                        "sha1": "ee057d5c7aa6e5e760acb053eee6a217699bfbde"
                     },
                     "required_dependencies": [],
-                    "size": 14705480,
-                    "date_published": "2026-11-27T10:33:51.513688Z"
+                    "size": 14728945,
+                    "date_published": "2026-12-14T19:20:34.967253Z"
                 },
                 {
                     "type": "curseforge",
@@ -9962,10 +9936,10 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "lambdynamiclights-4.8.11+1.21.1.jar",
+                    "file_name": "lambdynamiclights-4.8.12+1.21.1.jar",
                     "mc_versions": [
-                        "1.21",
-                        "1.21.1"
+                        "1.21.1",
+                        "1.21"
                     ],
                     "loaders": [
                         "fabric",
@@ -9973,22 +9947,22 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/ksaGCvSu/lambdynamiclights-4.8.11+1.21.1.jar",
-                    "id": "ksaGCvSu",
+                    "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12+1.21.1.jar",
+                    "id": "bOIG2u1l",
                     "parent_id": "yBW8D80W",
                     "hashes": {
-                        "sha512": "0286076e8b2922dfbe90cd4544a0d16e6d07d7249c732a37479ea4281e9cf96c86dd2e1ce5261489bd5553ceba33044bc550a04b9eb582645eb97f15c9c6a64c",
-                        "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422"
+                        "sha512": "53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948",
+                        "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3"
                     },
                     "required_dependencies": [
                         "P7dR8mSH"
                     ],
-                    "size": 2023375,
-                    "date_published": "2026-08-31T19:27:29.042710Z"
+                    "size": 2023379,
+                    "date_published": "2026-12-07T22:47:19.491656Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "lambdynamiclights-4.8.11+1.21.1.jar",
+                    "file_name": "lambdynamiclights-4.8.12-1.21.1.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -9999,18 +9973,18 @@
                         "quilt"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8780/227/lambdynamiclights-4.8.11+1.21.1.jar",
-                    "id": "8780227",
+                    "url": "https://edge.forgecdn.net/files/10123/501/lambdynamiclights-4.8.12-1.21.1.jar",
+                    "id": "10123501",
                     "parent_id": "393442",
                     "hashes": {
-                        "sha1": "7b5afc75a094b4e8a7118f9856eec959b10f2422",
-                        "md5": "fc7e8b48d98bc94025ea70c1ed441b2f"
+                        "sha1": "cd1eb6e8f291c73a8ab8c694634348a99b6678f3",
+                        "md5": "a54bd2122a061f253070c4e1b96f686d"
                     },
                     "required_dependencies": [
                         "306612"
                     ],
-                    "size": 2023375,
-                    "date_published": "2026-08-31T19:27:25.573Z"
+                    "size": 2023379,
+                    "date_published": "2026-12-07T22:47:14.860Z"
                 }
             ]
         },
@@ -10830,29 +10804,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9527/937/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-                    "id": "9527937",
-                    "parent_id": "1689768",
-                    "hashes": {
-                        "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60",
-                        "md5": "7952c08d7ac509b4e9a94dc1dd7a8d19"
-                    },
-                    "required_dependencies": [],
-                    "size": 347249,
-                    "date_published": "2026-11-09T15:28:11.637Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
+                    "file_name": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -10860,16 +10813,37 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/V6oWFnxW/mezz_config-1.21.1-neoforge-0.7.1-standalone.jar",
-                    "id": "V6oWFnxW",
+                    "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/EhHegHg5/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+                    "id": "EhHegHg5",
                     "parent_id": "7tEfOcA7",
                     "hashes": {
-                        "sha512": "e3576344d96b4734d35c7ceb969020ef728a666b771fb6da0465d08d940daff3c48352f6f3ca989edbe7fff57737d2fea4621f6422e858f95efe9fa70b46dfb2",
-                        "sha1": "2382e29c9a0f44d4f4b9baa4cb3f6a356e048e60"
+                        "sha512": "ed1f44d0e87f5a29b1f8af4b24a93346c5377ae01849d1ec3b5ff9017ea23c2325fd589a9b133b630be73c1fd255f64852f96827d938bc682b9d7ed3fc24cfc3",
+                        "sha1": "9ccf250d2fa167a4b12634a0b273510b26e4f2de"
                     },
                     "required_dependencies": [],
-                    "size": 347249,
-                    "date_published": "2026-11-09T15:28:30.892646Z"
+                    "size": 347845,
+                    "date_published": "2026-12-14T14:35:06.044468Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/10304/554/mezz_config-1.21.1-neoforge-0.7.4-standalone.jar",
+                    "id": "10304554",
+                    "parent_id": "1689768",
+                    "hashes": {
+                        "sha1": "9ccf250d2fa167a4b12634a0b273510b26e4f2de",
+                        "md5": "dd6c1da3d2b7cdaefd5ff0f4952f97b6"
+                    },
+                    "required_dependencies": [],
+                    "size": 347845,
+                    "date_published": "2026-12-14T14:34:45.467Z"
                 }
             ]
         },
@@ -10955,7 +10929,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "midnightlib-neoforge-1.10.0+1.21.1.jar",
+                    "file_name": "midnightlib-neoforge-1.10.1+1.21.1.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -10964,20 +10938,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/codAaoxh/versions/vcVnfiCM/midnightlib-neoforge-1.10.0+1.21.1.jar",
-                    "id": "vcVnfiCM",
+                    "url": "https://cdn.modrinth.com/data/codAaoxh/versions/BnYxyl21/midnightlib-neoforge-1.10.1+1.21.1.jar",
+                    "id": "BnYxyl21",
                     "parent_id": "codAaoxh",
                     "hashes": {
-                        "sha512": "9586940ec144452577455b61fd7c9f7ee123044a47255f9425be1bfcd4e842d5902b66c7f5546540281cad8c12e30d38fc29e8fb3aa3cb592ed13ff430316e68",
-                        "sha1": "540612caebec8a02a8774488e03982488b6bbba9"
+                        "sha512": "8f41256e67c5dbe444bd03a6ee5ab0870105cefab3b4d0492e5418d68cffe6607770075a6acb81b6ac717ef4cf93c1aa29ef19e6b901f35831d1225a798092e2",
+                        "sha1": "eb26850cc237b58cc7ff8802673f5058b2f1c5f1"
                     },
                     "required_dependencies": [],
-                    "size": 64794,
-                    "date_published": "2026-10-14T22:49:53.015142Z"
+                    "size": 65542,
+                    "date_published": "2026-12-14T13:04:54.927249Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "midnightlib-neoforge-1.10.0+1.21.1.jar",
+                    "file_name": "midnightlib-neoforge-1.10.1-1.21.1.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -10986,16 +10960,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9184/487/midnightlib-neoforge-1.10.0+1.21.1.jar",
-                    "id": "9184487",
+                    "url": "https://edge.forgecdn.net/files/10302/766/midnightlib-neoforge-1.10.1-1.21.1.jar",
+                    "id": "10302766",
                     "parent_id": "488090",
                     "hashes": {
-                        "sha1": "540612caebec8a02a8774488e03982488b6bbba9",
-                        "md5": "89d0e5ca2b98db4bca70ed3ebdffb3af"
+                        "sha1": "eb26850cc237b58cc7ff8802673f5058b2f1c5f1",
+                        "md5": "e6c5fa8d237350ddc070c1bae2aa3bcf"
                     },
                     "required_dependencies": [],
-                    "size": 64794,
-                    "date_published": "2026-10-14T22:49:53.410Z"
+                    "size": 65542,
+                    "date_published": "2026-12-14T13:04:56.040Z"
                 }
             ]
         },
@@ -11343,7 +11317,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "moonlight-1.21.1-3.9.3-neoforge.jar",
+                    "file_name": "moonlight-1.21.1-3.9.6-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -11351,20 +11325,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/QApXKOnl/moonlight-1.21.1-3.9.3-neoforge.jar",
-                    "id": "QApXKOnl",
+                    "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/RPo9xKin/moonlight-1.21.1-3.9.6-neoforge.jar",
+                    "id": "RPo9xKin",
                     "parent_id": "twkfQtEc",
                     "hashes": {
-                        "sha512": "913510c30b29ebde574e87ebfd8a280b60458c108d4d79498cddf96797585c53b664cdf39f70c9d97054c51f5401fed57afba1fde376e8cc5c568303713e8187",
-                        "sha1": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244"
+                        "sha512": "1171fe7c097b62342049a68ab7b02b1d208aeac50617f5aea8adef11ae452cc09f634887014bbccb1cfa7dd2baa4590258cf57598bd53330f2f826f379d74c71",
+                        "sha1": "4b60db30bca9e3d032146256ba7553834997ec32"
                     },
                     "required_dependencies": [],
-                    "size": 2394264,
-                    "date_published": "2026-12-06T15:59:04.494713Z"
+                    "size": 2394413,
+                    "date_published": "2026-12-13T09:17:46.915487Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "moonlight-1.21.1-3.9.3-neoforge.jar",
+                    "file_name": "moonlight-1.21.1-3.9.6-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -11372,16 +11346,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10089/577/moonlight-1.21.1-3.9.3-neoforge.jar",
-                    "id": "10089577",
+                    "url": "https://edge.forgecdn.net/files/10270/295/moonlight-1.21.1-3.9.6-neoforge.jar",
+                    "id": "10270295",
                     "parent_id": "499980",
                     "hashes": {
-                        "sha1": "861af69e68d5dfbf3ea1fd62a36ef96bcfbf3244",
-                        "md5": "70c65745ca86825c3a87af316c4dca65"
+                        "sha1": "4b60db30bca9e3d032146256ba7553834997ec32",
+                        "md5": "a3e0930e49c649d474a4b671ba7c89da"
                     },
                     "required_dependencies": [],
-                    "size": 2394264,
-                    "date_published": "2026-12-06T15:58:50.403Z"
+                    "size": 2394413,
+                    "date_published": "2026-12-13T09:17:38.973Z"
                 }
             ]
         },
@@ -11608,29 +11582,8 @@
             "redistributable": false,
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "MossyLib-2.1.0-1.21.1-neoforge.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/1027/1574/MossyLib-2.1.0-1.21.1-neoforge.jar",
-                    "id": "10271574",
-                    "parent_id": "1399257",
-                    "hashes": {
-                        "sha1": "c579561180275ce746282de09cd14348b0b8ace5",
-                        "md5": "963cd96b13ebb91531d7e7189376f846"
-                    },
-                    "required_dependencies": [],
-                    "size": 229267,
-                    "date_published": "2026-12-13T10:47:57.317Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "MossyLib-2.1.0+1.21.1+neoforge.jar",
+                    "file_name": "MossyLib-2.1.1+1.21.1+neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -11638,16 +11591,37 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ffLDUGbm/versions/LXeLU3Ai/MossyLib-2.1.0+1.21.1+neoforge.jar",
-                    "id": "LXeLU3Ai",
+                    "url": "https://cdn.modrinth.com/data/ffLDUGbm/versions/UDPSaRRo/MossyLib-2.1.1+1.21.1+neoforge.jar",
+                    "id": "UDPSaRRo",
                     "parent_id": "ffLDUGbm",
                     "hashes": {
-                        "sha512": "81a72b2684db5cc74ca637d184003886a9bbeecbfd5f0d20c3d51d56669d1e000a73775b7a271f1ceffd33d550e3fd2a2da3a9f5a9ce8e9783eab30cd571d71a",
-                        "sha1": "c579561180275ce746282de09cd14348b0b8ace5"
+                        "sha512": "1bbde7a2ecc0247d62ce52417f01eeb7854b85de10a967762e7ca834092e67c7a1126d74f97e0ca5c1d02d2176a82a639d1093b20f3396d168c2521df66d32b8",
+                        "sha1": "8b1c104eb09801c1ad7f001d0571392b4b35a749"
                     },
                     "required_dependencies": [],
                     "size": 229267,
-                    "date_published": "2026-12-13T10:47:56.507007Z"
+                    "date_published": "2026-12-16T13:52:49.917745Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "MossyLib-2.1.1-1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/1035/5777/MossyLib-2.1.1-1.21.1-neoforge.jar",
+                    "id": "10355777",
+                    "parent_id": "1399257",
+                    "hashes": {
+                        "sha1": "8b1c104eb09801c1ad7f001d0571392b4b35a749",
+                        "md5": "398feb574293bd1069ef67f455ea7a5e"
+                    },
+                    "required_dependencies": [],
+                    "size": 229267,
+                    "date_published": "2026-12-16T13:52:51.137Z"
                 }
             ]
         },
@@ -11733,45 +11707,45 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "nclskins-1.4.0-beta.4+1.21.1-neoforge.jar",
+                    "file_name": "nclskins-1.3.4+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/axxWLWkK/versions/l340Efpl/nclskins-1.4.0-beta.4+1.21.1-neoforge.jar",
-                    "id": "l340Efpl",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/axxWLWkK/versions/1LOiFr6x/nclskins-1.3.4+1.21.1-neoforge.jar",
+                    "id": "1LOiFr6x",
                     "parent_id": "axxWLWkK",
                     "hashes": {
-                        "sha512": "99fa210fe6890f7a0c6bb5d48756b467df3cfabd69a79c658c01d36b9d578df6076490966193a18299381069d5611e37d177e46677ad381c613dda0d49b46396",
-                        "sha1": "9022c1828c865e14f51537ebccfc831d95619141"
+                        "sha512": "be1f691e24b7d15b751a22d687f00f2a7da290f459d8482674d75d63a41bf36f2942d686135e40f61a54590a418076c47ef2a852833d7c85c920787b8388a5ed",
+                        "sha1": "e8641c07679302c83dccd45c6bb3029ba6924133"
                     },
                     "required_dependencies": [],
-                    "size": 3339692,
-                    "date_published": "2026-12-02T21:25:10.678791Z"
+                    "size": 3050716,
+                    "date_published": "2026-12-16T23:55:08.476960Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "nclskins-1.4.0-beta.4-1.21.1-neoforge.jar",
+                    "file_name": "nclskins-1.3.4-1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9977/907/nclskins-1.4.0-beta.4-1.21.1-neoforge.jar",
-                    "id": "9977907",
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10367/707/nclskins-1.3.4-1.21.1-neoforge.jar",
+                    "id": "10367707",
                     "parent_id": "1637371",
                     "hashes": {
-                        "sha1": "9022c1828c865e14f51537ebccfc831d95619141",
-                        "md5": "8aee439436c342054a6e07846d9ae3f7"
+                        "sha1": "e8641c07679302c83dccd45c6bb3029ba6924133",
+                        "md5": "6fb8b7f9cdcdff85da4d479b9d0688cc"
                     },
                     "required_dependencies": [],
-                    "size": 3339692,
-                    "date_published": "2026-12-02T21:25:47.077Z"
+                    "size": 3050716,
+                    "date_published": "2026-12-16T23:55:34.450Z"
                 }
             ]
         },
@@ -11903,76 +11877,6 @@
             ]
         },
         {
-            "pakku_id": "0gdrDHamPc3FAdLS",
-            "pakku_links": [
-                "ydzM511dQvJ4uVXj",
-                "13zxlDxlITGwBY6e"
-            ],
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "curseforge": "natures-delight",
-                "modrinth": "natures-delight"
-            },
-            "name": {
-                "curseforge": "Nature's Delight",
-                "modrinth": "Nature's Delight"
-            },
-            "id": {
-                "curseforge": "1082132",
-                "modrinth": "18s8zHvJ"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "natures_delight-1.13.2-1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/18s8zHvJ/versions/hX9wpgmO/natures_delight-1.13.2-1.21.1.jar",
-                    "id": "hX9wpgmO",
-                    "parent_id": "18s8zHvJ",
-                    "hashes": {
-                        "sha512": "fce03a90c78950534a82743223e35555b62e054a847aa6c433c27bf6aeba5cafef92ccc3a3d17463614fdf881bc348d8844e17245c8d9c9d3bfa96084372cfb3",
-                        "sha1": "300f29d7017139e2cba0c586dbd7caec651e08e1"
-                    },
-                    "required_dependencies": [
-                        "R2OftAxM",
-                        "WBvnqHfV"
-                    ],
-                    "size": 226350,
-                    "date_published": "2026-10-15T03:09:34.497659Z"
-                },
-                {
-                    "type": "curseforge",
-                    "file_name": "natures_delight-1.13.2-1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9187/53/natures_delight-1.13.2-1.21.1.jar",
-                    "id": "9187053",
-                    "parent_id": "1082132",
-                    "hashes": {
-                        "sha1": "300f29d7017139e2cba0c586dbd7caec651e08e1",
-                        "md5": "0bc42ba3b9e68985ef54f751c33347ca"
-                    },
-                    "required_dependencies": [
-                        "1044992"
-                    ],
-                    "size": 226350,
-                    "date_published": "2026-10-15T03:11:24.993Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "ydzM511dQvJ4uVXj",
             "pakku_links": [
                 "RBAwI3KWmwnl6Hhj"
@@ -11994,27 +11898,25 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "natures_spirit-2.3.2-1.21.1.jar",
+                    "file_name": "natures_spirit-neoforge-1.21-2.4.2.jar",
                     "mc_versions": [
-                        "1.21",
-                        "1.21.1"
+                        "1.21.1",
+                        "1.21"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/WBvnqHfV/versions/EQReaqUo/natures_spirit-2.3.2-1.21.1.jar",
-                    "id": "EQReaqUo",
+                    "release_type": "alpha",
+                    "url": "https://cdn.modrinth.com/data/WBvnqHfV/versions/XZJTOmL2/natures_spirit-neoforge-1.21-2.4.2.jar",
+                    "id": "XZJTOmL2",
                     "parent_id": "WBvnqHfV",
                     "hashes": {
-                        "sha512": "31227b3bb608a2805c625e7bb0f6b1780c66530424c05f389cffa48c32fa2df090c794feb3fa0dc571a00e335843f5545a3ae1e0e0316e51c2f655a74c66a9bf",
-                        "sha1": "df178fbd03d204a69f355f9b613dd4f18639ec78"
+                        "sha512": "542813081f5dbae6b51668b050f6aee7be4f51d589416964b88bdf35127a20e16ea96fe3471c8f248e698f496818f7871ba0c44c881048cd0e5075790ec41d2a",
+                        "sha1": "bf4de74f0d926517b1aea87a1c20e7334d2b83ba"
                     },
-                    "required_dependencies": [
-                        "XaDC71GB"
-                    ],
-                    "size": 18677548,
-                    "date_published": "2026-10-25T20:34:38.253914Z"
+                    "required_dependencies": [],
+                    "size": 18707831,
+                    "date_published": "2026-12-15T20:28:01.926962Z"
                 },
                 {
                     "type": "curseforge",
@@ -12533,7 +12435,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
+                    "file_name": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -12541,20 +12443,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/f9RkhlA0/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
-                    "id": "f9RkhlA0",
+                    "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/wu7rqD9A/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+                    "id": "wu7rqD9A",
                     "parent_id": "MPCX6s5C",
                     "hashes": {
-                        "sha512": "0d0a2080c14a513962e9183aae028649b0d40514881481735141d7e137a3e9d5751f6c5468ace369bde09f81c15c06f76e3f8f5785f8c783fce2c26a4f3c4fbf",
-                        "sha1": "137a878ed276a3dfab2715df1864d14f60bd3237"
+                        "sha512": "09b2e54c9b00a96ea9a781e74062209bc000651f3463a6a139e66f7400cb6ffa28d9c64c4e991f7cc89418adfbcfe4cf6d9c1d76f7efae5d1d84328a8405cb5d",
+                        "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428"
                     },
                     "required_dependencies": [],
-                    "size": 1868196,
-                    "date_published": "2026-11-01T15:51:22.285028Z"
+                    "size": 1870785,
+                    "date_published": "2026-12-09T08:11:20.250403Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
+                    "file_name": "notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -12562,16 +12464,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9396/193/notenoughanimations-neoforge-1.12.7-mc1.21.1.jar",
-                    "id": "9396193",
+                    "url": "https://edge.forgecdn.net/files/1015/8121/notenoughanimations-neoforge-1.12.8-mc1.21.1.jar",
+                    "id": "10158121",
                     "parent_id": "433760",
                     "hashes": {
-                        "sha1": "137a878ed276a3dfab2715df1864d14f60bd3237",
-                        "md5": "3c069d484f9315fef55be1bd09904cea"
+                        "sha1": "b361827eaa73bb3224f7e468204366cc89cc6428",
+                        "md5": "341412ce03a20e4d732c810ddab229d4"
                     },
                     "required_dependencies": [],
-                    "size": 1868196,
-                    "date_published": "2026-11-01T15:51:20.737Z"
+                    "size": 1870785,
+                    "date_published": "2026-12-09T08:11:18.760Z"
                 }
             ]
         },
@@ -12659,7 +12561,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "nerb-neoforge-0.6.2+1.21.1.jar",
+                    "file_name": "nerb-neoforge-0.6.2.1+1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -12667,22 +12569,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/bQh7xzFq/versions/JxnUIrYz/nerb-neoforge-0.6.2+1.21.1.jar",
-                    "id": "JxnUIrYz",
+                    "url": "https://cdn.modrinth.com/data/bQh7xzFq/versions/xYoXxIVs/nerb-neoforge-0.6.2.1+1.21.1.jar",
+                    "id": "xYoXxIVs",
                     "parent_id": "bQh7xzFq",
                     "hashes": {
-                        "sha512": "5a743ecb42bce83e473f85b8765c832e79fb77999f167b651f649cdff8b7849c39647b95cdfcd829ac320c6cf41cfa6fcfc73bbf1a4818280c281b880f5a6f8c",
-                        "sha1": "6996908a02219a3d189606eae369060f39d3deda"
+                        "sha512": "d3cb9bd1190d57ca1b8d831903ab43ec76a4ea9ce12edc762de5a84ea28d326e11c3b9bc7bbc470554ec0ecc051b612c764c7368eeabd0bedcd746a37bd45c26",
+                        "sha1": "4cbe7bc85a2dc12820c6e88355dd3eed7dfeaea8"
                     },
                     "required_dependencies": [
                         "RH2KUdKJ"
                     ],
-                    "size": 49982,
-                    "date_published": "2026-11-11T21:56:07.091386Z"
+                    "size": 50018,
+                    "date_published": "2026-12-07T18:09:30.608529Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "nerb-neoforge-0.6.2-1.21.1.jar",
+                    "file_name": "nerb-neoforge-0.6.2.1-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -12690,18 +12592,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9565/202/nerb-neoforge-0.6.2-1.21.1.jar",
-                    "id": "9565202",
+                    "url": "https://edge.forgecdn.net/files/10118/579/nerb-neoforge-0.6.2.1-1.21.1.jar",
+                    "id": "10118579",
                     "parent_id": "738663",
                     "hashes": {
-                        "sha1": "6996908a02219a3d189606eae369060f39d3deda",
-                        "md5": "2ba783a3bf4317f238d372d5429f8da7"
+                        "sha1": "4cbe7bc85a2dc12820c6e88355dd3eed7dfeaea8",
+                        "md5": "058b054ea7413265ac9e8c4b79f60a81"
                     },
                     "required_dependencies": [
                         "916747"
                     ],
-                    "size": 49982,
-                    "date_published": "2026-11-11T21:56:09.740Z"
+                    "size": 50018,
+                    "date_published": "2026-12-07T18:09:32.247Z"
                 }
             ]
         },
@@ -13200,7 +13102,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "overgeared-neoforge-1.21.1-1.7.2.2.jar",
+                    "file_name": "overgeared-neoforge-1.21.1-1.7.4.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -13208,20 +13110,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/SQL3X2Ky/versions/IxlGo0Hs/overgeared-neoforge-1.21.1-1.7.2.2.jar",
-                    "id": "IxlGo0Hs",
+                    "url": "https://cdn.modrinth.com/data/SQL3X2Ky/versions/siPYGfac/overgeared-neoforge-1.21.1-1.7.4.jar",
+                    "id": "siPYGfac",
                     "parent_id": "SQL3X2Ky",
                     "hashes": {
-                        "sha512": "5bebd0d054dc9ea1e073a49a1f052f854d9204212ccca7a1a7e3d567352ddfed9a598cd8b09618856b879fa2cbc9356fb33a6ef324db4ef267d9bb804ee3f2b6",
-                        "sha1": "991d62b3cda4c73bcf3e57306e75b3ddae4a1bfb"
+                        "sha512": "2eb75bf126366f75fe8232071ab236b6275b45b7e8bd2c0583ceede85aedbdb812a1a95126cd2c0bf98a69432057642e683be0f1a964c772d05979ba4c567465",
+                        "sha1": "4bc871a868d6eba335d0b08ce57105277ae56458"
                     },
                     "required_dependencies": [],
-                    "size": 1640889,
-                    "date_published": "2026-12-05T06:02:18.855923Z"
+                    "size": 1674452,
+                    "date_published": "2026-12-15T02:22:28.119359Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "overgeared-neoforge-1.21.1-1.7.2.2.jar",
+                    "file_name": "overgeared-neoforge-1.21.1-1.7.4.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -13229,16 +13131,58 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10051/218/overgeared-neoforge-1.21.1-1.7.2.2.jar",
-                    "id": "10051218",
+                    "url": "https://edge.forgecdn.net/files/10317/583/overgeared-neoforge-1.21.1-1.7.4.jar",
+                    "id": "10317583",
                     "parent_id": "1277786",
                     "hashes": {
-                        "sha1": "991d62b3cda4c73bcf3e57306e75b3ddae4a1bfb",
-                        "md5": "7d0432ad784e197e4ae077042787f038"
+                        "sha1": "4bc871a868d6eba335d0b08ce57105277ae56458",
+                        "md5": "42737a197e08f8d426598d30323bf0b8"
                     },
                     "required_dependencies": [],
-                    "size": 1640889,
-                    "date_published": "2026-12-05T06:02:17.680Z"
+                    "size": 1674452,
+                    "date_published": "2026-12-15T02:22:29.393Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "lFPCAEtrDcGIUd5F",
+            "pakku_links": [
+                "X53pH4teDt5MPBsz"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "pack-analytics"
+            },
+            "name": {
+                "modrinth": "Pack Analytics"
+            },
+            "id": {
+                "modrinth": "4ZsHhmN9"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "packanalytics-2.0.1+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/4ZsHhmN9/versions/m03Y5UsU/packanalytics-2.0.1+1.21.1-neoforge.jar",
+                    "id": "m03Y5UsU",
+                    "parent_id": "4ZsHhmN9",
+                    "hashes": {
+                        "sha512": "572849c8e0da221c0229eceb2f2cb20552ad846122cc5481c9bac8010a5ee4d985c5f4433173b9546e5dffc09ee8f45c96a6fc9b4db971d13e56f323a6033a08",
+                        "sha1": "7fdee8b002b2d5fd43657e3ceeab499e079cfa79"
+                    },
+                    "required_dependencies": [
+                        "vBbPDuOs"
+                    ],
+                    "size": 21758,
+                    "date_published": "2026-12-16T13:07:48.238037Z"
                 }
             ]
         },
@@ -13481,7 +13425,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "particlerain-4.0.4+1.21.1-neoforge.jar",
+                    "file_name": "particlerain-4.0.5+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -13489,20 +13433,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/DW2m22Qi/particlerain-4.0.4+1.21.1-neoforge.jar",
-                    "id": "DW2m22Qi",
+                    "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/fUkofi3G/particlerain-4.0.5+1.21.1-neoforge.jar",
+                    "id": "fUkofi3G",
                     "parent_id": "nrikgvxm",
                     "hashes": {
-                        "sha512": "0e3ba8f5f83904ff8979d8d69f8e5be0eef340b6d1e326762ec9ab933c088ab63ef3b88117dc1023000ade11e9ad23d84390e3840b08519bb20638c131b08151",
-                        "sha1": "0a8c52eea34e3bf9edcc7b2b03d1f8a100cb71be"
+                        "sha512": "46ed00ab13c5db66ed02105fa3a63bde67dcf12be5ff6810fd0c16915224f1c0db8b10992743ef64ee41782db88686c059934382f5cfaa674afaf479b44e9dfc",
+                        "sha1": "4d2063c6128353f4b4d21cf6bfe2e46808a0f781"
                     },
                     "required_dependencies": [],
-                    "size": 626707,
-                    "date_published": "2026-11-19T23:18:24.812642Z"
+                    "size": 626924,
+                    "date_published": "2026-12-14T22:51:34.771266Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "particlerain-4.0.4-1.21.1-neoforge.jar",
+                    "file_name": "particlerain-4.0.5-1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -13510,16 +13454,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9707/371/particlerain-4.0.4-1.21.1-neoforge.jar",
-                    "id": "9707371",
+                    "url": "https://edge.forgecdn.net/files/10314/710/particlerain-4.0.5-1.21.1-neoforge.jar",
+                    "id": "10314710",
                     "parent_id": "421897",
                     "hashes": {
-                        "sha1": "0a8c52eea34e3bf9edcc7b2b03d1f8a100cb71be",
-                        "md5": "649cd4d65f050f43221db94a0eacecb7"
+                        "sha1": "4d2063c6128353f4b4d21cf6bfe2e46808a0f781",
+                        "md5": "87edc2bf518674bc389c968ec9e47a7f"
                     },
                     "required_dependencies": [],
-                    "size": 626707,
-                    "date_published": "2026-11-19T23:18:23.497Z"
+                    "size": 626924,
+                    "date_published": "2026-12-14T22:51:33.060Z"
                 }
             ]
         },
@@ -14245,7 +14189,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "connectiblechains-2.6.1+1.21.1-neoforge.jar",
+                    "file_name": "connectiblechains-2.7.0+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -14253,22 +14197,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/5pzBXDS3/versions/vMVjivCJ/connectiblechains-2.6.1+1.21.1-neoforge.jar",
-                    "id": "vMVjivCJ",
+                    "url": "https://cdn.modrinth.com/data/5pzBXDS3/versions/UAITuNsU/connectiblechains-2.7.0+1.21.1-neoforge.jar",
+                    "id": "UAITuNsU",
                     "parent_id": "5pzBXDS3",
                     "hashes": {
-                        "sha512": "73f2b5e48f442e1a6fa2efa0dc6ffe4221609acc865666281cbe64340c7db9a5a3416a85d348c27c84f1fc714755d3cb9299df2a630faa04382015af519d6ab3",
-                        "sha1": "0380d98765d20269c91deb3a88e5d76240a35f21"
+                        "sha512": "c4b85a38689a737afa655372b5328648b0c64a25ae45f2ca3c4424157b600f9ebc8070696cfc17812920b8f5222d3ee72c4015bb30415cbb63f89ed00cc26bac",
+                        "sha1": "9949a98b6a0e435381424d79880e4420c9cd442b"
                     },
                     "required_dependencies": [
                         "1eAoo2KR"
                     ],
-                    "size": 315530,
-                    "date_published": "2026-11-26T00:16:32.784632Z"
+                    "size": 315817,
+                    "date_published": "2026-12-13T10:52:33.614074Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "connectiblechains-2.6.1-1.21.1-neoforge.jar",
+                    "file_name": "connectiblechains-2.7.0-1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -14276,18 +14220,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9820/289/connectiblechains-2.6.1-1.21.1-neoforge.jar",
-                    "id": "9820289",
+                    "url": "https://edge.forgecdn.net/files/10271/702/connectiblechains-2.7.0-1.21.1-neoforge.jar",
+                    "id": "10271702",
                     "parent_id": "1451848",
                     "hashes": {
-                        "sha1": "0380d98765d20269c91deb3a88e5d76240a35f21",
-                        "md5": "a7a9026fabe88597d16229656fe16405"
+                        "sha1": "9949a98b6a0e435381424d79880e4420c9cd442b",
+                        "md5": "66950d8073ab7a55a212f5f801960393"
                     },
                     "required_dependencies": [
                         "667299"
                     ],
-                    "size": 315530,
-                    "date_published": "2026-11-26T00:16:33.087Z"
+                    "size": 315817,
+                    "date_published": "2026-12-13T10:52:34.100Z"
                 }
             ]
         },
@@ -14375,7 +14319,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
+                    "file_name": "reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -14383,22 +14327,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/nRS0RBpc/reeses-sodium-options-neoforge-2.2.6+mc1.21.1.jar",
-                    "id": "nRS0RBpc",
+                    "url": "https://cdn.modrinth.com/data/Bh37bMuy/versions/j25gmOs5/reeses-sodium-options-neoforge-2.2.9+mc1.21.1.jar",
+                    "id": "j25gmOs5",
                     "parent_id": "Bh37bMuy",
                     "hashes": {
-                        "sha512": "1b01b52e26739a0584c805c9cbcbdb12b6fe26f5925c76564ec8319ca9985651d766881a1e1eb8de12ab8cfed54d83d1a751877e6aece0beec67003713c3402c",
-                        "sha1": "2222aa3ad9aa9688b63f7640a6015467c06691c1"
+                        "sha512": "e0010f560e6afd4a6fe0ffcf82e3f7d853c4569e03dc7f6e1f78da9131b6c8f9066de3f980394b05f2bd5400f8ae8547641e0f357bd41d6fbbada4f99072c4b4",
+                        "sha1": "baa73ea3ddfce10072d1a5f6aea91b23aa207e90"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 266738,
-                    "date_published": "2026-11-21T20:41:56.012533Z"
+                    "size": 266884,
+                    "date_published": "2026-12-09T08:59:53.144783Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar",
+                    "file_name": "reeses-sodium-options-neoforge-2.2.9-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -14406,18 +14350,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9739/754/reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar",
-                    "id": "9739754",
+                    "url": "https://edge.forgecdn.net/files/10158/855/reeses-sodium-options-neoforge-2.2.9-mc1.21.1.jar",
+                    "id": "10158855",
                     "parent_id": "511319",
                     "hashes": {
-                        "sha1": "2222aa3ad9aa9688b63f7640a6015467c06691c1",
-                        "md5": "d4729a79f41a700889d09b56694cc47f"
+                        "sha1": "baa73ea3ddfce10072d1a5f6aea91b23aa207e90",
+                        "md5": "07ddd4ed8d0547cacf407fbf7bb46552"
                     },
                     "required_dependencies": [
                         "394468"
                     ],
-                    "size": 266738,
-                    "date_published": "2026-11-21T20:41:52.247Z"
+                    "size": 266884,
+                    "date_published": "2026-12-09T08:59:49.550Z"
                 }
             ]
         },
@@ -15254,7 +15198,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sway-2.4.5-neoforge+1.21.1.jar",
+                    "file_name": "sway-2.5.0-neoforge+1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15262,20 +15206,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/Gj6Yce3v/versions/uGTq42kW/sway-2.4.5-neoforge+1.21.1.jar",
-                    "id": "uGTq42kW",
+                    "url": "https://cdn.modrinth.com/data/Gj6Yce3v/versions/aDDjgGP6/sway-2.5.0-neoforge+1.21.1.jar",
+                    "id": "aDDjgGP6",
                     "parent_id": "Gj6Yce3v",
                     "hashes": {
-                        "sha512": "85d51a58b983f1ff8e0fc773d80db31921614dc3200e934c41c42ed24c1ce6ba20b69706d7a25e868066dc20028607979ae956c9e2c20505ed70ffc60741694f",
-                        "sha1": "6c1664020f8f0e0bd3771fbebdc4707993527a18"
+                        "sha512": "865467289429fb858ee7263b7947e121039272f4ba0de644d6249cd20e94d61e28ef094a17da5633b1da32b68cbe7a6358f1f94e935aa3f165bb24edaa48b2ec",
+                        "sha1": "6f9a1c0692146ad0a400a374326b2e06b68e7be4"
                     },
                     "required_dependencies": [],
-                    "size": 74388,
-                    "date_published": "2026-09-21T05:39:47.798171Z"
+                    "size": 74593,
+                    "date_published": "2026-12-14T07:19:20.209202Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sway-2.4.5-neoforge+1.21.1.jar",
+                    "file_name": "sway-2.5.0-neoforge-1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -15283,16 +15227,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8937/207/sway-2.4.5-neoforge+1.21.1.jar",
-                    "id": "8937207",
+                    "url": "https://edge.forgecdn.net/files/10298/28/sway-2.5.0-neoforge-1.21.1.jar",
+                    "id": "10298028",
                     "parent_id": "1568089",
                     "hashes": {
-                        "sha1": "6c1664020f8f0e0bd3771fbebdc4707993527a18",
-                        "md5": "898d5d6232b2778bd982bc4b0efb4cf0"
+                        "sha1": "6f9a1c0692146ad0a400a374326b2e06b68e7be4",
+                        "md5": "5e2a05bbc69f0628a6d3d9b502c1c86a"
                     },
                     "required_dependencies": [],
-                    "size": 74388,
-                    "date_published": "2026-09-21T05:39:43.597Z"
+                    "size": 74593,
+                    "date_published": "2026-12-14T07:19:13.453Z"
                 }
             ]
         },
@@ -16098,7 +16042,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "voicechat-neoforge-1.21.1-2.6.27.jar",
+                    "file_name": "voicechat-neoforge-1.21.1-2.6.28.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -16107,20 +16051,20 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/iR08ksVF/voicechat-neoforge-1.21.1-2.6.27.jar",
-                    "id": "iR08ksVF",
+                    "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/1xbK8gcD/voicechat-neoforge-1.21.1-2.6.28.jar",
+                    "id": "1xbK8gcD",
                     "parent_id": "9eGKb6K1",
                     "hashes": {
-                        "sha512": "35a9411d71de86071501f6b42088585a1be6e90b03cafe75d89b53e913a5af9d5cdfa40a098d95908af63237577e58f6263ce4f676deec58aca2de0758eba9dd",
-                        "sha1": "8aded3a22614a8e1641973623e7817dccea513fa"
+                        "sha512": "65d9f51d263928a670d8dda07b0240d4463a57bb40acc9758921f7adbaa3b32c2963d9dd6fabbee13307a887bdba691f0b52761395f31d664fc5680fedc3ef2f",
+                        "sha1": "b2c7af178ff79546e4f4eb6aab2883189c4c99be"
                     },
                     "required_dependencies": [],
-                    "size": 4936802,
-                    "date_published": "2026-10-28T08:16:45.201228Z"
+                    "size": 4936883,
+                    "date_published": "2026-12-12T17:12:52.857301Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "voicechat-neoforge-1.21.1-2.6.27.jar",
+                    "file_name": "voicechat-neoforge-1.21.1-2.6.28.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -16129,16 +16073,16 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9350/472/voicechat-neoforge-1.21.1-2.6.27.jar",
-                    "id": "9350472",
+                    "url": "https://edge.forgecdn.net/files/10250/673/voicechat-neoforge-1.21.1-2.6.28.jar",
+                    "id": "10250673",
                     "parent_id": "416089",
                     "hashes": {
-                        "sha1": "8aded3a22614a8e1641973623e7817dccea513fa",
-                        "md5": "371c17cd4f2fd13edf2df50f26a18f0f"
+                        "sha1": "b2c7af178ff79546e4f4eb6aab2883189c4c99be",
+                        "md5": "ef497d12539e538d2a20d5a0485da7e5"
                     },
                     "required_dependencies": [],
-                    "size": 4936802,
-                    "date_published": "2026-10-28T08:16:28.787Z"
+                    "size": 4936883,
+                    "date_published": "2026-12-12T17:12:38.577Z"
                 }
             ]
         },
@@ -16374,7 +16318,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+                    "file_name": "sodium-neoforge-0.8.15+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16382,20 +16326,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13+mc1.21.1.jar",
-                    "id": "uMOpc5uV",
+                    "url": "https://cdn.modrinth.com/data/AANobbMI/versions/npJ9iftz/sodium-neoforge-0.8.15+mc1.21.1.jar",
+                    "id": "npJ9iftz",
                     "parent_id": "AANobbMI",
                     "hashes": {
-                        "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
-                        "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693"
+                        "sha512": "6908e26136de93527135ac8985e2db6908a44f4d6177caae384a435a9cc1ca5f8f9bea8caa074ccee683284c5ee3512d30129011ae990eebacdab7a5ef8715a4",
+                        "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e"
                     },
                     "required_dependencies": [],
-                    "size": 1292934,
-                    "date_published": "2026-08-28T20:55:02.593669Z"
+                    "size": 1298426,
+                    "date_published": "2026-12-08T16:07:21.200167Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+                    "file_name": "sodium-neoforge-0.8.15-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16403,16 +16347,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8756/580/sodium-neoforge-0.8.13+mc1.21.1.jar",
-                    "id": "8756580",
+                    "url": "https://edge.forgecdn.net/files/10139/633/sodium-neoforge-0.8.15-mc1.21.1.jar",
+                    "id": "10139633",
                     "parent_id": "394468",
                     "hashes": {
-                        "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
-                        "md5": "c2bc7287841c29e25ce553baae1700a0"
+                        "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
+                        "md5": "9015f18e87c91e2e963d16e7890394ea"
                     },
                     "required_dependencies": [],
-                    "size": 1292934,
-                    "date_published": "2026-08-28T20:54:55.687Z"
+                    "size": 1298426,
+                    "date_published": "2026-12-08T16:07:15.407Z"
                 }
             ]
         },
@@ -16438,7 +16382,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+                    "file_name": "sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16446,22 +16390,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/T819dLGI/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
-                    "id": "T819dLGI",
+                    "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/EFEzBx1v/sodium-extra-neoforge-0.9.7+mc1.21.1.jar",
+                    "id": "EFEzBx1v",
                     "parent_id": "PtjYWJkn",
                     "hashes": {
-                        "sha512": "1f213565e110e39a3e70ce5327f31448b301d2365f7ea281e06535169fd088f7d635370db7417adc927b1278eaefd75c77def7519395408ed0f86f6be240c076",
-                        "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068"
+                        "sha512": "45234810328b42b9feb5aa4d86c40247d9e8ab1aeaee7aa5c541e0e0a77ca0731034649b7e2b6cd96f076220fb95f5f2d64e87c2e390edfa623570e0a342f6b6",
+                        "sha1": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71"
                     },
                     "required_dependencies": [
                         "AANobbMI"
                     ],
-                    "size": 483373,
-                    "date_published": "2026-10-25T16:34:13.657975Z"
+                    "size": 483383,
+                    "date_published": "2026-12-08T17:21:55.191691Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+                    "file_name": "sodium-extra-neoforge-0.9.7-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16469,18 +16413,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9324/102/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
-                    "id": "9324102",
+                    "url": "https://edge.forgecdn.net/files/10140/836/sodium-extra-neoforge-0.9.7-mc1.21.1.jar",
+                    "id": "10140836",
                     "parent_id": "447673",
                     "hashes": {
-                        "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068",
-                        "md5": "234f34e7c863e4e95ef802910ae0d055"
+                        "sha1": "0aec371cd06c476d8983ef9111ef0ae6a35a2c71",
+                        "md5": "0d0ca7fb65893700bc3f83c97558a346"
                     },
                     "required_dependencies": [
                         "394468"
                     ],
-                    "size": 483373,
-                    "date_published": "2026-10-25T16:34:07.593Z"
+                    "size": 483383,
+                    "date_published": "2026-12-08T17:21:50.830Z"
                 }
             ]
         },
@@ -16506,7 +16450,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
+                    "file_name": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16514,22 +16458,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/7DcHlWYj/sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
-                    "id": "7DcHlWYj",
+                    "url": "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+                    "id": "vhkbiwCN",
                     "parent_id": "TyCTlI4b",
                     "hashes": {
-                        "sha512": "d4e10ecd01c63b2d68cc64046792a1121bbadc6891c599e91030b98318b6db2b8bd3a73712b21a80a8fe767af608947e1e53550a924008d4bc31e4977d1d4f6d",
-                        "sha1": "caa930d6a3cdaafe1399c2311bdea8d33e3ba7f4"
+                        "sha512": "cfeccf7af77b0fa6143d7f6371e22f4eb0901d5b05e774bc59e31ffc2ab2463e392d685ee7d3b857bd546916f51b7a065152b4bb1c7420d8ec1a9935e7cc0afc",
+                        "sha1": "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb"
                     },
                     "required_dependencies": [
                         "nmoqTijg"
                     ],
-                    "size": 1377918,
-                    "date_published": "2026-12-07T09:55:57.580992Z"
+                    "size": 1377347,
+                    "date_published": "2026-12-11T16:24:12.306242Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
+                    "file_name": "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16537,18 +16481,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10109/389/sophisticatedbackpacks-1.21.1-3.26.25.2272.jar",
-                    "id": "10109389",
+                    "url": "https://edge.forgecdn.net/files/10219/337/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+                    "id": "10219337",
                     "parent_id": "422301",
                     "hashes": {
-                        "sha1": "ae924997da3db26ab9ca6b83f70346f2629728c6",
-                        "md5": "a3395195d30ada5e000db936fc34b875"
+                        "sha1": "d56a2867d3b3ab3823c23b2cbd1e26d123fb0bff",
+                        "md5": "ad8165ca5a7e33dc950e2b938fcd9266"
                     },
                     "required_dependencies": [
                         "618298"
                     ],
-                    "size": 1377919,
-                    "date_published": "2026-12-07T09:52:43.400Z"
+                    "size": 1377347,
+                    "date_published": "2026-12-11T16:21:01.637Z"
                 }
             ]
         },
@@ -16571,7 +16515,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sophisticatedcore-1.21.1-1.5.46.2518.jar",
+                    "file_name": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16579,20 +16523,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/nSlqipzg/sophisticatedcore-1.21.1-1.5.46.2518.jar",
-                    "id": "nSlqipzg",
+                    "url": "https://cdn.modrinth.com/data/nmoqTijg/versions/SK3rLYCp/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+                    "id": "SK3rLYCp",
                     "parent_id": "nmoqTijg",
                     "hashes": {
-                        "sha512": "eb6d73644fa56899d4e44367a1e93303e38b29dfb56ac2bca46654de34031a37b4f0812b1e07226e9ac36269db897352100f08d8ec2685e6c9eb7bf57565da8d",
-                        "sha1": "6a176ae90d818da14abb7da22289ecce78ffa021"
+                        "sha512": "27b2cfd8fc3e7628ecb1e65f6ca57297044914b897bb3b8ea03e99c550c6d116d9dc2e270124d5452802f545000933ebaa80cb23d894830e2a0410d05112f760",
+                        "sha1": "bfb645d12c0f498906beeba43227a92f8d4107ea"
                     },
                     "required_dependencies": [],
-                    "size": 1881495,
-                    "date_published": "2026-12-07T09:56:06.198400Z"
+                    "size": 1882482,
+                    "date_published": "2026-12-09T08:06:13.637163Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedcore-1.21.1-1.5.46.2518.jar",
+                    "file_name": "sophisticatedcore-1.21.1-1.5.49.2524.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16600,16 +16544,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10109/396/sophisticatedcore-1.21.1-1.5.46.2518.jar",
-                    "id": "10109396",
+                    "url": "https://edge.forgecdn.net/files/10157/968/sophisticatedcore-1.21.1-1.5.49.2524.jar",
+                    "id": "10157968",
                     "parent_id": "618298",
                     "hashes": {
-                        "sha1": "2050b01cf10ac86d1fdb2d95c49691388b0c8260",
-                        "md5": "5c488be556a92598abc5d7196d0f6a4e"
+                        "sha1": "a5797277d2a948d8f05bb5848b896fbc266cb7aa",
+                        "md5": "cd0e6fd6b59debf7b9509cf39f45ccfa"
                     },
                     "required_dependencies": [],
-                    "size": 1881496,
-                    "date_published": "2026-12-07T09:53:01.020Z"
+                    "size": 1882482,
+                    "date_published": "2026-12-09T07:58:58.190Z"
                 }
             ]
         },
@@ -16635,7 +16579,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+                    "file_name": "sophisticatedstorage-1.21.1-1.6.28.2278.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16643,22 +16587,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/FX2sZ99G/sophisticatedstorage-1.21.1-1.6.27.2261.jar",
-                    "id": "FX2sZ99G",
+                    "url": "https://cdn.modrinth.com/data/hMlaZH8f/versions/lLMzujOC/sophisticatedstorage-1.21.1-1.6.28.2278.jar",
+                    "id": "lLMzujOC",
                     "parent_id": "hMlaZH8f",
                     "hashes": {
-                        "sha512": "13a678439a7069c28af29efbd306015a2fcebf9d51a5d0553bb7f8d2efba6984a05a7334b67544570341da2d0dbc2a03394a83e49c3956d76fcfa7bfb8be91a6",
-                        "sha1": "8480d2cddc87c0e753c7e1b3dc29aeb3db279554"
+                        "sha512": "2ae1f13af80ce5805d629dd21aa576563df7a8b99d4baddacab8d31ac4522bbd17b97e4ec61b0e806a81ff9c36c201974cc75d7dd540e121c183f026fd10060d",
+                        "sha1": "c08f3a8f5fd729f49b3f1726743c38dd55cdcc24"
                     },
                     "required_dependencies": [
                         "nmoqTijg"
                     ],
-                    "size": 2118811,
-                    "date_published": "2026-12-06T19:37:33.084880Z"
+                    "size": 2118901,
+                    "date_published": "2026-12-11T17:05:38.156653Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "sophisticatedstorage-1.21.1-1.6.27.2261.jar",
+                    "file_name": "sophisticatedstorage-1.21.1-1.6.28.2278.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -16666,18 +16610,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10094/567/sophisticatedstorage-1.21.1-1.6.27.2261.jar",
-                    "id": "10094567",
+                    "url": "https://edge.forgecdn.net/files/10220/528/sophisticatedstorage-1.21.1-1.6.28.2278.jar",
+                    "id": "10220528",
                     "parent_id": "619320",
                     "hashes": {
-                        "sha1": "5b51cf3b167466bf1a072de7ca68b7058e37c247",
-                        "md5": "127997e9d7b989bdec253ea59a6220a3"
+                        "sha1": "7d09169fe3de7728942d93167595b2f300d1ba89",
+                        "md5": "b58faa8a71979b7b01ec197cf945547b"
                     },
                     "required_dependencies": [
                         "618298"
                     ],
-                    "size": 2118810,
-                    "date_published": "2026-12-06T19:35:14.773Z"
+                    "size": 2118902,
+                    "date_published": "2026-12-11T17:02:47.757Z"
                 }
             ]
         },
@@ -17357,7 +17301,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+                    "file_name": "supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -17366,20 +17310,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/wKQxWsDV/supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
-                    "id": "wKQxWsDV",
+                    "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/64HIDKO1/supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+                    "id": "64HIDKO1",
                     "parent_id": "rOUBggPv",
                     "hashes": {
-                        "sha512": "463b62a0f111392f5b564ef7797e0658bb7f4f06f6ede53e0114f2708d6b187170554792f0abfcf9d43e71929511c2d5bd9072b6ac21987e57718a7d05b42a77",
-                        "sha1": "4fac9472cbc61d8999591198030b747127934ef5"
+                        "sha512": "197cd2ce281683d6010cfc7b8a115562528b6cf0893e526214314d97371ec1405d77f51d425e3a479db42dd4f3aa720304af76655c0e2d24768f8020e11be330",
+                        "sha1": "292529a45b87eb3191196752cb1b9694b634ab57"
                     },
                     "required_dependencies": [],
-                    "size": 593897,
-                    "date_published": "2026-12-06T22:41:11.454152Z"
+                    "size": 594133,
+                    "date_published": "2026-12-13T22:13:58.012067Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
+                    "file_name": "supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -17388,16 +17332,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/10099/424/supermartijn642corelib-1.1.27-neoforge-mc1.21.jar",
-                    "id": "10099424",
+                    "url": "https://edge.forgecdn.net/files/10289/46/supermartijn642corelib-1.1.28-neoforge-mc1.21.jar",
+                    "id": "10289046",
                     "parent_id": "454372",
                     "hashes": {
-                        "sha1": "4fac9472cbc61d8999591198030b747127934ef5",
-                        "md5": "02d0617346904552bb763df6bf3b3206"
+                        "sha1": "292529a45b87eb3191196752cb1b9694b634ab57",
+                        "md5": "6b7eeebe6efb27477ed62a6dfa7d90dc"
                     },
                     "required_dependencies": [],
-                    "size": 593897,
-                    "date_published": "2026-12-06T22:41:11.720Z"
+                    "size": 594133,
+                    "date_published": "2026-12-13T22:13:59.333Z"
                 }
             ]
         },
@@ -17424,7 +17368,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+                    "file_name": "supplementaries-1.21.1-4.1.6-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -17432,22 +17376,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/JuYIXjpy/supplementaries-1.21.1-4.1.4-neoforge.jar",
-                    "id": "JuYIXjpy",
+                    "url": "https://cdn.modrinth.com/data/fFEIiSDQ/versions/VhF1pW23/supplementaries-1.21.1-4.1.6-neoforge.jar",
+                    "id": "VhF1pW23",
                     "parent_id": "fFEIiSDQ",
                     "hashes": {
-                        "sha512": "13bee8c952bdcd3ad646da308b0b919be4bb35e19e33481cb9281d67279e63a638213a7064c0528709e4aceec2dea197ea360f0b4b83702e65b28f597bee7e96",
-                        "sha1": "61932662ec2d95634a7685543a58b2cc99125e11"
+                        "sha512": "0e9e3a13e6e244f93fd8c991d0123d45c9a8054a37ce943878e4a5a2681e267ce863331f080f20072de1f97c079b3111f3f6701f11c2f0a75272b6a7a98920a5",
+                        "sha1": "be89c538c4509a03ec82989119dd0109094a0f04"
                     },
                     "required_dependencies": [
                         "twkfQtEc"
                     ],
-                    "size": 13944698,
-                    "date_published": "2026-11-20T23:18:01.901457Z"
+                    "size": 13947761,
+                    "date_published": "2026-12-11T07:10:04.253339Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "supplementaries-1.21.1-4.1.4-neoforge.jar",
+                    "file_name": "supplementaries-1.21.1-4.1.6-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -17455,18 +17399,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9724/360/supplementaries-1.21.1-4.1.4-neoforge.jar",
-                    "id": "9724360",
+                    "url": "https://edge.forgecdn.net/files/10211/764/supplementaries-1.21.1-4.1.6-neoforge.jar",
+                    "id": "10211764",
                     "parent_id": "412082",
                     "hashes": {
-                        "sha1": "61932662ec2d95634a7685543a58b2cc99125e11",
-                        "md5": "795c5dffdcd9118d892670ff09988979"
+                        "sha1": "be89c538c4509a03ec82989119dd0109094a0f04",
+                        "md5": "a43479654201933c6fc12d0f6e5768d2"
                     },
                     "required_dependencies": [
                         "499980"
                     ],
-                    "size": 13944698,
-                    "date_published": "2026-11-20T23:17:51.480Z"
+                    "size": 13947761,
+                    "date_published": "2026-12-11T07:09:52.247Z"
                 }
             ]
         },
@@ -17532,7 +17476,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "syrup_essentials-0.7.1.jar",
+                    "file_name": "syrup_essentials-0.7.2.jar",
                     "mc_versions": [
                         "1.20",
                         "1.20.1",
@@ -17557,7 +17501,8 @@
                         "26.1.1",
                         "26.1.2",
                         "26.2",
-                        "26.3"
+                        "26.3",
+                        "26.4"
                     ],
                     "loaders": [
                         "fabric",
@@ -17565,22 +17510,22 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/5ilOuE0e/versions/eq21te6w/syrup_essentials-0.7.1.jar",
-                    "id": "eq21te6w",
+                    "url": "https://cdn.modrinth.com/data/5ilOuE0e/versions/TTpVThVF/syrup_essentials-0.7.2.jar",
+                    "id": "TTpVThVF",
                     "parent_id": "5ilOuE0e",
                     "hashes": {
-                        "sha512": "5cd3098614f3ba9deae2f28365d85e0632a5107fcc70a880fca1aa2174ffdf5cd6dc526e80497e0bc82cd92611f5e823fe0a674ca927005cbec5f30b05836567",
-                        "sha1": "73a7733ae6a7eef04e055278ae8020f018b91c01"
+                        "sha512": "45bf74709f63a50218b12aa5adc920e4c95af07e79f6b32c33b4877fb78f3138901017ecbb9ccb54766f20a1289f02eaa0456e959f0792573d85732b9dc75ae9",
+                        "sha1": "9fde5231c08bd882793a1c287bbe7b7e0724ec1f"
                     },
                     "required_dependencies": [
                         "9tBNzmjo"
                     ],
-                    "size": 186366,
-                    "date_published": "2026-12-06T17:53:51.813811Z"
+                    "size": 186367,
+                    "date_published": "2026-12-11T03:26:09.964446Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "syrup_essentials-0.7.1.jar",
+                    "file_name": "syrup_essentials-0.7.2.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.8",
@@ -17601,18 +17546,18 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10092/238/syrup_essentials-0.7.1.jar",
-                    "id": "10092238",
+                    "url": "https://edge.forgecdn.net/files/10209/184/syrup_essentials-0.7.2.jar",
+                    "id": "10209184",
                     "parent_id": "1477901",
                     "hashes": {
-                        "sha1": "73a7733ae6a7eef04e055278ae8020f018b91c01",
-                        "md5": "20ca7e2486470f79bad1e5ed1aab7761"
+                        "sha1": "9fde5231c08bd882793a1c287bbe7b7e0724ec1f",
+                        "md5": "9e840d642af3f01828a917255131ac7b"
                     },
                     "required_dependencies": [
                         "1647641"
                     ],
-                    "size": 186366,
-                    "date_published": "2026-12-06T17:53:50.900Z"
+                    "size": 186367,
+                    "date_published": "2026-12-11T03:26:08.357Z"
                 }
             ]
         },
@@ -17635,7 +17580,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "syrup_library-0.7.2+1.21.1-neoforge.jar",
+                    "file_name": "syrup_library-0.8.0+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.20.6",
                         "1.21",
@@ -17645,20 +17590,20 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/9tBNzmjo/versions/mfhprYem/syrup_library-0.7.2+1.21.1-neoforge.jar",
-                    "id": "mfhprYem",
+                    "url": "https://cdn.modrinth.com/data/9tBNzmjo/versions/pQmNon58/syrup_library-0.8.0+1.21.1-neoforge.jar",
+                    "id": "pQmNon58",
                     "parent_id": "9tBNzmjo",
                     "hashes": {
-                        "sha512": "3d410c709bc615bd98f12a8031969e3bfe551fea654df48ed9be7d1036311a061db35c40490d16b8aeaebebff0e7ea969b9555c59c6c41620083b0667445fc64",
-                        "sha1": "a22b962fb9057cfb65723304039de4fcfdab4d2c"
+                        "sha512": "6d6f483c922bbe3c770015c6093a9c1c967285ae63570efa48ce15c344766703f2f7d5c4bebc059398a8ad69967e8baa0c1a4664df8ba02e12966a88db317c69",
+                        "sha1": "7c876a7f937850cea2c15df4bddcfbc66dab37bf"
                     },
                     "required_dependencies": [],
-                    "size": 838314,
-                    "date_published": "2026-12-06T17:53:12.708234Z"
+                    "size": 864977,
+                    "date_published": "2026-12-11T21:41:02.306634Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "syrup_library-0.7.2-1.21.1-neoforge.jar",
+                    "file_name": "syrup_library-0.8.0-1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -17667,16 +17612,16 @@
                         "neoforge"
                     ],
                     "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/10092/205/syrup_library-0.7.2-1.21.1-neoforge.jar",
-                    "id": "10092205",
+                    "url": "https://edge.forgecdn.net/files/10226/716/syrup_library-0.8.0-1.21.1-neoforge.jar",
+                    "id": "10226716",
                     "parent_id": "1647641",
                     "hashes": {
-                        "sha1": "a22b962fb9057cfb65723304039de4fcfdab4d2c",
-                        "md5": "2a1d5bd8144acc4aa9b4970c1631b345"
+                        "sha1": "7c876a7f937850cea2c15df4bddcfbc66dab37bf",
+                        "md5": "e5bc82566a768e0eaa259e9fb95af3f6"
                     },
                     "required_dependencies": [],
-                    "size": 838314,
-                    "date_published": "2026-12-06T17:53:11.680Z"
+                    "size": 864977,
+                    "date_published": "2026-12-11T21:41:01.240Z"
                 }
             ]
         },
@@ -18272,29 +18217,8 @@
             },
             "files": [
                 {
-                    "type": "curseforge",
-                    "file_name": "txnilib-neoforge-1.0.24-1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/6533/725/txnilib-neoforge-1.0.24-1.21.1.jar",
-                    "id": "6533725",
-                    "parent_id": "1104882",
-                    "hashes": {
-                        "sha1": "17b1bbb96e922e683a1807a2e7bece603fdc491d",
-                        "md5": "69cd87744e40cc444b4176022ec6d17a"
-                    },
-                    "required_dependencies": [],
-                    "size": 6276522,
-                    "date_published": "2025-05-15T21:54:10.040Z"
-                },
-                {
                     "type": "modrinth",
-                    "file_name": "txnilib-neoforge-1.0.24-1.21.1.jar",
+                    "file_name": "txnilib-2.1.0+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -18302,16 +18226,37 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/M1CyD3Uu/txnilib-neoforge-1.0.24-1.21.1.jar",
-                    "id": "M1CyD3Uu",
+                    "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/fqFbbxlH/txnilib-2.1.0+1.21.1-neoforge.jar",
+                    "id": "fqFbbxlH",
                     "parent_id": "vBbPDuOs",
                     "hashes": {
-                        "sha512": "656cd5746fe1b3a2cc7c516619d9f88556f37387e672bb0f362c8aecefc6f1d06705d3a84564c8779856fbbf69fee67b6038a24ffcf46f36f2c478a1aff43a57",
-                        "sha1": "17b1bbb96e922e683a1807a2e7bece603fdc491d"
+                        "sha512": "7aaa18856b781e50339fd407795d1b42aa2fa78308bb3db1ad7ffd259cfa2f71564372474cf9d3f07f9697d8b37a174bc838c3054728f57a99f5518dec15c413",
+                        "sha1": "5e1bf8d61cb1f7af8d13adda8913770066e7ae45"
                     },
                     "required_dependencies": [],
-                    "size": 6276522,
-                    "date_published": "2025-05-15T21:54:12.613150Z"
+                    "size": 718922,
+                    "date_published": "2026-12-14T06:45:35.902439Z"
+                },
+                {
+                    "type": "curseforge",
+                    "file_name": "txnilib-2.1.0-1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10297/730/txnilib-2.1.0-1.21.1-neoforge.jar",
+                    "id": "10297730",
+                    "parent_id": "1104882",
+                    "hashes": {
+                        "sha1": "5e1bf8d61cb1f7af8d13adda8913770066e7ae45",
+                        "md5": "0ab501ade59d05b40b6d68a56a890bc8"
+                    },
+                    "required_dependencies": [],
+                    "size": 718922,
+                    "date_published": "2026-12-14T06:45:36.890Z"
                 }
             ]
         },
@@ -18470,7 +18415,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "veil-neoforge-1.21.1-4.5.2.jar",
+                    "file_name": "veil-neoforge-1.21.1-4.5.3.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -18478,20 +18423,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/3KUWeVhG/versions/IpGnlNgK/veil-neoforge-1.21.1-4.5.2.jar",
-                    "id": "IpGnlNgK",
+                    "url": "https://cdn.modrinth.com/data/3KUWeVhG/versions/YxSMQDbe/veil-neoforge-1.21.1-4.5.3.jar",
+                    "id": "YxSMQDbe",
                     "parent_id": "3KUWeVhG",
                     "hashes": {
-                        "sha512": "046de1b45b94431c4faba4dd16b559491a433644a1ea1aa7e1edf2a5c37bde85d192bbf362297d4a4a04b8ab24ba9b6f9ec72a84f8de3affdb87bc72d52aa8c1",
-                        "sha1": "b9994fd16bac1f78633e17b69ea04b76c0f2654f"
+                        "sha512": "9d0ccfd89bf74c13d27025d493208cd8fb8cce41d3c1382f7638572101c0117f4d9e571692c63e5033222703ed5e98ad9ae85638f9d57db75db9455f025f177a",
+                        "sha1": "5f760460b32f11dab4821a10a83cf8b71c8f6341"
                     },
                     "required_dependencies": [],
-                    "size": 3402614,
-                    "date_published": "2026-10-10T16:43:15.516110Z"
+                    "size": 3404708,
+                    "date_published": "2026-12-16T20:33:43.500712Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "veil-neoforge-1.21.1-4.5.2.jar",
+                    "file_name": "veil-neoforge-1.21.1-4.5.3.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -18499,16 +18444,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9119/940/veil-neoforge-1.21.1-4.5.2.jar",
-                    "id": "9119940",
+                    "url": "https://edge.forgecdn.net/files/10363/848/veil-neoforge-1.21.1-4.5.3.jar",
+                    "id": "10363848",
                     "parent_id": "1517006",
                     "hashes": {
-                        "sha1": "b9994fd16bac1f78633e17b69ea04b76c0f2654f",
-                        "md5": "e73a020857df3dc916a2ad43c2a99ed8"
+                        "sha1": "5f760460b32f11dab4821a10a83cf8b71c8f6341",
+                        "md5": "24196393c46bec9317f69791da37bbe2"
                     },
                     "required_dependencies": [],
-                    "size": 3402614,
-                    "date_published": "2026-10-10T16:43:12.813Z"
+                    "size": 3404708,
+                    "date_published": "2026-12-16T20:33:43.310Z"
                 }
             ]
         },
@@ -19116,7 +19061,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "entity_model_features-3.3.15-1.21-neoforge.jar",
+                    "file_name": "entity_model_features-3.3.16-1.21-neoforge.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -19125,22 +19070,22 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/x3RJQhU6/entity_model_features-3.3.15-1.21-neoforge.jar",
-                    "id": "x3RJQhU6",
+                    "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/aGnXZLgh/entity_model_features-3.3.16-1.21-neoforge.jar",
+                    "id": "aGnXZLgh",
                     "parent_id": "4I1XuqiY",
                     "hashes": {
-                        "sha512": "4701c1d5d94a766a649991f4563784567d2879b097c4373c0251af3e4aafaa9712ff7b25870385103216624094035f2de5f4b39455732af11fa0d138f510ceb3",
-                        "sha1": "dc47ec09964e971e1125a2d2d3d47df7d800cb8a"
+                        "sha512": "5754078134f4dbcb3cc3eefaca206b43a7ebb0bd615c8cf9f40614354cca2151bdcb7a51431bf4017d3640d964b132ccc5e2a19c5260f49d75d27cd2af6d24a8",
+                        "sha1": "9dc39cdc82d9aafc873674f066031eaa0da6da48"
                     },
                     "required_dependencies": [
                         "BVzZfTc1"
                     ],
-                    "size": 667184,
-                    "date_published": "2026-11-29T23:50:48.599462Z"
+                    "size": 675554,
+                    "date_published": "2026-12-09T00:29:42.277770Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "entity_model_features-3.3.15-1.21-neoforge.jar",
+                    "file_name": "entity_model_features-3.3.16-1.21-neoforge.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -19149,18 +19094,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9921/707/entity_model_features-3.3.15-1.21-neoforge.jar",
-                    "id": "9921707",
+                    "url": "https://edge.forgecdn.net/files/10152/426/entity_model_features-3.3.16-1.21-neoforge.jar",
+                    "id": "10152426",
                     "parent_id": "844662",
                     "hashes": {
-                        "sha1": "dc47ec09964e971e1125a2d2d3d47df7d800cb8a",
-                        "md5": "4bbe01bd8586902e12b73760f34c8dce"
+                        "sha1": "9dc39cdc82d9aafc873674f066031eaa0da6da48",
+                        "md5": "8e7f7327d8872c12b59b829e6595c6a7"
                     },
                     "required_dependencies": [
                         "568563"
                     ],
-                    "size": 667184,
-                    "date_published": "2026-11-29T23:50:47.980Z"
+                    "size": 675554,
+                    "date_published": "2026-12-09T00:29:41.243Z"
                 }
             ]
         },
@@ -19183,7 +19128,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "entity_texture_features-7.2.8-1.21-neoforge.jar",
+                    "file_name": "entity_texture_features-7.2.10-1.21-neoforge.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -19192,20 +19137,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/POS2TzMU/entity_texture_features-7.2.8-1.21-neoforge.jar",
-                    "id": "POS2TzMU",
+                    "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/KzRgQ9YJ/entity_texture_features-7.2.10-1.21-neoforge.jar",
+                    "id": "KzRgQ9YJ",
                     "parent_id": "BVzZfTc1",
                     "hashes": {
-                        "sha512": "5997b20db4a0ed29d8199bdedf0fa2e9c31c3810b86de2a08edb90af8a8eae022da2cfe15bd7b9e36f7db79ef8cf70c7b4d68e863b1152933ee8ccf24e2572f6",
-                        "sha1": "f783bb7fee47232bf71c1e47537b3918cb8ee65d"
+                        "sha512": "7d27f5db1356c74f7cfca84e2d26abcc35e70f7a96c55e56f496a9004b6fd964a65b6f64acf5e47e7c93a1b852a1aae7adbfced6c542ecac0908f832056f8ddc",
+                        "sha1": "e3ff52468be00af0f75799b869583c6e1b34a571"
                     },
                     "required_dependencies": [],
-                    "size": 818036,
-                    "date_published": "2026-11-29T05:47:32.059263Z"
+                    "size": 836796,
+                    "date_published": "2026-12-16T09:54:24.135108Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "entity_texture_features-7.2.8-1.21-neoforge.jar",
+                    "file_name": "entity_texture_features-7.2.10-1.21-neoforge.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -19214,16 +19159,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9883/831/entity_texture_features-7.2.8-1.21-neoforge.jar",
-                    "id": "9883831",
+                    "url": "https://edge.forgecdn.net/files/10352/429/entity_texture_features-7.2.10-1.21-neoforge.jar",
+                    "id": "10352429",
                     "parent_id": "568563",
                     "hashes": {
-                        "sha1": "f783bb7fee47232bf71c1e47537b3918cb8ee65d",
-                        "md5": "ba06cee2d1d727f3868a8e4194b92b08"
+                        "sha1": "e3ff52468be00af0f75799b869583c6e1b34a571",
+                        "md5": "b52d0081d12584ad733687e79760306f"
                     },
                     "required_dependencies": [],
-                    "size": 818036,
-                    "date_published": "2026-11-29T05:47:31.543Z"
+                    "size": 836796,
+                    "date_published": "2026-12-16T09:54:23.800Z"
                 }
             ]
         },
@@ -19324,7 +19269,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-beachparty-neoforge-2.1.5.jar",
+                    "file_name": "letsdo-beachparty-neoforge-2.1.7.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -19332,23 +19277,23 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/GyKzAh3l/versions/HN4rzKRl/letsdo-beachparty-neoforge-2.1.5.jar",
-                    "id": "HN4rzKRl",
+                    "url": "https://cdn.modrinth.com/data/GyKzAh3l/versions/U1NOTEFX/letsdo-beachparty-neoforge-2.1.7.jar",
+                    "id": "U1NOTEFX",
                     "parent_id": "GyKzAh3l",
                     "hashes": {
-                        "sha512": "b992f87e638c3642816046b44bec1a3f41df01c61204bcedf3fee5ee7b229f64c0d327fcb3fbb758c7ded5b9d50da6b1a310ea23dcfbba8177022e8f9468ef36",
-                        "sha1": "0e8dc7b367ad5d886ad3ac8978773d39d54b7514"
+                        "sha512": "853fbb1883e38e32f8b803268bb30349a6653d876d81c03632be926a35fb3d13a36d1acc47a989451c643af225ef9f4860ea0c24052e4c3a0ac1c50dfc350164",
+                        "sha1": "6218123d96c9528e165799bc199a99d356b5e711"
                     },
                     "required_dependencies": [
-                        "vvuO3ImH",
-                        "lhGA9TYQ"
+                        "lhGA9TYQ",
+                        "fUmGbGfK"
                     ],
-                    "size": 7766490,
-                    "date_published": "2026-09-19T04:54:58.357453Z"
+                    "size": 7843285,
+                    "date_published": "2026-12-13T17:29:33.070726Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "letsdo-beachparty-neoforge-2.1.5.jar",
+                    "file_name": "letsdo-beachparty-neoforge-2.1.7.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -19356,19 +19301,19 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8917/680/letsdo-beachparty-neoforge-2.1.5.jar",
-                    "id": "8917680",
+                    "url": "https://edge.forgecdn.net/files/10283/291/letsdo-beachparty-neoforge-2.1.7.jar",
+                    "id": "10283291",
                     "parent_id": "858691",
                     "hashes": {
-                        "sha1": "0e8dc7b367ad5d886ad3ac8978773d39d54b7514",
-                        "md5": "605b18b85740569f5b17921e3807a523"
+                        "sha1": "6218123d96c9528e165799bc199a99d356b5e711",
+                        "md5": "331913f7d7233d8ed8481d1c6391b357"
                     },
                     "required_dependencies": [
-                        "419699",
-                        "309927"
+                        "1733606",
+                        "419699"
                     ],
-                    "size": 7766490,
-                    "date_published": "2026-09-19T04:54:57.223Z"
+                    "size": 7843285,
+                    "date_published": "2026-12-13T17:29:21.247Z"
                 }
             ]
         },
@@ -19396,7 +19341,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-brewery-neoforge-2.1.14.jar",
+                    "file_name": "letsdo-brewery-neoforge-2.1.15.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -19404,24 +19349,24 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/b7NV2plI/versions/fPV9Ioh1/letsdo-brewery-neoforge-2.1.14.jar",
-                    "id": "fPV9Ioh1",
+                    "url": "https://cdn.modrinth.com/data/b7NV2plI/versions/8lqtVCng/letsdo-brewery-neoforge-2.1.15.jar",
+                    "id": "8lqtVCng",
                     "parent_id": "b7NV2plI",
                     "hashes": {
-                        "sha512": "d4a82f29d107c64eac3efadd8d604f4d388ff0b18102bb4d3ebd49745cc4765be21f74550071d01c97568a87f0574ea348655f74faba7feaf5a8a497520d3bb9",
-                        "sha1": "5ea87ac890410b08046d3e003ee8564759d4ccb7"
+                        "sha512": "1a3bc29595084aa77dbca274f944cf80ffb07bf3a858278b290f5afb256375e74af7844c0fafd4a1cae191cda7de1dc1cdbdb4a4e86a88c659e5bbc2bb943858",
+                        "sha1": "6803e920e04516e4059b25fe0b07e64fe339a459"
                     },
                     "required_dependencies": [
-                        "fUmGbGfK",
                         "HJetCzWo",
+                        "fUmGbGfK",
                         "lhGA9TYQ"
                     ],
-                    "size": 1669304,
-                    "date_published": "2026-11-22T07:53:42.774163Z"
+                    "size": 1675265,
+                    "date_published": "2026-12-08T07:48:41.953161Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "letsdo-brewery-neoforge-2.1.14.jar",
+                    "file_name": "letsdo-brewery-neoforge-2.1.15.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -19429,20 +19374,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9747/405/letsdo-brewery-neoforge-2.1.14.jar",
-                    "id": "9747405",
+                    "url": "https://edge.forgecdn.net/files/10131/498/letsdo-brewery-neoforge-2.1.15.jar",
+                    "id": "10131498",
                     "parent_id": "1038106",
                     "hashes": {
-                        "sha1": "5ea87ac890410b08046d3e003ee8564759d4ccb7",
-                        "md5": "34d021909cc692d81e03135fdf5d30b1"
+                        "sha1": "6803e920e04516e4059b25fe0b07e64fe339a459",
+                        "md5": "7676a6370dfacc30ab79e171110888ad"
                     },
                     "required_dependencies": [
                         "1038103",
-                        "1733606",
-                        "419699"
+                        "419699",
+                        "1733606"
                     ],
-                    "size": 1669304,
-                    "date_published": "2026-11-22T07:53:35.927Z"
+                    "size": 1675265,
+                    "date_published": "2026-12-08T07:48:26.203Z"
                 }
             ]
         },
@@ -19470,7 +19415,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-candlelight-neoforge-2.1.16.jar",
+                    "file_name": "letsdo-candlelight-neoforge-2.1.17.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -19478,24 +19423,24 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/qwbArkQk/versions/VBjFCOjP/letsdo-candlelight-neoforge-2.1.16.jar",
-                    "id": "VBjFCOjP",
+                    "url": "https://cdn.modrinth.com/data/qwbArkQk/versions/QRGqhTOF/letsdo-candlelight-neoforge-2.1.17.jar",
+                    "id": "QRGqhTOF",
                     "parent_id": "qwbArkQk",
                     "hashes": {
-                        "sha512": "e9c8461fefddbc3cb4f95387fa8e8b9eef14360ddb79b20f0273727a86702618921a3e5e7169098b225e496836e5f6333e9f686f9ab95ee26d4b99458c40dfc2",
-                        "sha1": "1bcb7ce050a1d6a07bb8f1adcdc664113cd03f3d"
+                        "sha512": "f6faf47d2ed15b648e082afb8240bf6d0536d829372551b4ab78311dc9802f23c8afa0ff6b77495beed2b573138bac3aaa89dfdf58f5996e4983912f02f3c72d",
+                        "sha1": "a390938d8b751e784db3d49f4dfe31441a19c1ab"
                     },
                     "required_dependencies": [
+                        "fUmGbGfK",
                         "HJetCzWo",
-                        "lhGA9TYQ",
-                        "fUmGbGfK"
+                        "lhGA9TYQ"
                     ],
-                    "size": 2490556,
-                    "date_published": "2026-11-22T07:53:16.596042Z"
+                    "size": 2499459,
+                    "date_published": "2026-12-08T11:41:44.970239Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "letsdo-candlelight-neoforge-2.1.16.jar",
+                    "file_name": "letsdo-candlelight-neoforge-2.1.17.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -19503,20 +19448,20 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9747/398/letsdo-candlelight-neoforge-2.1.16.jar",
-                    "id": "9747398",
+                    "url": "https://edge.forgecdn.net/files/10134/589/letsdo-candlelight-neoforge-2.1.17.jar",
+                    "id": "10134589",
                     "parent_id": "1038117",
                     "hashes": {
-                        "sha1": "1bcb7ce050a1d6a07bb8f1adcdc664113cd03f3d",
-                        "md5": "15f233d0a8aa472f273d0130893d1e32"
+                        "sha1": "a390938d8b751e784db3d49f4dfe31441a19c1ab",
+                        "md5": "61f560ab65d78fb76651880b1885fa6d"
                     },
                     "required_dependencies": [
-                        "1733606",
                         "1038103",
+                        "1733606",
                         "419699"
                     ],
-                    "size": 2490556,
-                    "date_published": "2026-11-22T07:53:02.647Z"
+                    "size": 2499459,
+                    "date_published": "2026-12-08T11:41:30.050Z"
                 }
             ]
         },
@@ -19543,7 +19488,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-farm_and_charm-neoforge-1.1.30.jar",
+                    "file_name": "letsdo-farm_and_charm-neoforge-1.1.31.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -19551,23 +19496,23 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/HJetCzWo/versions/MHwqmUI6/letsdo-farm_and_charm-neoforge-1.1.30.jar",
-                    "id": "MHwqmUI6",
+                    "url": "https://cdn.modrinth.com/data/HJetCzWo/versions/QP6C55fF/letsdo-farm_and_charm-neoforge-1.1.31.jar",
+                    "id": "QP6C55fF",
                     "parent_id": "HJetCzWo",
                     "hashes": {
-                        "sha512": "9d7114d0a4d4dee37de17514f3db87972a2f78d00d3c632e35547200fdbb6f835ea8e704c2046657c82e3cce128bf3660169267743f75b48dd46c4dcb0b6a347",
-                        "sha1": "b9682783eba4ce1384b259497970e45095458056"
+                        "sha512": "f413a26e2114926995caa44d15a7989c1bb27f158036e4df668d11ce91c22e6c8eab447226f0d57f29bbad0c9d5ac7ae810e14ffac5ea73fcb889df76ab437d6",
+                        "sha1": "8538f45d72eb7d17107b06561eced5e6fee238a8"
                     },
                     "required_dependencies": [
-                        "lhGA9TYQ",
-                        "fUmGbGfK"
+                        "fUmGbGfK",
+                        "lhGA9TYQ"
                     ],
-                    "size": 2875644,
-                    "date_published": "2026-11-22T07:52:51.139330Z"
+                    "size": 2881634,
+                    "date_published": "2026-12-08T06:52:18.815319Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "letsdo-farm_and_charm-neoforge-1.1.30.jar",
+                    "file_name": "letsdo-farm_and_charm-neoforge-1.1.31.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -19575,19 +19520,19 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9747/393/letsdo-farm_and_charm-neoforge-1.1.30.jar",
-                    "id": "9747393",
+                    "url": "https://edge.forgecdn.net/files/10130/911/letsdo-farm_and_charm-neoforge-1.1.31.jar",
+                    "id": "10130911",
                     "parent_id": "1038103",
                     "hashes": {
-                        "sha1": "b9682783eba4ce1384b259497970e45095458056",
-                        "md5": "fdd418705d4ad877a3897a72bba48e42"
+                        "sha1": "8538f45d72eb7d17107b06561eced5e6fee238a8",
+                        "md5": "1e5335a557234218df6469aca1831f29"
                     },
                     "required_dependencies": [
                         "419699",
                         "1733606"
                     ],
-                    "size": 2875644,
-                    "date_published": "2026-11-22T07:52:32.533Z"
+                    "size": 2881634,
+                    "date_published": "2026-12-08T06:52:03.570Z"
                 }
             ]
         },
@@ -19750,7 +19695,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "letsdo-meadow-neoforge-1.4.11.jar",
+                    "file_name": "letsdo-meadow-neoforge-1.4.12.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -19758,23 +19703,23 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/ra7o6Sl7/versions/7Vh0PDaP/letsdo-meadow-neoforge-1.4.11.jar",
-                    "id": "7Vh0PDaP",
+                    "url": "https://cdn.modrinth.com/data/ra7o6Sl7/versions/UnOdtmGV/letsdo-meadow-neoforge-1.4.12.jar",
+                    "id": "UnOdtmGV",
                     "parent_id": "ra7o6Sl7",
                     "hashes": {
-                        "sha512": "6c7b997e604db3885e0c8c128aa2a4c4c525b2c69a39eeb2b2d5dce1c65974fa176a83ac49e20b39a6422874373be5b90e601f94e249617c444afa6b8314660c",
-                        "sha1": "ee0620ba093849dafce0f876b61e12a10382fac3"
+                        "sha512": "2ee8353b05b5f583eee2115c876dcd26593ef2fc8ef7240ac871231640df30a9c0320d5c546d0f5b2802e30c674211dc2773c8868158c404ce317a338e3e35a9",
+                        "sha1": "53eb2e15f552cf5f672034edd0b428eda4eabc38"
                     },
                     "required_dependencies": [
-                        "fUmGbGfK",
-                        "lhGA9TYQ"
+                        "lhGA9TYQ",
+                        "fUmGbGfK"
                     ],
-                    "size": 2294688,
-                    "date_published": "2026-11-23T18:57:27.435867Z"
+                    "size": 2300513,
+                    "date_published": "2026-12-13T19:47:04.408964Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "letsdo-meadow-neoforge-1.4.11.jar",
+                    "file_name": "letsdo-meadow-neoforge-1.4.12.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -19782,19 +19727,19 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9747/427/letsdo-meadow-neoforge-1.4.11.jar",
-                    "id": "9747427",
+                    "url": "https://edge.forgecdn.net/files/10286/14/letsdo-meadow-neoforge-1.4.12.jar",
+                    "id": "10286014",
                     "parent_id": "821483",
                     "hashes": {
-                        "sha1": "43d5ea544e970cce2e2e815d3d3607b58516cd64",
-                        "md5": "821efd46db2ce96cf44ed79dc5c97deb"
+                        "sha1": "53eb2e15f552cf5f672034edd0b428eda4eabc38",
+                        "md5": "bd627c1fa9cc1081eeb007c3eb39c98f"
                     },
                     "required_dependencies": [
                         "1733606",
                         "419699"
                     ],
-                    "size": 2292004,
-                    "date_published": "2026-11-22T07:56:29.173Z"
+                    "size": 2300513,
+                    "date_published": "2026-12-13T19:46:46.433Z"
                 }
             ]
         },

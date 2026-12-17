@@ -144,6 +144,9 @@
         },
         "alltheleaks": {
             "side": "BOTH"
+        },
+        "pack-analytics": {
+            "side": "BOTH"
         }
     },
     "publish": {

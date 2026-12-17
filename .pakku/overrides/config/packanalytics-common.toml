@@ -1,0 +1,11 @@
+# Send anonymous player counts to the modpack author. Set to false to opt out; nothing is sent then.
+Enabled = true
+# Set by the modpack author. Nothing is sent while this is empty.
+"Pack ID" = "shenanigans"
+# Optional. Empty: read from Better Compatibility Checker's config (bcc-common.toml, bcc-common.json or bcc.json).
+"Pack Version" = ""
+# Where to send the data.
+Endpoint = "https://analytics.syrupstudios.net"
+# Minutes between heartbeats while the game is running.
+# Range: 5 ~ 20
+"Interval Minutes" = 10
