@@ -1,0 +1,5 @@
+## Changelog 0.13.1
+
+### Changed
+- Removed vanilla chests and barrels from chest and barrel item and block tags and added Sophisticated Storage chests to the wooden chests tag
+- Updated the Sophisticated Backpacks backpack crafting recipe to accept any wooden chest in the wooden chests tag
