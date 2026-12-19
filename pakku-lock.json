@@ -11917,29 +11917,6 @@
                     "required_dependencies": [],
                     "size": 18707831,
                     "date_published": "2026-12-15T20:28:01.926962Z"
-                },
-                {
-                    "type": "curseforge",
-                    "file_name": "natures_spirit-2.3.2-1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9326/605/natures_spirit-2.3.2-1.21.1.jar",
-                    "id": "9326605",
-                    "parent_id": "1044992",
-                    "hashes": {
-                        "sha1": "df178fbd03d204a69f355f9b613dd4f18639ec78",
-                        "md5": "b7e64bf6ba9c59fff57289be1ed28571"
-                    },
-                    "required_dependencies": [
-                        "936015"
-                    ],
-                    "size": 18677548,
-                    "date_published": "2026-10-25T20:38:19.617Z"
                 }
             ]
         },

@@ -1,0 +1,4 @@
+## Changelog 0.13.2
+
+### Fixed
+- Included the newest Nature's Spirit version in the CurseForge release because it is not on CurseForge
